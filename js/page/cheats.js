@@ -254,11 +254,14 @@ document.addEventListener('DOMContentLoaded', function() {
         generateTempTweakerCodes();
         generateTempTweakerSwitchCodes();
 
-        templateTweaker.querySelectorAll('select').forEach( (element) => {
-            element.onchange = function(){
-                generateTempTweakerCodes(this);
+        // Actualizar siempre los códigos al cambiar cualquier selector,
+        // incluido el retrato. addEventListener evita que otro script
+        // sobrescriba el manejador onchange de estos campos.
+        templateTweaker.querySelectorAll('select').forEach((element) => {
+            element.addEventListener('change', () => {
+                generateTempTweakerCodes(element);
                 generateTempTweakerSwitchCodes();
-            };
+            });
         });
         templateTweaker.querySelectorAll('input').forEach( (element) => {
             element.oninput = function(){
