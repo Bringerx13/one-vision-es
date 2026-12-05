@@ -3848,7 +3848,12 @@ ol li:before {
   min-width: 0;
 }
 .page-cheats #templateTweaker .accordion-content .generator .input-group > div.width-1-4 {
-  width: 50%;
+  width: 100%;
+}
+@media only screen and (min-width: 480px) {
+  .page-cheats #templateTweaker .accordion-content .generator .input-group > div.width-1-4 {
+    width: 50%;
+  }
 }
 .page-cheats #templateTweaker .accordion-content .generator .input-group label {
   display: block;
