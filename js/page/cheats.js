@@ -314,7 +314,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     let selectAllLabel = document.createElement('label');
                         let selectAll = document.createElement('input');
                             selectAll.type = 'checkbox';
-                        selectAllLabel.innerHTML += 'all';
+                        selectAllLabel.textContent = 'Seleccionar todo';
                         selectAllLabel.appendChild(selectAll);
                     legend.append(classImg, legendText, selectAllLabel);
                 fieldset.appendChild(legend);
@@ -444,7 +444,7 @@ document.addEventListener('DOMContentLoaded', function() {
         if (tempTweakerSwitchRoster.value === '') {
             tempTweakerSwitchResult.innerHTML = '<span class="red">No se ha indicado la posición de la unidad</span>';
         } else if (tempTweakerTemplate.value === '') {
-            tempTweakerSwitchResult.innerHTML = '<span class="red">No hay ninguna plantilla seleccionada in the tweaker section</span>';
+            tempTweakerSwitchResult.innerHTML = '<span class="red">No se ha seleccionado ninguna plantilla en el editor</span>';
         } else {
             let rosterSlot = parseInt(tempTweakerSwitchRoster.value);
             let template = parseInt(tempTweakerTemplate.value);
