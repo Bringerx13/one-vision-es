@@ -35,6 +35,152 @@ document.addEventListener('DOMContentLoaded', function() {
     // Offset de direcciones de plantillas para la ISO española.
     const templateAddressOffset = 0xD90;
 
+    const templateOptionExactTranslations = {
+        'Class-Dependent': 'Según la clase',
+        'Faction-Dependent': 'Según la facción',
+        'Woman': 'Mujer',
+        'Old Woman': 'Anciana',
+        "Vyce's Father": 'Padre de Vyce',
+        'Sorceress': 'Hechicera',
+        'Ogre': 'Ogro',
+        'Earth Dragon': 'Dragón terrestre',
+        'Flame Dragon': 'Dragón de fuego',
+        'Flood Dragon': 'Dragón de agua',
+        'Frost Dragon': 'Dragón de hielo',
+        'Storm Dragon': 'Dragón de tormenta',
+        'Old Sorcerer': 'Hechicero anciano',
+        'Old Sorceress': 'Hechicera anciana',
+        'Clay Golem': 'Gólem de arcilla',
+        'Iron Golem': 'Gólem de hierro',
+        'Stone Golem': 'Gólem de piedra',
+        'Baldur Golem': 'Gólem de Baldur',
+        'Imp': 'Diablillo',
+        'Ghost': 'Fantasma',
+        'Gryphon': 'Grifo',
+        'Hawkman': 'Hombre halcón',
+        'Hydra': 'Hidra',
+        'Lizardman': 'Reptiliano',
+        'Octopus': 'Pulpo',
+        'Orc': 'Orco',
+        'Pumpkinhead': 'Calabaza viviente',
+        'Skeleton': 'Esqueleto',
+        'Witch': 'Bruja',
+        'Warlock': 'Brujo',
+        'Kunoichi': 'Kunoichi',
+        'Ninja': 'Ninja',
+        'Valkyrie': 'Valquiria',
+        'Rune Fencer': 'Espadachín mágico',
+        'Enchantress': 'Hechicera',
+        'Wizard': 'Mago',
+        'Cockatrice': 'Cocatriz',
+        'Cyclops': 'Cíclope',
+        'Faerie': 'Hada',
+        'Lamia': 'Lamia',
+        'Templar': 'Templario',
+        'Arc Dragon': 'Dragón arcano',
+        'Cloud Dragon': 'Dragón de nube',
+        'Dark Dragon': 'Dragón oscuro',
+        'Golem': 'Gólem',
+        'Wraith': 'Espectro',
+        'Little Girl': 'Niña',
+        'Old Witch': 'Bruja anciana',
+        'Cloud/Earth/Flame/Flood Dragon': 'Dragón de nube/tierra/fuego/agua',
+        'Catiua Dark': 'Catiua oscura',
+        'Bearded Man': 'Hombre barbudo',
+        'Bearded Senator': 'Senador barbudo',
+        'Senator': 'Senador',
+        'King Tristan': 'Rey Tristan',
+        'Duke Ronway': 'Duque Ronway',
+        'Zombie Knight': 'Caballero zombi',
+        'Zombie Necromancer': 'Nigromante zombi',
+        'Dark Skinned Hawkman': 'Hombre halcón de piel oscura',
+        'Player Faction (green/blue)': 'Facción del jugador (verde/azul)',
+        'Bakram (purple/red)': 'Bakram (morado/rojo)',
+        'Galgastan (tan/navy)': 'Galgastan (beis/azul marino)',
+        'Undead (green/purple)': 'No muertos (verde/morado)',
+        'Liberation Army (teal/brown)': 'Ejército de liberación (verde azulado/marrón)',
+        'Outlaws (black/red)': 'Forajidos (negro/rojo)',
+        'Other (purple)': 'Otros (morado)',
+        'Special Color 1 (gold/red)': 'Color especial 1 (dorado/rojo)',
+        'Special Color 2 (silver/blue)': 'Color especial 2 (plateado/azul)',
+        'Special Color 3 (red/black)': 'Color especial 3 (rojo/negro)',
+        'Special Color 4 (red/blue)': 'Color especial 4 (rojo/azul)',
+        "Can't Change": 'No se puede cambiar',
+        'Human': 'Humano',
+        'Special Human': 'Humano especial',
+        'Gremlin': 'Gremlin',
+        'Dragon': 'Dragón'
+    };
+
+    const templateGenderTranslations = {
+        'Archer': ['Arquera', 'Arquero'],
+        'Beast Tamer': ['Domadora de bestias', 'Domador de bestias'],
+        'Berserker': ['Bárbara', 'Bárbaro'],
+        'Cleric': ['Monja', 'Clérigo'],
+        'Divine Knight': ['Caballera ángel', 'Caballero ángel'],
+        'Dragoon': ['Dragonaria', 'Domador de dragones'],
+        'Fusilier': ['Fusilera', 'Fusilero'],
+        'Knight': ['Caballera', 'Caballero'],
+        'Lich': ['Liche (femenina)', 'Liche (masculino)'],
+        'Necromancer': ['Nigromante (femenina)', 'Nigromante (masculino)'],
+        'Rogue': ['Pícara', 'Pícaro'],
+        'Swordmaster': ['Dama de la espada', 'Maestro espadachín'],
+        'Terror Knight': ['Caballera tétrica', 'Caballero tétrico'],
+        'Warrior': ['Guerrera', 'Guerrero']
+    };
+
+    const templateSuffixTranslations = {
+        'npc': 'PNJ',
+        'sad': 'triste',
+        'excited': 'emocionado',
+        'wounded': 'herido',
+        'lawful': 'legal',
+        'chaotic': 'caótico',
+        'chaotic grin': 'sonrisa caótica',
+        'crying': 'llorando',
+        'dead': 'muerto',
+        'dying': 'agonizante',
+        'king': 'rey',
+        'lord': 'señor',
+        'princess': 'princesa',
+        'queen': 'reina',
+        'serious': 'serio',
+        'tortured': 'torturado',
+        'undead': 'no muerta',
+        'zombie': 'zombi',
+        'lich': 'liche'
+    };
+
+    function translateTemplateOptionBase(name) {
+        if (templateOptionExactTranslations[name]) {
+            return templateOptionExactTranslations[name];
+        }
+
+        const genderMatch = name.match(/^(Female|Male) (.+?)(?: (\\d+))?$/);
+        if (genderMatch && templateGenderTranslations[genderMatch[2]]) {
+            const genderIndex = genderMatch[1] === 'Female' ? 0 : 1;
+            return templateGenderTranslations[genderMatch[2]][genderIndex] + (genderMatch[3] ? ' ' + genderMatch[3] : '');
+        }
+
+        const numberedMatch = name.match(/^(.+?) (\\d+)$/);
+        if (numberedMatch && templateOptionExactTranslations[numberedMatch[1]]) {
+            return templateOptionExactTranslations[numberedMatch[1]] + ' ' + numberedMatch[2];
+        }
+
+        return name;
+    }
+
+    function translateTemplateOptionName(name) {
+        const parentheticalMatch = name.match(/^(.+?) \\(([^()]*)\\)$/);
+        if (parentheticalMatch) {
+            const base = translateTemplateOptionBase(parentheticalMatch[1]);
+            const suffix = templateSuffixTranslations[parentheticalMatch[2]] || parentheticalMatch[2];
+            return base + ' (' + suffix + ')';
+        }
+        return translateTemplateOptionBase(name);
+    }
+
+
     async function loadGenerators() {
 
         // Template Tweaker
@@ -59,25 +205,25 @@ document.addEventListener('DOMContentLoaded', function() {
         characterSprites.forEach( (item) => {
             let option = document.createElement('option');
                 option.value = item.id;
-                option.textContent = item.name;
+                option.textContent = translateTemplateOptionName(item.name);
             tempTweakerSprite.append(option);
         });
         spriteColors.forEach( (item) => {
             let option = document.createElement('option');
                 option.value = item.id;
-                option.textContent = item.name;
+                option.textContent = translateTemplateOptionName(item.name);
             tempTweakerColor.append(option);
         });
         characterPortraits.forEach( (item) => {
             let option = document.createElement('option');
                 option.value = item.id;
-                option.textContent = item.name;
+                option.textContent = translateTemplateOptionName(item.name);
             tempTweakerPortrait.append(option);
         });
         classChangeSets.forEach( (item) => {
             let option = document.createElement('option');
                 option.value = item.id;
-                option.textContent = item.name;
+                option.textContent = translateTemplateOptionName(item.name);
             tempTweakerCcset.append(option);
         });
 
@@ -190,12 +336,14 @@ document.addEventListener('DOMContentLoaded', function() {
     function generateTempTweakerCodes(selector = null) {
         tempTweakerResult.innerHTML = '';
         let customTemplate = null;
-        if (tempTweakerTemplate.options[tempTweakerTemplate.selectedIndex].text.startsWith('Custom')) {
+        const selectedTemplateId = parseInt(tempTweakerTemplate.value, 10);
+        const isCustomTemplate = customTemplateIds.has(selectedTemplateId);
+        if (isCustomTemplate) {
             tempTweakerRace.parentNode.classList.remove('hidden');
             customTemplate = racialTypes.find((row) => row['id'] === parseInt(tempTweakerRace.value));
             tempTweakerVoice.parentNode.classList.remove('hidden');
-            if (selector && selector.id === 'tempTweakerRace') {
-                if ( customTemplate.classSet === 0) tempTweakerCcset.value = 0;
+            if (selector && (selector.id === 'tempTweakerRace' || selector.id === 'tempTweakerTemplate')) {
+                if (customTemplate.classSet === 0) tempTweakerCcset.value = 0;
                 else tempTweakerCcset.value = customTemplate.classSet;
                 tempTweakerVoice.value = customTemplate.voice;
             }
@@ -205,11 +353,11 @@ document.addEventListener('DOMContentLoaded', function() {
         }
 
         if (tempTweakerTemplate.value === '') {
-            tempTweakerResult.innerHTML = '<span class="red">No template selected</span>';
+            tempTweakerResult.innerHTML = '<span class="red">No hay ninguna plantilla seleccionada</span>';
         } else if ( tempTweakerSprite.value === '' && tempTweakerColor.value === '' && tempTweakerPortrait.value === '' && tempTweakerCcset.value === '' ) {
-            tempTweakerResult.innerHTML = '<span class="red">No tweaks selected</span>';
+            tempTweakerResult.innerHTML = '<span class="red">No se ha seleccionado ningún cambio</span>';
         } else if ( customTemplate && (tempTweakerSprite.value === '' || tempTweakerColor.value === '' || tempTweakerPortrait.value === '' ||  tempTweakerCcset.value === '')) {
-            tempTweakerResult.innerHTML = '<span class="red">Custom templates need to have a Sprite, Color, Portrait and Class change set selected</span>';
+            tempTweakerResult.innerHTML = '<span class="red">Las plantillas personalizadas requieren seleccionar sprite, color, retrato y conjunto de cambio de clase</span>';
         } else {
             let template = parseInt(tempTweakerTemplate.value);
             tempTweakerResult.innerHTML += '_C0 Cambiar plantilla (' + tempTweakerTemplate.options[tempTweakerTemplate.selectedIndex].text + ')';
@@ -267,9 +415,9 @@ document.addEventListener('DOMContentLoaded', function() {
 
         tempTweakerSwitchResult.innerHTML = '';
         if (tempTweakerSwitchRoster.value === '') {
-            tempTweakerSwitchResult.innerHTML = '<span class="red">No roster slot selected</span>';
+            tempTweakerSwitchResult.innerHTML = '<span class="red">No se ha indicado la posición de la unidad</span>';
         } else if (tempTweakerTemplate.value === '') {
-            tempTweakerSwitchResult.innerHTML = '<span class="red">No template selected in the tweaker section</span>';
+            tempTweakerSwitchResult.innerHTML = '<span class="red">No hay ninguna plantilla seleccionada in the tweaker section</span>';
         } else {
             let rosterSlot = parseInt(tempTweakerSwitchRoster.value);
             let template = parseInt(tempTweakerTemplate.value);
@@ -283,9 +431,9 @@ document.addEventListener('DOMContentLoaded', function() {
 
         classLvResult.innerHTML = '';
         if (!classLvClass.disabled && classLvClass.value === '') {
-            classLvResult.innerHTML = '<span class="red">No class selected</span>';
+            classLvResult.innerHTML = '<span class="red">No se ha seleccionado ninguna clase</span>';
         } else if ( classLvLevel.value === '' || classLvLevel.value < 1 || classLvLevel.value > 50 ) {
-            classLvResult.innerHTML = '<span class="red">No valid level set</span>';
+            classLvResult.innerHTML = '<span class="red">No se ha indicado un nivel válido</span>';
         } else if (classLvAll.checked) {
             let level = parseInt(classLvLevel.value);
             let exp = level/2 * (level - 1) * 40;
@@ -308,9 +456,9 @@ document.addEventListener('DOMContentLoaded', function() {
 
         chRenameResult.innerHTML = '';
         if (chRenameRoster.value === '') {
-            chRenameResult.innerHTML = '<span class="red">No roster slot selected</span>';
+            chRenameResult.innerHTML = '<span class="red">No se ha indicado la posición de la unidad</span>';
         } else if ( chRenameName.value === '' || chRenameName.value.length > 22 ) {
-            chRenameResult.innerHTML = '<span class="red">No valid name entered</span>';
+            chRenameResult.innerHTML = '<span class="red">No se ha introducido un nombre válido</span>';
         } else {
             let rosterSlot = parseInt(chRenameRoster.value);
             let newName = '␂' + chRenameName.value;
@@ -335,7 +483,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
         spTeachResult.innerHTML = '';
         if (spTeachRoster.value === '') {
-            spTeachResult.innerHTML = '<span class="red">No roster slot selected</span>';
+            spTeachResult.innerHTML = '<span class="red">No se ha indicado la posición de la unidad</span>';
         } else {
             let rosterSlot = parseInt(spTeachRoster.value);
             spTeachResult.innerHTML += '_C0 Enseñar hechizos a la unidad ' + rosterSlot;
@@ -835,6 +983,9 @@ document.addEventListener('DOMContentLoaded', function() {
             "name": "Personalizada 76"
         }
     ];
+
+    // Identificadores de las 76 plantillas personalizadas (independientes del idioma visible).
+    const customTemplateIds = new Set([35, 36, 37, 153, 239, 240, 247, 248, 255, 320, 321, 322, 323, 324, 325, 326, 327, 432, 433, 434, 435, 436, 437, 438, 439, 440, 441, 442, 443, 444, 445, 446, 447, 448, 449, 450, 451, 452, 453, 454, 455, 456, 457, 458, 459, 460, 461, 462, 463, 464, 465, 466, 467, 468, 469, 470, 471, 472, 473, 474, 475, 476, 477, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 488, 489, 503]);
 
     const racialTypes = [
         {
@@ -5595,15 +5746,12 @@ document.addEventListener('DOMContentLoaded', function() {
         }
     ];
 
-    loadGenerators();
-
-    loadTables();
+    loadTables().then(() => loadGenerators()).catch((error) => {
+        console.error('No se pudieron cargar los datos del editor de plantillas:', error);
+    });
 
     async function loadTables() {
-
-        fetchJSON(templatesJson).then(
-            data => templates = data
-        );
+        templates = await fetchJSON(templatesJson);
     }
 
 });
