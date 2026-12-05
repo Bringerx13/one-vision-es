@@ -156,13 +156,13 @@ document.addEventListener('DOMContentLoaded', function() {
             return templateOptionExactTranslations[name];
         }
 
-        const genderMatch = name.match(/^(Female|Male) (.+?)(?: (\\d+))?$/);
+        const genderMatch = name.match(/^(Female|Male) (.+?)(?: (\d+))?$/);
         if (genderMatch && templateGenderTranslations[genderMatch[2]]) {
             const genderIndex = genderMatch[1] === 'Female' ? 0 : 1;
             return templateGenderTranslations[genderMatch[2]][genderIndex] + (genderMatch[3] ? ' ' + genderMatch[3] : '');
         }
 
-        const numberedMatch = name.match(/^(.+?) (\\d+)$/);
+        const numberedMatch = name.match(/^(.+?) (\d+)$/);
         if (numberedMatch && templateOptionExactTranslations[numberedMatch[1]]) {
             return templateOptionExactTranslations[numberedMatch[1]] + ' ' + numberedMatch[2];
         }
@@ -171,7 +171,7 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 
     function translateTemplateOptionName(name) {
-        const parentheticalMatch = name.match(/^(.+?) \\(([^()]*)\\)$/);
+        const parentheticalMatch = name.match(/^(.+?) \(([^()]*)\)$/);
         if (parentheticalMatch) {
             const base = translateTemplateOptionBase(parentheticalMatch[1]);
             const suffix = templateSuffixTranslations[parentheticalMatch[2]] || parentheticalMatch[2];
