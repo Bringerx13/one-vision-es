@@ -212,7 +212,7 @@ document.addEventListener('DOMContentLoaded', function() {
             tempTweakerResult.innerHTML = '<span class="red">Custom templates need to have a Sprite, Color, Portrait and Class change set selected</span>';
         } else {
             let template = parseInt(tempTweakerTemplate.value);
-            tempTweakerResult.innerHTML += '_C0 Template Change (' + tempTweakerTemplate.options[tempTweakerTemplate.selectedIndex].text + ')';
+            tempTweakerResult.innerHTML += '_C0 Cambiar plantilla (' + tempTweakerTemplate.options[tempTweakerTemplate.selectedIndex].text + ')';
             if (tempTweakerSprite.value !== '') {
                 let sprite = parseInt(tempTweakerSprite.value);
                 tempTweakerResult.innerHTML += '<br>_L 0x00' + decToHex(parseInt('4B138C', 16) + templateAddressOffset + 64 * (template - 1), 3) + ' 0x000000' + decToHex(sprite, 1);
@@ -273,7 +273,7 @@ document.addEventListener('DOMContentLoaded', function() {
         } else {
             let rosterSlot = parseInt(tempTweakerSwitchRoster.value);
             let template = parseInt(tempTweakerTemplate.value);
-            tempTweakerSwitchResult.innerHTML += '_C0 Change Unit ' + rosterSlot + ' template to ' + tempTweakerTemplate.options[tempTweakerTemplate.selectedIndex].text;
+            tempTweakerSwitchResult.innerHTML += '_C0 Cambiar plantilla de unidad ' + rosterSlot + ' a la plantilla ' + tempTweakerTemplate.options[tempTweakerTemplate.selectedIndex].text;
             tempTweakerSwitchResult.innerHTML += '<br>_L 0x10' + decToHex(parseInt('2D84A4', 16) + 1164 * (rosterSlot - 1), 3) + ' 0x0000' + decToHex(template, 2);
         }
     }
@@ -289,7 +289,7 @@ document.addEventListener('DOMContentLoaded', function() {
         } else if (classLvAll.checked) {
             let level = parseInt(classLvLevel.value);
             let exp = level/2 * (level - 1) * 40;
-            classLvResult.innerHTML += '_C0 Set All Classes to level ' + classLvLevel.value;
+            classLvResult.innerHTML += '_C0 Establecer todas las clases en nivel ' + classLvLevel.value;
             classLvResult.innerHTML += '<br>_L 0x402E7E90 0x00500002';
             classLvResult.innerHTML += '<br>_L 0x000000' + decToHex(level, 1) + ' 0x00000000';
             classLvResult.innerHTML += '<br>_L 0x402E7E94 0x00500002';
@@ -298,7 +298,7 @@ document.addEventListener('DOMContentLoaded', function() {
             let targetClass = parseInt(classLvClass.value);
             let level = parseInt(classLvLevel.value);
             let exp = level/2 * (level - 1) * 40;
-            classLvResult.innerHTML += '_C0 Set ' + classLvClass.options[classLvClass.selectedIndex].text + ' to level ' + classLvLevel.value;
+            classLvResult.innerHTML += '_C0 Establecer ' + classLvClass.options[classLvClass.selectedIndex].text + ' en nivel ' + classLvLevel.value;
             classLvResult.innerHTML += '<br>_L 0x20' + decToHex(parseInt('2E7E98', 16) + 8 * (targetClass - 1), 3) + ' 0x000000' + decToHex(level, 1);
             classLvResult.innerHTML += '<br>_L 0x20' + decToHex(parseInt('2E7E9C', 16) + 8 * (targetClass - 1), 3) + ' 0x0000' + decToHex(exp, 2);
         }
@@ -314,7 +314,7 @@ document.addEventListener('DOMContentLoaded', function() {
         } else {
             let rosterSlot = parseInt(chRenameRoster.value);
             let newName = '␂' + chRenameName.value;
-            chRenameResult.innerHTML += '_C0 Rename Unit ' + chRenameRoster.value + ' to ' + chRenameName.value;
+            chRenameResult.innerHTML += '_C0 Cambiar nombre de unidad ' + chRenameRoster.value + ' a ' + chRenameName.value;
             let nameSegment = '';
             for (let i = 0; i < 24; i++) {
                 if (newName.charAt(i))
@@ -338,7 +338,7 @@ document.addEventListener('DOMContentLoaded', function() {
             spTeachResult.innerHTML = '<span class="red">No roster slot selected</span>';
         } else {
             let rosterSlot = parseInt(spTeachRoster.value);
-            spTeachResult.innerHTML += '_C0 Set Learned Spells For Unit ' + rosterSlot;
+            spTeachResult.innerHTML += '_C0 Enseñar hechizos a la unidad ' + rosterSlot;
             let selectedSpellIds = [];
             let selectedSpells = document.querySelectorAll('#spTeachSpells input[id]:checked');
             selectedSpells.forEach( (element) => {
@@ -839,7 +839,7 @@ document.addEventListener('DOMContentLoaded', function() {
     const racialTypes = [
         {
             'id': 1,
-            'name': 'Human Male',
+            'name': 'Humano (masculino)',
             'large': false,
             'race': 1,
             'gender': 0,
@@ -852,7 +852,7 @@ document.addEventListener('DOMContentLoaded', function() {
         },
         {
             'id': 2,
-            'name': 'Human Female',
+            'name': 'Humano (femenino)',
             'large': false,
             'race': 1,
             'gender': 1,
@@ -865,7 +865,7 @@ document.addEventListener('DOMContentLoaded', function() {
         },
         {
             'id': 3,
-            'name': 'Hawkman Male',
+            'name': 'Hombre halcón (masculino)',
             'large': false,
             'race': 1,
             'gender': 0,
@@ -878,7 +878,7 @@ document.addEventListener('DOMContentLoaded', function() {
         },
         {
             'id': 4,
-            'name': 'Hawkman Female',
+            'name': 'Hombre halcón (femenino)',
             'large': false,
             'race': 1,
             'gender': 1,
@@ -891,7 +891,7 @@ document.addEventListener('DOMContentLoaded', function() {
         },
         {
             'id': 5,
-            'name': 'Lizardfolk Male',
+            'name': 'Reptiliano (masculino)',
             'large': false,
             'race': 3,
             'gender': 0,
@@ -904,7 +904,7 @@ document.addEventListener('DOMContentLoaded', function() {
         },
         {
             'id': 6,
-            'name': 'Lizardfolk Female',
+            'name': 'Reptiliano (femenino)',
             'large': false,
             'race': 3,
             'gender': 1,
@@ -943,7 +943,7 @@ document.addEventListener('DOMContentLoaded', function() {
         },
         {
             'id': 9,
-            'name': 'Skeleton Male',
+            'name': 'Esqueleto (masculino)',
             'large': false,
             'race': 8,
             'gender': 0,
@@ -956,7 +956,7 @@ document.addEventListener('DOMContentLoaded', function() {
         },
         {
             'id': 10,
-            'name': 'Skeleton Female',
+            'name': 'Esqueleto (femenino)',
             'large': false,
             'race': 8,
             'gender': 1,
@@ -969,7 +969,7 @@ document.addEventListener('DOMContentLoaded', function() {
         },
         {
             'id': 11,
-            'name': 'Ghost Male',
+            'name': 'Fantasma (masculino)',
             'large': false,
             'race': 8,
             'gender': 0,
@@ -982,7 +982,7 @@ document.addEventListener('DOMContentLoaded', function() {
         },
         {
             'id': 12,
-            'name': 'Ghost Female',
+            'name': 'Fantasma (femenino)',
             'large': false,
             'race': 8,
             'gender': 1,
@@ -995,7 +995,7 @@ document.addEventListener('DOMContentLoaded', function() {
         },
         {
             'id': 13,
-            'name': 'Faerie',
+            'name': 'Hada',
             'large': false,
             'race': 7,
             'gender': 1,
@@ -1021,7 +1021,7 @@ document.addEventListener('DOMContentLoaded', function() {
         },
         {
             'id': 15,
-            'name': 'Pumpkinhead Male',
+            'name': 'Calabaza viviente (masculino)',
             'large': false,
             'race': 9,
             'gender': 0,
@@ -1034,7 +1034,7 @@ document.addEventListener('DOMContentLoaded', function() {
         },
         {
             'id': 16,
-            'name': 'Pumpkinhead Female',
+            'name': 'Calabaza viviente (femenino)',
             'large': false,
             'race': 9,
             'gender': 1,
@@ -1047,7 +1047,7 @@ document.addEventListener('DOMContentLoaded', function() {
         },
         {
             'id': 17,
-            'name': 'Dragon',
+            'name': 'Dragón',
             'large': true,
             'race': 4,
             'gender': 0,
@@ -1060,7 +1060,7 @@ document.addEventListener('DOMContentLoaded', function() {
         },
         {
             'id': 18,
-            'name': 'Hydra',
+            'name': 'Hidra',
             'large': true,
             'race': 4,
             'gender': 0,
@@ -1073,7 +1073,7 @@ document.addEventListener('DOMContentLoaded', function() {
         },
         {
             'id': 19,
-            'name': 'Gryphon',
+            'name': 'Grifo',
             'large': true,
             'race': 2,
             'gender': 0,
@@ -1086,7 +1086,7 @@ document.addEventListener('DOMContentLoaded', function() {
         },
         {
             'id': 20,
-            'name': 'Cockatrice',
+            'name': 'Cocatriz',
             'large': true,
             'race': 2,
             'gender': 0,
@@ -1099,7 +1099,7 @@ document.addEventListener('DOMContentLoaded', function() {
         },
         {
             'id': 21,
-            'name': 'Octopus',
+            'name': 'Pulpo',
             'large': true,
             'race': 2,
             'gender': 0,
@@ -1112,7 +1112,7 @@ document.addEventListener('DOMContentLoaded', function() {
         },
         {
             'id': 22,
-            'name': 'Cyclops',
+            'name': 'Cíclope',
             'large': true,
             'race': 2,
             'gender': 0,
@@ -1125,7 +1125,7 @@ document.addEventListener('DOMContentLoaded', function() {
         },
         {
             'id': 23,
-            'name': 'Golem',
+            'name': 'Gólem',
             'large': true,
             'race': 9,
             'gender': 0,
@@ -1141,31 +1141,31 @@ document.addEventListener('DOMContentLoaded', function() {
     const voiceTypes = [
         {
             'id': 0,
-            'name': 'Male (younger)'
+            'name': 'Hombre (joven)'
         },
         {
             'id': 1,
-            'name': 'Male (older)'
+            'name': 'Hombre (adulto)'
         },
         {
             'id': 2,
-            'name': 'Female (younger)'
+            'name': 'Mujer (joven)'
         },
         {
             'id': 3,
-            'name': 'Female (older)'
+            'name': 'Mujer (adulta)'
         },
         {
             'id': 4,
-            'name': 'Undead'
+            'name': 'No muerto'
         },
         {
             'id': 5,
-            'name': 'Flying Beast'
+            'name': 'Bestia voladora'
         },
         {
             'id': 6,
-            'name': 'Beast'
+            'name': 'Bestia'
         },
         {
             'id': 7,
