@@ -86,6 +86,7 @@ document.addEventListener('DOMContentLoaded', function() {
         'Old Witch': 'Bruja anciana',
         'Cloud/Earth/Flame/Flood Dragon': 'Dragón de nube/tierra/fuego/agua',
         'Catiua Dark': 'Catiua oscura',
+        'Catiua Princess': 'Catiua princesa',
         'Bearded Man': 'Hombre barbudo',
         'Bearded Senator': 'Senador barbudo',
         'Senator': 'Senador',
@@ -147,6 +148,7 @@ document.addEventListener('DOMContentLoaded', function() {
         'serious': 'serio',
         'tortured': 'torturado',
         'undead': 'no muerta',
+        'fake': 'falsa',
         'zombie': 'zombi',
         'lich': 'liche'
     };
@@ -171,6 +173,9 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 
     function translateTemplateOptionName(name) {
+        if (templateOptionExactTranslations[name]) {
+            return templateOptionExactTranslations[name];
+        }
         const parentheticalMatch = name.match(/^(.+?) \(([^()]*)\)$/);
         if (parentheticalMatch) {
             const base = translateTemplateOptionBase(parentheticalMatch[1]);
@@ -350,6 +355,9 @@ document.addEventListener('DOMContentLoaded', function() {
         } else {
             tempTweakerRace.parentNode.classList.add('hidden');
             tempTweakerVoice.parentNode.classList.add('hidden');
+            if (selector && selector.id === 'tempTweakerTemplate') {
+                tempTweakerCcset.value = '';
+            }
         }
 
         if (tempTweakerTemplate.value === '') {
