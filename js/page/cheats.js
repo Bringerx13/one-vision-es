@@ -48,6 +48,7 @@ document.addEventListener('DOMContentLoaded', function() {
         'Flood Dragon': 'Dragón de agua',
         'Frost Dragon': 'Dragón de hielo',
         'Storm Dragon': 'Dragón de tormenta',
+        'Thunder Dragon': 'Dragón del trueno',
         'Old Sorcerer': 'Hechicero anciano',
         'Old Sorceress': 'Hechicera anciana',
         'Clay Golem': 'Gólem de arcilla',
@@ -86,6 +87,8 @@ document.addEventListener('DOMContentLoaded', function() {
         'Old Witch': 'Bruja anciana',
         'Cloud/Earth/Flame/Flood Dragon': 'Dragón de nube/tierra/fuego/agua',
         'Catiua Dark': 'Catiua oscura',
+        'Dark Catiua': 'Catiua oscura',
+        'Princess Catiua': 'Catiua princesa',
         'Catiua Princess': 'Catiua princesa',
         'Bearded Man': 'Hombre barbudo',
         'Bearded Senator': 'Senador barbudo',
@@ -94,6 +97,9 @@ document.addEventListener('DOMContentLoaded', function() {
         'Duke Ronway': 'Duque Ronway',
         'Zombie Knight': 'Caballero zombi',
         'Zombie Necromancer': 'Nigromante zombi',
+        'Villager': 'Aldeano',
+        'Young Hobyrim': 'Hobyrim joven',
+        'Gold Terror Knight': 'Caballero tétrico dorado',
         'Dark Skinned Hawkman': 'Hombre halcón de piel oscura',
         'Player Faction (green/blue)': 'Facción del jugador (verde/azul)',
         'Bakram (purple/red)': 'Bakram (morado/rojo)',
@@ -179,7 +185,20 @@ document.addEventListener('DOMContentLoaded', function() {
         const parentheticalMatch = name.match(/^(.+?) \(([^()]*)\)$/);
         if (parentheticalMatch) {
             const base = translateTemplateOptionBase(parentheticalMatch[1]);
-            const suffix = templateSuffixTranslations[parentheticalMatch[2]] || parentheticalMatch[2];
+            let suffix = templateSuffixTranslations[parentheticalMatch[2]] || parentheticalMatch[2];
+            const feminineSubjects = ['Little Girl', 'Woman', 'Old Woman', 'Catiua', 'Olivya', 'Arycelle', 'Cerya', 'Sherri', 'Cistina', 'Ravness', 'Ozma', 'Iuria', 'Mannaflora', 'Queen Vernotta'];
+            const isFeminine = feminineSubjects.some((subject) => parentheticalMatch[1] === subject || parentheticalMatch[1].startsWith(subject + ' '));
+            if (isFeminine) {
+                const feminineSuffixes = {
+                    'excited': 'emocionada',
+                    'wounded': 'herida',
+                    'dead': 'muerta',
+                    'chaotic': 'caótica',
+                    'serious': 'seria',
+                    'tortured': 'torturada'
+                };
+                suffix = feminineSuffixes[parentheticalMatch[2]] || suffix;
+            }
             return base + ' (' + suffix + ')';
         }
         return translateTemplateOptionBase(name);
