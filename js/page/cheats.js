@@ -70,7 +70,7 @@ document.addEventListener('DOMContentLoaded', function() {
         'Kunoichi': 'Kunoichi',
         'Ninja': 'Ninja',
         'Valkyrie': 'Valquiria',
-        'Rune Fencer': 'Espadachín mágico',
+        'Rune Fencer': 'Hoja Mágica',
         'Enchantress': 'Hechicera',
         'Wizard': 'Mago',
         'Cockatrice': 'Cocatriz',
@@ -4702,7 +4702,7 @@ document.addEventListener('DOMContentLoaded', function() {
         },
         {
             'id': 5,
-            'name': 'Espadachín Mágico/Valquiria'
+            'name': 'Hoja Mágica/Valquiria'
         },
         {
             'id': 6,
