@@ -12,10 +12,10 @@
         "int": 1,
         "mnd": 0,
         "res": 0,
-        "question": "You brew an arcane elixir. What power will it hold?",
-        "al": "Order and obedience.",
-        "ac": "Concession and regret.",
-        "ar": "Liberty and turmoil.",
+        "question": "Preparas un elixir arcano. ¿Qué poder contendrá?",
+        "al": "Orden y obediencia.",
+        "ac": "Concesión y arrepentimiento.",
+        "ar": "Libertad y caos.",
         "img": "the_magician"
     },
     {
@@ -31,10 +31,10 @@
         "int": 0,
         "mnd": 1,
         "res": 0,
-        "question": "All men have flaws. Which of yours would you remedy?",
-        "al": "My sloth.",
-        "ac": "My envy.",
-        "ar": "My pride.",
+        "question": "Todos tenemos defectos. ¿Cuál de los tuyos corregirías?",
+        "al": "Mi pereza.",
+        "ac": "Mi envidia.",
+        "ar": "Mi orgullo.",
         "img": "high_priestess"
     },
     {
@@ -50,10 +50,10 @@
         "int": 0,
         "mnd": 0,
         "res": 0,
-        "question": "In what thing do you stand above all others?",
-        "al": "My beauty.",
-        "ac": "My wealth.",
-        "ar": "My wisdom.",
+        "question": "¿En qué aspecto destacas por encima de los demás?",
+        "al": "Mi belleza.",
+        "ac": "Mi riqueza.",
+        "ar": "Mi sabiduría.",
         "img": "the_empress"
     },
     {
@@ -69,10 +69,10 @@
         "int": 0,
         "mnd": 0,
         "res": 0,
-        "question": "The people of your kingdom rise against you. What course do you take?",
-        "al": "Treat for peace.",
-        "ac": "Rally my armies.",
-        "ar": "Abdicate the throne.",
+        "question": "El pueblo de tu reino se alza contra ti. ¿Qué harás?",
+        "al": "Negociar la paz.",
+        "ac": "Reunir a mis ejércitos.",
+        "ar": "Abdicar del trono.",
         "img": "the_emperor"
     },
     {
@@ -88,10 +88,10 @@
         "int": 0,
         "mnd": 1,
         "res": 0,
-        "question": "Of the many evils men do, which is the most necessary?",
-        "al": "Deceiving others.",
-        "ac": "Sacrificing others.",
-        "ar": "Stealing from others.",
+        "question": "De todos los males que cometen las personas, ¿cuál es el más necesario?",
+        "al": "Engañar a los demás.",
+        "ac": "Sacrificar a otros.",
+        "ar": "Robar a los demás.",
         "img": "the_hierophant"
     },
     {
@@ -107,10 +107,10 @@
         "int": 0,
         "mnd": 0,
         "res": 1,
-        "question": "What do you seek in a lover?",
-        "al": "Wisdom and ability.",
-        "ac": "Wealth and power.",
-        "ar": "Youth and beauty.",
+        "question": "¿Qué buscas en una pareja?",
+        "al": "Sabiduría y habilidad.",
+        "ac": "Riqueza y poder.",
+        "ar": "Juventud y belleza.",
         "img": "the_lovers"
     },
     {
@@ -126,10 +126,10 @@
         "int": 0,
         "mnd": 0,
         "res": 0,
-        "question": "How do you define victory?",
-        "al": "Vanquishing my foes.",
-        "ac": "Ending the conflict.",
-        "ar": "Preserving my allies.",
+        "question": "¿Cómo defines la victoria?",
+        "al": "Derrotar a mis enemigos.",
+        "ac": "Poner fin al conflicto.",
+        "ar": "Proteger a mis aliados.",
         "img": "the_chariot"
     },
     {
@@ -145,10 +145,10 @@
         "int": 0,
         "mnd": 0,
         "res": 0,
-        "question": "All men hold darkness in their hearts. What lurks in yours?",
-        "al": "Vengeance for family.",
-        "ac": "Vengeance for friends.",
-        "ar": "Vengeance for country.",
+        "question": "Todos llevamos oscuridad en el corazón. ¿Qué se esconde en el tuyo?",
+        "al": "Venganza por mi familia.",
+        "ac": "Venganza por mis amigos.",
+        "ar": "Venganza por mi país.",
         "img": "strength"
     },
     {
@@ -164,10 +164,10 @@
         "int": 1,
         "mnd": 0,
         "res": 0,
-        "question": "A sage will grant you a single piece of wisdom. What would you learn of him?",
-        "al": "The secret of wealth.",
-        "ac": "The secret of victory.",
-        "ar": "The secret of winning hearts.",
+        "question": "Un sabio te ofrecerá una sola enseñanza. ¿Qué te gustaría aprender de él?",
+        "al": "El secreto de la riqueza.",
+        "ac": "El secreto de la victoria.",
+        "ar": "El secreto de ganarse el afecto de los demás.",
         "img": "the_hermit"
     },
     {
@@ -183,10 +183,10 @@
         "int": 0,
         "mnd": 0,
         "res": 0,
-        "question": "You stand at the end of a hard-fought battle. Why have your forces lost?",
-        "al": "Inadequate troops.",
-        "ac": "Poor leadership.",
-        "ar": "Ill luck.",
+        "question": "Al final de una batalla encarnizada, tus fuerzas han sido derrotadas. ¿Por qué?",
+        "al": "Por tener tropas insuficientes.",
+        "ac": "Por un mal liderazgo.",
+        "ar": "Por mala suerte.",
         "img": "wheel_of_fortune"
     },
     {
@@ -202,10 +202,10 @@
         "int": 0,
         "mnd": 0,
         "res": 0,
-        "question": "How would you bring together two disparate clans?",
-        "al": "By force.",
-        "ac": "By religion.",
-        "ar": "By diplomacy.",
+        "question": "¿Cómo unirías a dos clanes enfrentados?",
+        "al": "Por la fuerza.",
+        "ac": "Mediante la religión.",
+        "ar": "Mediante la diplomacia.",
         "img": "justice"
     },
     {
@@ -221,10 +221,10 @@
         "int": 0,
         "mnd": 0,
         "res": 0,
-        "question": "You stand poised to take the life of another. Why do you attempt this dire act?",
-        "al": "To satisfy revenge.",
-        "ac": "To defend my honor.",
-        "ar": "To defend my life.",
+        "question": "Estás a punto de quitarle la vida a alguien. ¿Por qué cometerías un acto tan terrible?",
+        "al": "Para satisfacer mi venganza.",
+        "ac": "Para defender mi honor.",
+        "ar": "Para defender mi vida.",
         "img": "the_hangedman"
     },
     {
@@ -240,10 +240,10 @@
         "int": 0,
         "mnd": 0,
         "res": 0,
-        "question": "In the final reckoning, who will prove false?",
-        "al": "My king.",
-        "ac": "My beloved.",
-        "ar": "My dearest friend.",
+        "question": "Cuando llegue el momento de la verdad, ¿quién resultará ser un traidor?",
+        "al": "Mi rey.",
+        "ac": "Mi ser amado.",
+        "ar": "Mi mejor amigo.",
         "img": "death"
     },
     {
@@ -259,10 +259,10 @@
         "int": 0,
         "mnd": 0,
         "res": 2,
-        "question": "Your reckless plan has ended in disaster. What has it cost you?",
-        "al": "My friends and beloved.",
-        "ac": "My position and honor.",
-        "ar": "My family and fortune.",
+        "question": "Tu plan temerario ha acabado en desastre. ¿Qué has perdido?",
+        "al": "A mis amigos y a mi ser amado.",
+        "ac": "Mi posición y mi honor.",
+        "ar": "Mi familia y mi fortuna.",
         "img": "temperance"
     },
     {
@@ -278,10 +278,10 @@
         "int": 0,
         "mnd": 0,
         "res": 0,
-        "question": "A devil will grant you any wish... for a price. What are you willing to endure?",
-        "al": "Grotesque disfigurement.",
-        "ac": "Complete isolation.",
-        "ar": "Relentless fear.",
+        "question": "Un demonio concederá cualquier deseo... a cambio de un precio. ¿Qué estarías dispuesto a soportar?",
+        "al": "Una desfiguración grotesca.",
+        "ac": "El aislamiento absoluto.",
+        "ar": "Un miedo incesante.",
         "img": "the_devil"
     },
     {
@@ -297,10 +297,10 @@
         "int": 0,
         "mnd": 0,
         "res": 0,
-        "question": "A fire engulfs your home. Whom do you save from the flames?",
-        "al": "My beloved.",
-        "ac": "My child.",
-        "ar": "My parents.",
+        "question": "Un incendio envuelve tu hogar. ¿A quién salvarías de las llamas?",
+        "al": "A mi ser amado.",
+        "ac": "A mi hijo.",
+        "ar": "A mis padres.",
         "img": "the_tower"
     },
     {
@@ -316,10 +316,10 @@
         "int": 0,
         "mnd": 0,
         "res": 0,
-        "question": "Stars shoot across the night sky. For what do you wish?",
-        "al": "Success for my friends.",
-        "ac": "Happiness for myself.",
-        "ar": "Peace for the world.",
+        "question": "Estrellas fugaces cruzan el cielo nocturno. ¿Qué deseo pedirías?",
+        "al": "Éxito para mis amigos.",
+        "ac": "Felicidad para mí.",
+        "ar": "Paz para el mundo.",
         "img": "the_star"
     },
     {
@@ -335,10 +335,10 @@
         "int": 0,
         "mnd": 0,
         "res": 0,
-        "question": "In a fit of passion, you take your friend's lover. What will you do next?",
-        "al": "Keep the lover for my own.",
-        "ac": "Savor the moment.",
-        "ar": "Put it from my mind.",
+        "question": "En un arrebato de pasión, te quedas con la pareja de un amigo. ¿Qué harás ahora?",
+        "al": "Quedarme con esa persona.",
+        "ac": "Disfrutar del momento.",
+        "ar": "Olvidarme del asunto.",
         "img": "the_moon"
     },
     {
@@ -354,10 +354,10 @@
         "int": 0,
         "mnd": 0,
         "res": 0,
-        "question": "You stand at the end of a hard-fought battle. To what do you owe your victory?",
-        "al": "My own ability.",
-        "ac": "The strength of my allies.",
-        "ar": "The grace of god.",
+        "question": "Al final de una batalla encarnizada, has vencido. ¿A qué atribuyes tu victoria?",
+        "al": "A mi propia habilidad.",
+        "ac": "A la fuerza de mis aliados.",
+        "ar": "A la gracia divina.",
         "img": "the_sun"
     },
     {
@@ -373,10 +373,10 @@
         "int": 0,
         "mnd": 0,
         "res": 0,
-        "question": "The man who slew your family stands chained before you. What punishment will you mete out?",
-        "al": "Imprisonment.",
-        "ac": "Beheading.",
-        "ar": "Banishment.",
+        "question": "El hombre que asesinó a tu familia está encadenado ante ti. ¿Qué castigo le impondrás?",
+        "al": "Prisión.",
+        "ac": "Decapitación.",
+        "ar": "Destierro.",
         "img": "judgement"
     },
     {
@@ -392,10 +392,10 @@
         "int": 0,
         "mnd": 0,
         "res": 2,
-        "question": "What is god to you?",
-        "al": "An exemplar.",
-        "ac": "A weapon.",
-        "ar": "An illusion.",
+        "question": "¿Qué representa Dios para ti?",
+        "al": "Un ejemplo a seguir.",
+        "ac": "Un arma.",
+        "ar": "Una ilusión.",
         "img": "the_world"
     },
     {
@@ -411,10 +411,10 @@
         "int": 0,
         "mnd": 0,
         "res": 1,
-        "question": "You are about to embark on a long journey. Whom do you want at your side?",
-        "al": "My family.",
-        "ac": "My beloved.",
-        "ar": "My friend.",
+        "question": "Estás a punto de emprender un largo viaje. ¿A quién querrías a tu lado?",
+        "al": "A mi familia.",
+        "ac": "A mi ser amado.",
+        "ar": "A mi amigo.",
         "img": "the_fool"
     }
 ]
