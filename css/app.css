@@ -3841,3 +3841,34 @@ ol li:before {
     margin: 10px 20px 15px;
   }
 }
+
+
+/* Ajustes de anchura para los controles traducidos del editor de plantillas. */
+.page-cheats #templateTweaker .accordion-content .generator .input-group > div {
+  min-width: 0;
+}
+.page-cheats #templateTweaker .accordion-content .generator .input-group > div.width-1-4 {
+  width: 50%;
+}
+.page-cheats #templateTweaker .accordion-content .generator .input-group label {
+  display: block;
+  max-width: 100%;
+  line-height: 1.25;
+  overflow-wrap: break-word;
+}
+.page-cheats #templateTweaker .accordion-content .generator .input-group select {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+.page-cheats #templateTweaker .accordion-content .generator .input-group > div.template-result {
+  width: 100%;
+}
+.page-cheats #templateTweaker .accordion-content .generator p.result {
+  box-sizing: border-box;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-wrap: anywhere;
+}
