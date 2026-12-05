@@ -11,6 +11,7 @@ document.addEventListener('DOMContentLoaded', function() {
         tempTweakerSprite = document.getElementById('tempTweakerSprite'),
         tempTweakerColor = document.getElementById('tempTweakerColor'),
         tempTweakerPortrait = document.getElementById('tempTweakerPortrait'),
+        tempTweakerPortraitInfo = document.getElementById('tempTweakerPortraitInfo'),
         tempTweakerCcset = document.getElementById('tempTweakerCcset'),
         tempTweakerResult = document.getElementById('tempTweakerResult'),
         tempTweakerSwitchRoster = document.getElementById('tempTweakerSwitchRoster'),
@@ -261,8 +262,12 @@ document.addEventListener('DOMContentLoaded', function() {
             element.addEventListener('change', () => {
                 generateTempTweakerCodes(element);
                 generateTempTweakerSwitchCodes();
+                if (element === tempTweakerPortrait) {
+                    updateTempTweakerPortraitInfo();
+                }
             });
         });
+        updateTempTweakerPortraitInfo();
         templateTweaker.querySelectorAll('input').forEach( (element) => {
             element.oninput = function(){
                 generateTempTweakerSwitchCodes();
@@ -358,6 +363,20 @@ document.addEventListener('DOMContentLoaded', function() {
                 generateSpTeachCodes();
             };
         });
+    }
+
+    function updateTempTweakerPortraitInfo() {
+        if (!tempTweakerPortraitInfo) return;
+
+        if (tempTweakerPortrait.value === '') {
+            tempTweakerPortraitInfo.textContent = 'No se ha seleccionado ningún retrato.';
+            return;
+        }
+
+        const selectedOption = tempTweakerPortrait.options[tempTweakerPortrait.selectedIndex];
+        const selectedName = selectedOption ? selectedOption.textContent : 'Retrato';
+        tempTweakerPortraitInfo.textContent = 'Retrato seleccionado: ' + selectedName +
+            ' (ID ' + tempTweakerPortrait.value + ').';
     }
 
     function generateTempTweakerCodes(selector = null) {
