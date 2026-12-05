@@ -61,7 +61,7 @@ const elements = {
         'res': ''
     },
     '10': {
-        'name': 'Necromancy',
+        'name': 'Nigromancia',
         'icon': 'img/icons/element-dark.png',
         'icon-crop': 'img/icons/element-dark-crop.png',
         'res': ''
@@ -1461,78 +1461,78 @@ const statusEffects = {
 
 const abilityType = {
     '0': {
-        'name': 'Item Effect',
+        'name': 'Efecto de objeto',
         'icon': 'img/icons/ability-item.png'
     },
     '1': {
-        'name': 'Air Magic',
+        'name': 'Magia de aire',
         'icon': 'img/icons/element-air.png'
     },
     '2': {
-        'name': 'Earth Magic',
+        'name': 'Magia de tierra',
         'icon': 'img/icons/element-earth.png'
     },
     '3': {
-        'name': 'Lightning Magic',
+        'name': 'Magia de rayo',
         'icon': 'img/icons/element-lightning.png'
     },
     '4': {
-        'name': 'Water Magic',
+        'name': 'Magia de agua',
         'icon': 'img/icons/element-water.png'
     },
     '5': {
-        'name': 'Fire Magic',
+        'name': 'Magia de fuego',
         'icon': 'img/icons/element-fire.png'
     },
     '6': {
-        'name': 'Ice Magic',
+        'name': 'Magia de hielo',
         'icon': 'img/icons/element-ice.png'
     },
     '7': {
-        'name': 'Divine Magic',
+        'name': 'Magia divina',
         'icon': 'img/icons/element-light.png'
     },
     '8': {
-        'name': 'Dark Magic',
+        'name': 'Magia oscura',
         'icon': 'img/icons/element-dark.png'
     },
     '9': {
-        'name': 'Draconic Magic',
+        'name': 'Magia dracónica',
         'icon': 'img/icons/ability-draconic.png'
     },
     '9s': {
-        'name': 'Draconic Magic',
+        'name': 'Magia dracónica',
         'icon': 'img/icons/ability-draconic.png'
     },
     '10': {
-        'name': 'Necromancy',
+        'name': 'Nigromancia',
         'icon': 'img/icons/ability-necromancy.png'
     },
     '11': {
         'name': '—'
     },
     '12': {
-        'name': 'Art of War',
+        'name': 'Arte de Guerra',
         'icon': 'img/icons/ability-artofwar.png'
     },
     '12n': {
-        'name': 'Art of War - Ninjutsu',
+        'name': 'Arte de Guerra - Ninjutsu',
         'icon': 'img/icons/ability-ninjutsu.png'
     },
     '12d': {
-        'name': 'Art of War - Dances',
+        'name': 'Arte de Guerra - Danzas',
         'icon': 'img/icons/ability-wardance.png'
     },
     '12s': {
-        'name': 'Art of War - Songs',
+        'name': 'Arte de Guerra - Canciones',
         'icon': 'img/icons/ability-song.png'
     },
     '12b': {
-        'name': 'Art of War - Grenades',
+        'name': 'Arte de Guerra - Granadas',
         'icon': 'img/icons/ability-bomb.png'
     },
     '12g': {
-        'name': 'Art of War - Geomancy',
+        'name': 'Arte de Guerra - Geomancia',
         'icon': 'img/icons/ability-geomancy.png'
     },
     '13': {
@@ -1545,108 +1545,108 @@ const abilityType = {
         'name': '—'
     },
     '16': {
-        'name': 'Item Effect',
+        'name': 'Efecto de objeto',
         'icon': 'img/icons/ability-item.png'
     },
     '17': {
-        'name': 'Trap',
+        'name': 'Trampa',
         'icon': 'img/icons/ability-trap.png'
     },
     '18': {
-        'name': 'Special Ability',
+        'name': 'Habilidad especial',
         'icon': 'img/icons/ability-special.png'
     },
     '19': {
-        'name': 'Action Ability',
+        'name': 'Habilidad de acción',
         'icon': 'img/icons/ability-action.png'
     },
     '20': {
-        'name': 'Event Effect'
+        'name': 'Efecto de evento'
     },
     '21': {
         'name': '—'
     },
     '22': {
-        'name': 'Fist Finisher',
+        'name': 'Técnica final de puño',
         'icon': 'img/icons/equip-claw.png'
     },
     '23': {
-        'name': 'Dagger Finisher',
+        'name': 'Técnica final de daga',
         'icon': 'img/icons/equip-dagger.png'
     },
     '24': {
-        'name': '1H Sword Finisher',
+        'name': 'Técnica final de espada de 1 mano',
         'icon': 'img/icons/equip-sword1h.png'
     },
     '25': {
-        'name': '2H Sword Finisher',
+        'name': 'Técnica final de espada de 2 manos',
         'icon': 'img/icons/equip-sword2h.png'
     },
     '26': {
-        'name': 'Axe Finisher',
+        'name': 'Técnica final de hacha',
         'icon': 'img/icons/equip-axe1h.png'
     },
     '27': {
-        'name': 'Finisher'
+        'name': 'Técnica final'
     },
     '28': {
-        'name': 'Spear Finisher',
+        'name': 'Técnica final de lanza',
         'icon': 'img/icons/equip-spear2h.png'
     },
     '29': {
-        'name': 'Hammer Finisher',
+        'name': 'Técnica final de martillo',
         'icon': 'img/icons/equip-hammer2h.png'
     },
     '30': {
-        'name': 'Finisher'
+        'name': 'Técnica final'
     },
     '31': {
-        'name': '1H Katana Finisher',
+        'name': 'Técnica final de katana de 1 mano',
         'icon': 'img/icons/equip-katana1h.png'
     },
     '32': {
-        'name': '2H Katana Finisher',
+        'name': 'Técnica final de katana de 2 manos',
         'icon': 'img/icons/equip-katana2h.png'
     },
     '33': {
-        'name': 'Cudgel Finisher',
+        'name': 'Técnica final de maza',
         'icon': 'img/icons/equip-cudgel2h.png'
     },
     '34': {
-        'name': 'Finisher'
+        'name': 'Técnica final'
     },
     '35': {
-        'name': 'Whip Finisher',
+        'name': 'Técnica final de látigo',
         'icon': 'img/icons/equip-whip.png'
     },
     '36': {
-        'name': 'Spellbook Finisher',
+        'name': 'Técnica final de grimorio',
         'icon': 'img/icons/equip-spellbook.png'
     },
     '37': {
-        'name': 'Instrument Finisher',
+        'name': 'Técnica final de instrumento',
         'icon': 'img/icons/equip-instrument.png'
     },
     '38': {
-        'name': 'Finisher'
+        'name': 'Técnica final'
     },
     '39': {
-        'name': 'Finisher'
+        'name': 'Técnica final'
     },
     '40': {
-        'name': 'Sidearm Finisher',
+        'name': 'Técnica final de arma secundaria',
         'icon': 'img/icons/equip-sidearm.png'
     },
     '41': {
-        'name': 'Bow Finisher',
+        'name': 'Técnica final de arco',
         'icon': 'img/icons/equip-bow2h.png'
     },
     '42': {
-        'name': 'Crossbow Finisher',
+        'name': 'Técnica final de ballesta',
         'icon': 'img/icons/equip-crossbow2h.png'
     },
     '43': {
-        'name': 'Fusil Finisher',
+        'name': 'Técnica final de fusil',
         'icon': 'img/icons/equip-fusil2h.png'
     }
 };
