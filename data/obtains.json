@@ -252,7 +252,7 @@
     {
         "id": 25,
         "name": "Escamas de Trueno",
-        "obtained": "Se obtiene al derrotar a Andoras en Capítulo 4 - Jardines Colgantes n.º 18 - Entre el cielo y la tierra (nivel 34+), Andoras en episodio 4 de CODA - Golyat - Aldea del norte",
+        "obtained": "Se obtiene al derrotar a Andoras en el capítulo 4 - Jardines Colgantes n.º 18 - Entre el cielo y la tierra (nivel 34+), Andoras en episodio 4 de CODA - Golyat - Aldea del norte",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -262,7 +262,7 @@
     {
         "id": 26,
         "name": "Garras de Vainateya",
-        "obtained": "Se obtiene al derrotar a Vainateya en el Templo de Hahnela n.º 7 - Santuario batalla aleatoria",
+        "obtained": "Se obtiene al derrotar a Vainateya en el Templo de Hahnela n.º 7 - Santuario, en una batalla aleatoria",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -272,7 +272,7 @@
     {
         "id": 27,
         "name": "Argetlahm",
-        "obtained": "Se obtiene al derrotar a masculino Nephalem en San Bronsa - Ruinas flotantes n.º 10",
+        "obtained": "Se obtiene al derrotar a Nephalem masculino en San Bronsa - Ruinas flotantes n.º 10",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -482,7 +482,7 @@
     {
         "id": 48,
         "name": "Colmillo de Xólotl",
-        "obtained": "Se obtiene al derrotar a Xolotl en el Templo de Nestharot n.º 7 - Santuario batalla aleatoria",
+        "obtained": "Se obtiene al derrotar a Xolotl en el Templo de Nestharot n.º 7 - Santuario, en una batalla aleatoria",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -492,7 +492,7 @@
     {
         "id": 49,
         "name": "Yama",
-        "obtained": "Se obtiene al derrotar a Enja en el Cementerio de piratas n.º 6 - Recuerdos turquesa batalla contra un general celestial",
+        "obtained": "Se obtiene al derrotar a Enja en el Cementerio de piratas n.º 6 - Recuerdos turquesa, en una batalla contra un general celestial",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -512,7 +512,7 @@
     {
         "id": 51,
         "name": "Cortavientos",
-        "obtained": "Se obtiene al derrotar a masculino acechador en el Palacio de los Muertos n.º 68",
+        "obtained": "Se obtiene al derrotar a Acechador masculino en el Palacio de los Muertos n.º 68",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -752,7 +752,7 @@
     {
         "id": 75,
         "name": "Nefrita",
-        "obtained": "Se obtiene al derrotar a Martym en el capítulo 4 - Heart of the Gardens n.º 3 - Cámara del Sello (nivel 36+), Martym en episodio 4 de CODA - Golyat - Aldea del norte",
+        "obtained": "Se obtiene al derrotar a Martym en el capítulo 4 - Corazón de los Jardines n.º 3 - Cámara del Sello (nivel 36+), Martym en episodio 4 de CODA - Golyat - Aldea del norte",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -772,7 +772,7 @@
     {
         "id": 77,
         "name": "Kumbhira",
-        "obtained": "Se obtiene al derrotar a Maitreya en el capítulo 4, Bosque salvaje de Phorampa n.º 14 - Corazón del Bosque Salvaje batalla contra un general celestial",
+        "obtained": "Se obtiene al derrotar a Maitreya en el capítulo 4, Bosque salvaje de Phorampa n.º 14 - Corazón del Bosque Salvaje, en una batalla contra un general celestial",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -782,7 +782,7 @@
     {
         "id": 78,
         "name": "Espada Legión",
-        "obtained": "Se obtiene al derrotar a femenino Skeleton mercenario en el Cementerio de piratas n.º 12 - On Holy Ground batalla aleatoria",
+        "obtained": "Se obtiene al derrotar a Mercenario esqueleto femenino en el Cementerio de piratas n.º 12 - En tierra sagrada, en una batalla aleatoria",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -832,7 +832,7 @@
     {
         "id": 83,
         "name": "Oracion",
-        "obtained": "Se obtiene al derrotar a masculino Nephalem (1h sword) in San Bronsa - Ruinas flotantes n.º 16 - Central Garden",
+        "obtained": "Se obtiene al derrotar a Nephalem masculino (espada de 1 mano) en San Bronsa - Ruinas flotantes n.º 16 - Jardín Central",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -842,7 +842,7 @@
     {
         "id": 84,
         "name": "Balmung",
-        "obtained": "Se obtiene al derrotar a femenino verdugo en el Palacio de los Muertos n.º 60",
+        "obtained": "Se obtiene al derrotar a Verdugo femenino en el Palacio de los Muertos n.º 60",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -1082,7 +1082,7 @@
     {
         "id": 108,
         "name": "Notos",
-        "obtained": "Se obtiene al derrotar a masculino Nephalem (2h sword) in San Bronsa - Torre de la Ley Eterna n.º 12, en una batalla de historia, Orc Juggernaut en San Bronsa - Torre de la Ley Eterna n.º 12, en una batalla aleatoria",
+        "obtained": "Se obtiene al derrotar a Nephalem masculino (espada de 2 manos) en San Bronsa - Torre de la Ley Eterna n.º 12, en una batalla de historia, Juggernaut orco en San Bronsa - Torre de la Ley Eterna n.º 12, en una batalla aleatoria",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -1092,7 +1092,7 @@
     {
         "id": 109,
         "name": "Megiddo",
-        "obtained": "Se obtiene al derrotar a masculino verdugo en el Palacio de los Muertos n.º 31",
+        "obtained": "Se obtiene al derrotar a Verdugo masculino en el Palacio de los Muertos n.º 31",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -1352,7 +1352,7 @@
     {
         "id": 135,
         "name": "Prox",
-        "obtained": "Se obtiene de Xapan if he joins during capítulo 4 | Se obtiene al derrotar a masculino Marauder en el Palacio de los Muertos n.º 28, masculino verdugo en el Palacio de los Muertos n.º 76, Xapan en el capítulo 4 Law batalla opcional - Golyat durante la emboscada (nivel 34+)",
+        "obtained": "Se obtiene de Xapan if he joins during capítulo 4 | Se obtiene al derrotar a masculino Marauder en el Palacio de los Muertos n.º 28, Verdugo masculino en el Palacio de los Muertos n.º 76, Xapan en el capítulo 4 Law batalla opcional - Golyat durante la emboscada (nivel 34+)",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -1362,7 +1362,7 @@
     {
         "id": 136,
         "name": "Bóreas",
-        "obtained": "Se obtiene al derrotar a Georges en el Palacio de los Muertos n.º 22, en una batalla de historia, masculino guerrero en el Palacio de los Muertos n.º 22, en una batalla aleatoria",
+        "obtained": "Se obtiene al derrotar a Georges en el Palacio de los Muertos n.º 22, en una batalla de historia, Guerrero masculino en el Palacio de los Muertos n.º 22, en una batalla aleatoria",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -1392,7 +1392,7 @@
     {
         "id": 139,
         "name": "Durga",
-        "obtained": "Se obtiene al derrotar a masculino Nephalem en San Bronsa - Ruinas flotantes n.º 11",
+        "obtained": "Se obtiene al derrotar a Nephalem masculino en San Bronsa - Ruinas flotantes n.º 11",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -1612,7 +1612,7 @@
     {
         "id": 161,
         "name": "Narok",
-        "obtained": "Se obtiene al derrotar a Nathalork en el Templo de Vaasa n.º 7 - Santuario batalla aleatoria",
+        "obtained": "Se obtiene al derrotar a Nathalork en el Templo de Vaasa n.º 7 - Santuario, en una batalla aleatoria",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -1622,7 +1622,7 @@
     {
         "id": 162,
         "name": "Zephyros",
-        "obtained": "Se obtiene al derrotar a Beelzebuth en el Palacio de los Muertos n.º 74, en una batalla de historia, masculino señor dragón en el Palacio de los Muertos n.º 74, en una batalla aleatoria",
+        "obtained": "Se obtiene al derrotar a Beelzebuth en el Palacio de los Muertos n.º 74, en una batalla de historia, Señor dragón masculino en el Palacio de los Muertos n.º 74, en una batalla aleatoria",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -1642,7 +1642,7 @@
     {
         "id": 164,
         "name": "Rayo de Tlaloc",
-        "obtained": "Se obtiene al derrotar a Tlaloc en el Templo de Greuza n.º 7 - Santuario batalla aleatoria",
+        "obtained": "Se obtiene al derrotar a Tlaloc en el Templo de Greuza n.º 7 - Santuario, en una batalla aleatoria",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -1662,7 +1662,7 @@
     {
         "id": 166,
         "name": "Gae Bolg",
-        "obtained": "Se obtiene al derrotar a masculino Hexblade en el Palacio de los Muertos n.º 113",
+        "obtained": "Se obtiene al derrotar a Hoja maldita masculina en el Palacio de los Muertos n.º 113",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -1882,7 +1882,7 @@
     {
         "id": 188,
         "name": "Vajra",
-        "obtained": "Se obtiene al derrotar a Indra en el capítulo 4, Bosque salvaje de Phorampa n.º 15 - Maravilla de los dioses celestiales batalla contra un general celestial",
+        "obtained": "Se obtiene al derrotar a Indra en el capítulo 4, Bosque salvaje de Phorampa n.º 15 - Maravilla de los dioses celestiales, en una batalla contra un general celestial",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -1892,7 +1892,7 @@
     {
         "id": 189,
         "name": "Sanscion",
-        "obtained": "Se obtiene al derrotar a Barbas en el capítulo 4 - Heart of the Gardens n.º 3 - Cámara del Sello (nivel 36+), Barbas en episodio 4 de CODA - Golyat - Aldea del norte",
+        "obtained": "Se obtiene al derrotar a Barbas en el capítulo 4 - Corazón de los Jardines n.º 3 - Cámara del Sello (nivel 36+), Barbas en episodio 4 de CODA - Golyat - Aldea del norte",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -1902,7 +1902,7 @@
     {
         "id": 190,
         "name": "Emberwake",
-        "obtained": "Se obtiene al derrotar a masculino verdugo en el Palacio de los Muertos n.º 58",
+        "obtained": "Se obtiene al derrotar a Verdugo masculino en el Palacio de los Muertos n.º 58",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -1912,7 +1912,7 @@
     {
         "id": 191,
         "name": "Euros",
-        "obtained": "Se obtiene al derrotar a Nybeth en el Palacio de los Muertos n.º 100, en una batalla de historia, masculino señor supremo en el Palacio de los Muertos n.º 100, en una batalla aleatoria",
+        "obtained": "Se obtiene al derrotar a Nybeth en el Palacio de los Muertos n.º 100, en una batalla de historia, Señor supremo masculino en el Palacio de los Muertos n.º 100, en una batalla aleatoria",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -1932,7 +1932,7 @@
     {
         "id": 193,
         "name": "Veritas",
-        "obtained": "Se obtiene al derrotar a masculino Nephalem en San Bronsa - Ruinas flotantes n.º 12",
+        "obtained": "Se obtiene al derrotar a Nephalem masculino en San Bronsa - Ruinas flotantes n.º 12",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -2442,7 +2442,7 @@
     {
         "id": 244,
         "name": "Samehada",
-        "obtained": "Se obtiene al derrotar a femenino mercenario en el Palacio de los Muertos n.º 36",
+        "obtained": "Se obtiene al derrotar a Mercenario femenino en el Palacio de los Muertos n.º 36",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -2452,7 +2452,7 @@
     {
         "id": 245,
         "name": "Angol Moa",
-        "obtained": "Se obtiene al derrotar a masculino mercenario en el Palacio de los Muertos n.º 70",
+        "obtained": "Se obtiene al derrotar a Mercenario masculino en el Palacio de los Muertos n.º 70",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -2462,7 +2462,7 @@
     {
         "id": 246,
         "name": "Kusanagi",
-        "obtained": "Se obtiene al derrotar a masculino Nephalem en San Bronsa - Ruinas flotantes n.º 9",
+        "obtained": "Se obtiene al derrotar a Nephalem masculino en San Bronsa - Ruinas flotantes n.º 9",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -2712,7 +2712,7 @@
     {
         "id": 271,
         "name": "Lazarus",
-        "obtained": "Se obtiene al derrotar a masculino Nephalem en San Bronsa - Ruinas flotantes n.º 10",
+        "obtained": "Se obtiene al derrotar a Nephalem masculino en San Bronsa - Ruinas flotantes n.º 10",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -2812,7 +2812,7 @@
     {
         "id": 281,
         "name": "Aegir",
-        "obtained": "Se obtiene al derrotar a masculino señor dragón en el Palacio de los Muertos n.º 91",
+        "obtained": "Se obtiene al derrotar a Señor dragón masculino en el Palacio de los Muertos n.º 91",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -2922,7 +2922,7 @@
     {
         "id": 292,
         "name": "Gran Grimorio",
-        "obtained": "Se obtiene al derrotar a femenino Nephalem en San Bronsa - Ruinas flotantes n.º 16 - Central Garden",
+        "obtained": "Se obtiene al derrotar a Nephalem femenino en San Bronsa - Ruinas flotantes n.º 16 - Jardín Central",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -3022,7 +3022,7 @@
     {
         "id": 302,
         "name": "Arpa de Bragi",
-        "obtained": "Se obtiene al derrotar a femenino Nephalem en San Bronsa - Ruinas flotantes n.º 15",
+        "obtained": "Se obtiene al derrotar a Nephalem femenino en San Bronsa - Ruinas flotantes n.º 15",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -3112,7 +3112,7 @@
     {
         "id": 311,
         "name": "Cerbatana Femakk",
-        "obtained": "Se obtiene al derrotar a femenino forajido en el Palacio de los Muertos n.º 54",
+        "obtained": "Se obtiene al derrotar a Forajida en el Palacio de los Muertos n.º 54",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -3122,7 +3122,7 @@
     {
         "id": 312,
         "name": "Rahula",
-        "obtained": "Se obtiene al derrotar a Aditi en San Bronsa - Ruinas flotantes n.º 16 - Central Garden batalla contra un general celestial",
+        "obtained": "Se obtiene al derrotar a Aditi en San Bronsa - Ruinas flotantes n.º 16 - Jardín Central, en una batalla contra un general celestial",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -3332,7 +3332,7 @@
     {
         "id": 333,
         "name": "Miriam",
-        "obtained": "Se obtiene al derrotar a femenino tirador en el Palacio de los Muertos n.º 33",
+        "obtained": "Se obtiene al derrotar a Tiradora en el Palacio de los Muertos n.º 33",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -3342,7 +3342,7 @@
     {
         "id": 334,
         "name": "Arco de Indra",
-        "obtained": "Se obtiene al derrotar a femenino Skeleton arquero en San Bronsa - Torre de la Ley Eterna n.º 4",
+        "obtained": "Se obtiene al derrotar a Arquera esqueleto en San Bronsa - Torre de la Ley Eterna n.º 4",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -3352,7 +3352,7 @@
     {
         "id": 335,
         "name": "La mirada de Shenyi",
-        "obtained": "Se obtiene al derrotar a masculino tirador en el Palacio de los Muertos n.º 73",
+        "obtained": "Se obtiene al derrotar a Tirador masculino en el Palacio de los Muertos n.º 73",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -3382,7 +3382,7 @@
     {
         "id": 338,
         "name": "Ytiva",
-        "obtained": "Se obtiene al derrotar a Saranga en San Bronsa - Ruinas flotantes n.º 14 - Central Garden batalla contra un general celestial",
+        "obtained": "Se obtiene al derrotar a Saranga en San Bronsa - Ruinas flotantes n.º 14 - Jardín Central, en una batalla contra un general celestial",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -3612,7 +3612,7 @@
     {
         "id": 361,
         "name": "Leilah",
-        "obtained": "Se obtiene al derrotar a femenino tirador en el Palacio de los Muertos n.º 49",
+        "obtained": "Se obtiene al derrotar a Tiradora en el Palacio de los Muertos n.º 49",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -3622,7 +3622,7 @@
     {
         "id": 362,
         "name": "Shams",
-        "obtained": "Se obtiene al derrotar a masculino tirador en el Palacio de los Muertos n.º 67",
+        "obtained": "Se obtiene al derrotar a Tirador masculino en el Palacio de los Muertos n.º 67",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -3632,7 +3632,7 @@
     {
         "id": 363,
         "name": "Marid",
-        "obtained": "Se obtiene al derrotar a femenino tirador en el Palacio de los Muertos n.º 77",
+        "obtained": "Se obtiene al derrotar a Tiradora en el Palacio de los Muertos n.º 77",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -3662,7 +3662,7 @@
     {
         "id": 366,
         "name": "Bars",
-        "obtained": "Se obtiene al derrotar a femenino tirador en el Palacio de los Muertos n.º 114",
+        "obtained": "Se obtiene al derrotar a Tiradora en el Palacio de los Muertos n.º 114",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -3762,7 +3762,7 @@
     {
         "id": 376,
         "name": "Fusil",
-        "obtained": "Se obtiene al derrotar a femenino francotirador en el Palacio de los Muertos n.º 110",
+        "obtained": "Se obtiene al derrotar a Francotiradora en el Palacio de los Muertos n.º 110",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -4212,7 +4212,7 @@
     {
         "id": 421,
         "name": "Puño de Cameria",
-        "obtained": "Se obtiene al derrotar a Rackham en el Cementerio de piratas n.º 12 - On Holy Ground batalla de historia, Skeleton hoplita en el Cementerio de piratas n.º 12 - On Holy Ground batalla aleatoria",
+        "obtained": "Se obtiene al derrotar a Rackham en el Cementerio de piratas n.º 12 - En tierra sagrada, en una batalla de historia, Skeleton hoplita en el Cementerio de piratas n.º 12 - En tierra sagrada, en una batalla aleatoria",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -4252,7 +4252,7 @@
     {
         "id": 425,
         "name": "Égida",
-        "obtained": "Se obtiene al derrotar a masculino Nephalem (1h sword) in San Bronsa - Ruinas flotantes n.º 14",
+        "obtained": "Se obtiene al derrotar a Nephalem masculino (espada de 1 mano) en San Bronsa - Ruinas flotantes n.º 14",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -4422,7 +4422,7 @@
     {
         "id": 442,
         "name": "Yelmo de Arconte",
-        "obtained": "Se obtiene al derrotar a masculino Nephalem en San Bronsa - Ruinas flotantes n.º 15",
+        "obtained": "Se obtiene al derrotar a Nephalem masculino en San Bronsa - Ruinas flotantes n.º 15",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -4602,7 +4602,7 @@
     {
         "id": 460,
         "name": "Armadura de la Legión",
-        "obtained": "Se obtiene al derrotar a Raptor (spear) in Cementerio de piratas n.º 11 - Into the Darkness",
+        "obtained": "Se obtiene al derrotar a Raptor (lanza) en Cementerio de piratas n.º 11 - Hacia la oscuridad",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -4762,7 +4762,7 @@
     {
         "id": 476,
         "name": "Traje Francotirador",
-        "obtained": "Se obtiene al derrotar a Nightwing (bow) in Palacio de los Muertos n.º 98",
+        "obtained": "Se obtiene al derrotar a Nightwing (arco) en Palacio de los Muertos n.º 98",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -4822,7 +4822,7 @@
     {
         "id": 482,
         "name": "Alexander",
-        "obtained": "Se obtiene al derrotar a femenino Nephalem en San Bronsa - Ruinas flotantes n.º 3",
+        "obtained": "Se obtiene al derrotar a Nephalem femenino en San Bronsa - Ruinas flotantes n.º 3",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -4842,7 +4842,7 @@
     {
         "id": 484,
         "name": "Armadura Thanatos",
-        "obtained": "Se obtiene al derrotar a Nybeth en el Palacio de los Muertos n.º 100, en una batalla de historia, femenino verdugo (2h sword) in Palacio de los Muertos n.º 100, en una batalla aleatoria",
+        "obtained": "Se obtiene al derrotar a Nybeth en el Palacio de los Muertos n.º 100, en una batalla de historia, Verdugo femenino (espada de 2 manos) en Palacio de los Muertos n.º 100, en una batalla aleatoria",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -4852,7 +4852,7 @@
     {
         "id": 485,
         "name": "Atuendo de los Sabios",
-        "obtained": "Se obtiene al derrotar a femenino Nephalem en San Bronsa - Ruinas flotantes n.º 13",
+        "obtained": "Se obtiene al derrotar a Nephalem femenino en San Bronsa - Ruinas flotantes n.º 13",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -5082,7 +5082,7 @@
     {
         "id": 508,
         "name": "Mitones Infernales",
-        "obtained": "Se obtiene al derrotar a Ifrit en el Templo de Xoshonell n.º 7 - Santuario batalla aleatoria",
+        "obtained": "Se obtiene al derrotar a Ifrit en el Templo de Xoshonell n.º 7 - Santuario, en una batalla aleatoria",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -5112,7 +5112,7 @@
     {
         "id": 511,
         "name": "Guantes de Tirador",
-        "obtained": "Se obtiene al derrotar a femenino tirador en el Palacio de los Muertos n.º 108",
+        "obtained": "Se obtiene al derrotar a Tiradora en el Palacio de los Muertos n.º 108",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -5272,7 +5272,7 @@
     {
         "id": 527,
         "name": "Botas Eléctricas",
-        "obtained": "Se fabrica con Enquiridión de las Grebas | Se obtiene al derrotar a reptiliano hoplita en el capítulo 3 batalla de la ruta legal n.º 12 - Monte Weobry, Orc Juggernaut en el capítulo 3 batalla neutral n.º 5 - Monte Hedon, Orc Juggernaut en el capítulo 3 batalla de la ruta caótica n.º 12 - Monte Weobry",
+        "obtained": "Se fabrica con Enquiridión de las Grebas | Se obtiene al derrotar a reptiliano hoplita en el capítulo 3 batalla de la ruta legal n.º 12 - Monte Weobry, Juggernaut orco en el capítulo 3 batalla neutral n.º 5 - Monte Hedon, Juggernaut orco en el capítulo 3 batalla de la ruta caótica n.º 12 - Monte Weobry",
         "craftbk": 1589,
         "ing1": 1486,
         "ing2": 1507,
@@ -5312,7 +5312,7 @@
     {
         "id": 531,
         "name": "Senderos de Escarcha",
-        "obtained": "Se obtiene al derrotar a Lygenstzel en el Templo de Lyuneram n.º 7 - Santuario batalla aleatoria",
+        "obtained": "Se obtiene al derrotar a Lygenstzel en el Templo de Lyuneram n.º 7 - Santuario, en una batalla aleatoria",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -5342,7 +5342,7 @@
     {
         "id": 534,
         "name": "Medalla de Tirador",
-        "obtained": "Se obtiene al derrotar a femenino francotirador en el Palacio de los Muertos n.º 80",
+        "obtained": "Se obtiene al derrotar a Francotiradora en el Palacio de los Muertos n.º 80",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -5492,7 +5492,7 @@
     {
         "id": 549,
         "name": "Correa Mandrágora",
-        "obtained": "Se obtiene al derrotar a masculino señor dragón en el Palacio de los Muertos n.º 45",
+        "obtained": "Se obtiene al derrotar a Señor dragón masculino en el Palacio de los Muertos n.º 45",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -5622,7 +5622,7 @@
     {
         "id": 562,
         "name": "Mano de Dios",
-        "obtained": "Se obtiene al derrotar a Nightwing en el capítulo 4, Bosque salvaje de Phorampa n.º 13 - Land of the Supplicant",
+        "obtained": "Se obtiene al derrotar a Nightwing en el capítulo 4, Bosque salvaje de Phorampa n.º 13 - Tierra del suplicante",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -5662,7 +5662,7 @@
     {
         "id": 566,
         "name": "A'Tuin",
-        "obtained": "Se obtiene al derrotar a femenino acechador en el Palacio de los Muertos n.º 94",
+        "obtained": "Se obtiene al derrotar a Acechador femenino en el Palacio de los Muertos n.º 94",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -5692,7 +5692,7 @@
     {
         "id": 569,
         "name": "Marlene",
-        "obtained": "Se obtiene al derrotar a femenino Arcanist en el Palacio de los Muertos n.º 84",
+        "obtained": "Se obtiene al derrotar a Arcanista en el Palacio de los Muertos n.º 84",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -5702,7 +5702,7 @@
     {
         "id": 570,
         "name": "Valaraukar",
-        "obtained": "Se obtiene al derrotar a Balor (fire magic) in Palacio de los Muertos n.º 71",
+        "obtained": "Se obtiene al derrotar a Balor (magia de fuego) en Palacio de los Muertos n.º 71",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -5722,7 +5722,7 @@
     {
         "id": 572,
         "name": "Cuchulainn",
-        "obtained": "Se obtiene al derrotar a femenino Hexblade en el Palacio de los Muertos n.º 93",
+        "obtained": "Se obtiene al derrotar a Hoja maldita femenina en el Palacio de los Muertos n.º 93",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -5732,7 +5732,7 @@
     {
         "id": 573,
         "name": "Fragmento Cifrado",
-        "obtained": "Se obtiene al derrotar a Human nigromantes en el capítulo 2, Bosque salvaje de Phorampa n.º 7 - The Feral Shore",
+        "obtained": "Se obtiene al derrotar a Nigromantes humanos en el capítulo 2, Bosque salvaje de Phorampa n.º 7 - La Costa Salvaje",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -5752,7 +5752,7 @@
     {
         "id": 575,
         "name": "Vritra",
-        "obtained": "Se obtiene al derrotar a Familiar en el capítulo 4, Bosque salvaje de Phorampa n.º 13 - Land of the Supplicant",
+        "obtained": "Se obtiene al derrotar a Familiar en el capítulo 4, Bosque salvaje de Phorampa n.º 13 - Tierra del suplicante",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -6102,7 +6102,7 @@
     {
         "id": 610,
         "name": "Zeromus",
-        "obtained": "Se obtiene al derrotar a masculino Cannibal en el Palacio de los Muertos n.º 96",
+        "obtained": "Se obtiene al derrotar a Caníbal masculino en el Palacio de los Muertos n.º 96",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -6112,7 +6112,7 @@
     {
         "id": 611,
         "name": "Shemhazai",
-        "obtained": "Se obtiene al derrotar a femenino forajido en el Palacio de los Muertos n.º 94",
+        "obtained": "Se obtiene al derrotar a Forajida en el Palacio de los Muertos n.º 94",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -6122,7 +6122,7 @@
     {
         "id": 612,
         "name": "Segador de Almas",
-        "obtained": "Se obtiene al derrotar a masculino Nephalem (2h sword) in San Bronsa - Ruinas flotantes n.º 16 - Central Garden",
+        "obtained": "Se obtiene al derrotar a Nephalem masculino (espada de 2 manos) en San Bronsa - Ruinas flotantes n.º 16 - Jardín Central",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -6132,7 +6132,7 @@
     {
         "id": 613,
         "name": "Hashmal",
-        "obtained": "Se obtiene al derrotar a femenino verdugo en el Palacio de los Muertos n.º 77",
+        "obtained": "Se obtiene al derrotar a Verdugo femenino en el Palacio de los Muertos n.º 77",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -6152,7 +6152,7 @@
     {
         "id": 615,
         "name": "Cordón Astral",
-        "obtained": "Se obtiene al derrotar a femenino Draug (spear) in Palacio de los Muertos n.º 100 batallas de historia, femenino verdugo (spear) in Palacio de los Muertos n.º 100, en una batalla aleatoria",
+        "obtained": "Se obtiene al derrotar a femenino Draug (lanza) en Palacio de los Muertos n.º 100 batallas de historia, Verdugo femenino (lanza) en Palacio de los Muertos n.º 100, en una batalla aleatoria",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -6162,7 +6162,7 @@
     {
         "id": 616,
         "name": "Dumas",
-        "obtained": "Se obtiene al derrotar a masculino Dreadnought en el Palacio de los Muertos n.º 81",
+        "obtained": "Se obtiene al derrotar a Acorazado en el Palacio de los Muertos n.º 81",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -6172,7 +6172,7 @@
     {
         "id": 617,
         "name": "Zalera",
-        "obtained": "Se obtiene al derrotar a femenino acechador en el Palacio de los Muertos n.º 78",
+        "obtained": "Se obtiene al derrotar a Acechador femenino en el Palacio de los Muertos n.º 78",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -6202,7 +6202,7 @@
     {
         "id": 620,
         "name": "Leviatán",
-        "obtained": "Se obtiene al derrotar a femenino Cannibal en el Palacio de los Muertos n.º 79",
+        "obtained": "Se obtiene al derrotar a Caníbal femenina en el Palacio de los Muertos n.º 79",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -6232,7 +6232,7 @@
     {
         "id": 623,
         "name": "Rofocale",
-        "obtained": "Se obtiene al derrotar a masculino forajido en el Palacio de los Muertos n.º 86",
+        "obtained": "Se obtiene al derrotar a Forajido en el Palacio de los Muertos n.º 86",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -6242,7 +6242,7 @@
     {
         "id": 624,
         "name": "Cherubis",
-        "obtained": "Se obtiene al derrotar a masculino tirador en el Palacio de los Muertos n.º 85",
+        "obtained": "Se obtiene al derrotar a Tirador masculino en el Palacio de los Muertos n.º 85",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -6872,7 +6872,7 @@
     {
         "id": 1026,
         "name": "Arcano del Miasma",
-        "obtained": "Se obtiene al derrotar a masculino señor supremo en el Cementerio de piratas n.º 12 - On Holy Ground batalla aleatoria",
+        "obtained": "Se obtiene al derrotar a Señor supremo masculino en el Cementerio de piratas n.º 12 - En tierra sagrada, en una batalla aleatoria",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -7152,7 +7152,7 @@
     {
         "id": 1054,
         "name": "Filete de Dragón",
-        "obtained": "Se obtiene al derrotar a Kandyce en el Palacio de los Muertos n.º 98, en una batalla de historia | Se puede robar a Gatialo en el capítulo 2 batalla de la ruta legal n.º 7 - Colina Tynemouth (nivel <27)(rango 2), Vija en el Palacio de los Muertos n.º 86, en una batalla contra un general celestial (rango 2), Chandra en el Palacio de los Muertos n.º 93, en una batalla contra un general celestial (rango 2), Aditi en San Bronsa - Ruinas flotantes n.º 16 - Central Garden batalla contra un general celestial (rango 2), Barbas en el capítulo 4 - Heart of the Gardens n.º 3 - Cámara del Sello (rango 2), Barbas en episodio 3 de CODA - Rhime - Camino de Torakoria (rango 2), Barbas en episodio 4 de CODA - Golyat - Camino del Marinero (rango 2), Barbas en episodio 4 de CODA - Golyat - Aldea del norte (rango 2), Blackmoor en el Palacio de los Muertos n.º 100, en una batalla de historia (con las cuatro armas de los dioses del viento)(rango 2), Rodrick en episodio 2 de CODA - Palacio de los Muertos n.º 115 - The Cámara del Sello (rango 2) | Se puede conseguir en subastas de Dragons",
+        "obtained": "Se obtiene al derrotar a Kandyce en el Palacio de los Muertos n.º 98, en una batalla de historia | Se puede robar a Gatialo en el capítulo 2 batalla de la ruta legal n.º 7 - Colina Tynemouth (nivel <27)(rango 2), Vija en el Palacio de los Muertos n.º 86, en una batalla contra un general celestial (rango 2), Chandra en el Palacio de los Muertos n.º 93, en una batalla contra un general celestial (rango 2), Aditi en San Bronsa - Ruinas flotantes n.º 16 - Jardín Central, en una batalla contra un general celestial (rango 2), Barbas en el capítulo 4 - Corazón de los Jardines n.º 3 - Cámara del Sello (rango 2), Barbas en episodio 3 de CODA - Rhime - Camino de Torakoria (rango 2), Barbas en episodio 4 de CODA - Golyat - Camino del Marinero (rango 2), Barbas en episodio 4 de CODA - Golyat - Aldea del norte (rango 2), Blackmoor en el Palacio de los Muertos n.º 100, en una batalla de historia (con las cuatro armas de los dioses del viento)(rango 2), Rodrick en episodio 2 de CODA - Palacio de los Muertos n.º 115 - The Cámara del Sello (rango 2) | Se puede conseguir en subastas de Dragons",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -7162,7 +7162,7 @@
     {
         "id": 1055,
         "name": "Brocheta Braseada",
-        "obtained": "Se obtiene al derrotar a Kandyce en el Palacio de los Muertos n.º 98, en una batalla de historia | Se puede robar a Enja en el Cementerio de piratas n.º 6 - Recuerdos turquesa batalla contra un general celestial (rango 2), Rakshas en San Bronsa - Ruinas flotantes n.º 8, en una batalla contra un general celestial (rango 2), Saranga en San Bronsa - Ruinas flotantes n.º 14 - Central Garden batalla contra un general celestial (rango 2), Martym en el capítulo 4 - Heart of the Gardens n.º 3 - Cámara del Sello (rango 2), Martym en episodio 3 de CODA - Rhime - Plaza de Delakroa (rango 2), Andoras en episodio 4 de CODA - Golyat - Muelle (rango 2), Martym en episodio 4 de CODA - Golyat - Camino del Marinero (rango 2), Martym en episodio 4 de CODA - Golyat - Aldea del norte (rango 2), Andoras en episodio 4 de CODA - Golyat - Aldea del norte (rango 2), masculino Nephalem (2h sword) in San Bronsa - Torre de la Ley Eterna n.º 12, en una batalla de historia (rango 2), Vainateya en el Templo de Hahnela n.º 7 - Santuario batalla de historia (rango 2), Lygenstzel en el Templo de Lyuneram n.º 7 - Santuario batalla de historia (rango 2), Rackham en el Cementerio de piratas n.º 12 - On Holy Ground batalla de historia (rango 2), Blackmoor en el Palacio de los Muertos n.º 100, en una batalla de historia (con las cuatro armas de los dioses del viento)(rango 2), Rodrick en episodio 2 de CODA - Palacio de los Muertos n.º 115 - The Cámara del Sello (rango 2) | Se puede conseguir en subastas de Gryphon",
+        "obtained": "Se obtiene al derrotar a Kandyce en el Palacio de los Muertos n.º 98, en una batalla de historia | Se puede robar a Enja en el Cementerio de piratas n.º 6 - Recuerdos turquesa, en una batalla contra un general celestial (rango 2), Rakshas en San Bronsa - Ruinas flotantes n.º 8, en una batalla contra un general celestial (rango 2), Saranga en San Bronsa - Ruinas flotantes n.º 14 - Jardín Central, en una batalla contra un general celestial (rango 2), Martym en el capítulo 4 - Corazón de los Jardines n.º 3 - Cámara del Sello (rango 2), Martym en episodio 3 de CODA - Rhime - Plaza de Delakroa (rango 2), Andoras en episodio 4 de CODA - Golyat - Muelle (rango 2), Martym en episodio 4 de CODA - Golyat - Camino del Marinero (rango 2), Martym en episodio 4 de CODA - Golyat - Aldea del norte (rango 2), Andoras en episodio 4 de CODA - Golyat - Aldea del norte (rango 2), Nephalem masculino (espada de 2 manos) en San Bronsa - Torre de la Ley Eterna n.º 12, en una batalla de historia (rango 2), Vainateya en el Templo de Hahnela n.º 7 - Santuario, en una batalla de historia (rango 2), Lygenstzel en el Templo de Lyuneram n.º 7 - Santuario, en una batalla de historia (rango 2), Rackham en el Cementerio de piratas n.º 12 - En tierra sagrada, en una batalla de historia (rango 2), Blackmoor en el Palacio de los Muertos n.º 100, en una batalla de historia (con las cuatro armas de los dioses del viento)(rango 2), Rodrick en episodio 2 de CODA - Palacio de los Muertos n.º 115 - The Cámara del Sello (rango 2) | Se puede conseguir en subastas de Gryphon",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -7172,7 +7172,7 @@
     {
         "id": 1056,
         "name": "Molusco al Vapor",
-        "obtained": "Se obtiene al derrotar a Kandyce en el Palacio de los Muertos n.º 98, en una batalla de historia | Se puede robar a Brantyn en el capítulo 4 batalla n.º 15 - Heim Gran Salón (rango 2), Indra en el capítulo 4, Bosque salvaje de Phorampa n.º 15 - Maravilla de los dioses celestiales batalla contra un general celestial (rango 2), Asurama en el Palacio de los Muertos n.º 89, en una batalla contra un general celestial (rango 2), Vayu en San Bronsa - Ruinas flotantes n.º 4, en una batalla contra un general celestial (rango 2), Tlaloc en el Templo de Greuza n.º 7 - Santuario batalla de historia (rango 2), Sirene en episodio 1 de CODA - Cementerio de piratas n.º 11 - Into the Darkness (rango 2), Ozma en episodio 4 de CODA - Golyat - Aldea del sur (rango 2), Ozma en episodio 4 de CODA - Golyat - Aldea del sur (rango 2), Balxzephon en episodio 4 de CODA - Golyat - Aldea del norte (rango 2), Ozma en episodio 4 de CODA - Golyat - Aldea del norte (rango 2), Blackmoor en el Palacio de los Muertos n.º 100, en una batalla de historia (con las cuatro armas de los dioses del viento)(rango 2), Rodrick en episodio 2 de CODA - Palacio de los Muertos n.º 115 - The Cámara del Sello (rango 2) | Se puede conseguir en subastas de Octopus",
+        "obtained": "Se obtiene al derrotar a Kandyce en el Palacio de los Muertos n.º 98, en una batalla de historia | Se puede robar a Brantyn en el capítulo 4 batalla n.º 15 - Heim Gran Salón (rango 2), Indra en el capítulo 4, Bosque salvaje de Phorampa n.º 15 - Maravilla de los dioses celestiales, en una batalla contra un general celestial (rango 2), Asurama en el Palacio de los Muertos n.º 89, en una batalla contra un general celestial (rango 2), Vayu en San Bronsa - Ruinas flotantes n.º 4, en una batalla contra un general celestial (rango 2), Tlaloc en el Templo de Greuza n.º 7 - Santuario, en una batalla de historia (rango 2), Sirene en episodio 1 de CODA - Cementerio de piratas n.º 11 - Hacia la oscuridad (rango 2), Ozma en episodio 4 de CODA - Golyat - Aldea del sur (rango 2), Ozma en episodio 4 de CODA - Golyat - Aldea del sur (rango 2), Balxzephon en episodio 4 de CODA - Golyat - Aldea del norte (rango 2), Ozma en episodio 4 de CODA - Golyat - Aldea del norte (rango 2), Blackmoor en el Palacio de los Muertos n.º 100, en una batalla de historia (con las cuatro armas de los dioses del viento)(rango 2), Rodrick en episodio 2 de CODA - Palacio de los Muertos n.º 115 - The Cámara del Sello (rango 2) | Se puede conseguir en subastas de Octopus",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -7182,7 +7182,7 @@
     {
         "id": 1057,
         "name": "Hamburguesa de Carne",
-        "obtained": "Se obtiene al derrotar a Kandyce en el Palacio de los Muertos n.º 98, en una batalla de historia | Se puede robar a Lans Tartare en el capítulo 4 batalla n.º 10 - Barnicia Grand Staircase (rango 2), Maitreya en el capítulo 4, Bosque salvaje de Phorampa n.º 14 - Corazón del Bosque Salvaje batalla contra un general celestial (rango 2), Ahurama en el Palacio de los Muertos n.º 77, en una batalla contra un general celestial (rango 2), Ijana en el Palacio de los Muertos n.º 96, en una batalla contra un general celestial (rango 2), Xolotl en el Templo de Nestharot n.º 7 - Santuario batalla de historia (rango 2), Volaq en episodio 4 de CODA - Golyat - Muelle (rango 2), Oz en episodio 4 de CODA - Golyat - Aldea del sur (rango 2), Lans Tartare en episodio 4 de CODA - Golyat - Aldea del norte (rango 2), Volaq en episodio 4 de CODA - Golyat - Aldea del norte (rango 2), Oz en episodio 4 de CODA - Golyat - Aldea del norte (rango 2), Blackmoor en el Palacio de los Muertos n.º 100, en una batalla de historia (con las cuatro armas de los dioses del viento)(rango 2), Rodrick en episodio 2 de CODA - Palacio de los Muertos n.º 115 - The Cámara del Sello (rango 2) | Se puede conseguir en subastas de Hydra, Cockatrice",
+        "obtained": "Se obtiene al derrotar a Kandyce en el Palacio de los Muertos n.º 98, en una batalla de historia | Se puede robar a Lans Tartare en el capítulo 4 batalla n.º 10 - Barnicia Grand Staircase (rango 2), Maitreya en el capítulo 4, Bosque salvaje de Phorampa n.º 14 - Corazón del Bosque Salvaje, en una batalla contra un general celestial (rango 2), Ahurama en el Palacio de los Muertos n.º 77, en una batalla contra un general celestial (rango 2), Ijana en el Palacio de los Muertos n.º 96, en una batalla contra un general celestial (rango 2), Xolotl en el Templo de Nestharot n.º 7 - Santuario, en una batalla de historia (rango 2), Volaq en episodio 4 de CODA - Golyat - Muelle (rango 2), Oz en episodio 4 de CODA - Golyat - Aldea del sur (rango 2), Lans Tartare en episodio 4 de CODA - Golyat - Aldea del norte (rango 2), Volaq en episodio 4 de CODA - Golyat - Aldea del norte (rango 2), Oz en episodio 4 de CODA - Golyat - Aldea del norte (rango 2), Blackmoor en el Palacio de los Muertos n.º 100, en una batalla de historia (con las cuatro armas de los dioses del viento)(rango 2), Rodrick en episodio 2 de CODA - Palacio de los Muertos n.º 115 - The Cámara del Sello (rango 2) | Se puede conseguir en subastas de Hydra, Cockatrice",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -7452,7 +7452,7 @@
     {
         "id": 1084,
         "name": "Libro de los muertos",
-        "obtained": "Se obtiene al derrotar a señor supremo en el Cementerio de piratas n.º 12 - On Holy Ground batalla aleatoria | Se puede robar a señor supremo en el Cementerio de piratas n.º 12 - On Holy Ground batalla aleatoria",
+        "obtained": "Se obtiene al derrotar a señor supremo en el Cementerio de piratas n.º 12 - En tierra sagrada, en una batalla aleatoria | Se puede robar a señor supremo en el Cementerio de piratas n.º 12 - En tierra sagrada, en una batalla aleatoria",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -7462,7 +7462,7 @@
     {
         "id": 1085,
         "name": "Anillo de los muertos",
-        "obtained": "Se obtiene al derrotar a male Lich en el Cementerio de piratas n.º 5 - Ripples of Grief batalla de historia, Nybeth en el Palacio de los Muertos n.º 100, en una batalla de historia | Se puede robar a Beelzebuth en el Palacio de los Muertos n.º 41, en una batalla de historia (rango 2), Beelzebuth en el Palacio de los Muertos n.º 74, en una batalla de historia (rango 2)",
+        "obtained": "Se obtiene al derrotar a male Lich en el Cementerio de piratas n.º 5 - Ripples of Grief, en una batalla de historia, Nybeth en el Palacio de los Muertos n.º 100, en una batalla de historia | Se puede robar a Beelzebuth en el Palacio de los Muertos n.º 41, en una batalla de historia (rango 2), Beelzebuth en el Palacio de los Muertos n.º 74, en una batalla de historia (rango 2)",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -7472,7 +7472,7 @@
     {
         "id": 1086,
         "name": "Crucifijo Sangriento",
-        "obtained": "Se obtiene al derrotar a Brantyn en el capítulo 4 batalla n.º 15 - Heim Gran Salón, masculino Nephalem (2h sword) in San Bronsa - Torre de la Ley Eterna n.º 12, en una batalla de historia | Se puede robar a Vepahl en San Bronsa - Torre de la Ley Eterna n.º 3, en una batalla de historia (rango 2), Vepahl en San Bronsa - Torre de la Ley Eterna n.º 10, en una batalla de historia (rango 2)",
+        "obtained": "Se obtiene al derrotar a Brantyn en el capítulo 4 batalla n.º 15 - Heim Gran Salón, Nephalem masculino (espada de 2 manos) en San Bronsa - Torre de la Ley Eterna n.º 12, en una batalla de historia | Se puede robar a Vepahl en San Bronsa - Torre de la Ley Eterna n.º 3, en una batalla de historia (rango 2), Vepahl en San Bronsa - Torre de la Ley Eterna n.º 10, en una batalla de historia (rango 2)",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -7582,7 +7582,7 @@
     {
         "id": 1097,
         "name": "Elixir",
-        "obtained": "Se obtiene al derrotar a Rackham en el Cementerio de piratas n.º 12 - On Holy Ground batalla de historia, Georges en el Palacio de los Muertos n.º 22, en una batalla de historia, Beelzebub en el Palacio de los Muertos n.º 74, en una batalla de historia, masculino Nephalem (2h sword) in San Bronsa - Torre de la Ley Eterna n.º 12, en una batalla de historia, Blackmoor en el Palacio de los Muertos n.º 100, en una batalla de historia (con las cuatro armas de los dioses del viento), Rodrick en episodio 2 de CODA - Palacio de los Muertos n.º 115 - The Cámara del Sello | Se puede robar a Nathalork en el Templo de Vaasa n.º 7 - Santuario batalla de historia (rango 2), Nybeth en el Palacio de los Muertos n.º 100, en una batalla de historia (rango 2), Ifrit en el Templo de Xoshonell n.º 7 - Santuario batalla de historia (rango 2), Sirene en episodio 1 de CODA - Cementerio de piratas n.º 11 - Into the Darkness (rango 2)",
+        "obtained": "Se obtiene al derrotar a Rackham en el Cementerio de piratas n.º 12 - En tierra sagrada, en una batalla de historia, Georges en el Palacio de los Muertos n.º 22, en una batalla de historia, Beelzebub en el Palacio de los Muertos n.º 74, en una batalla de historia, Nephalem masculino (espada de 2 manos) en San Bronsa - Torre de la Ley Eterna n.º 12, en una batalla de historia, Blackmoor en el Palacio de los Muertos n.º 100, en una batalla de historia (con las cuatro armas de los dioses del viento), Rodrick en episodio 2 de CODA - Palacio de los Muertos n.º 115 - The Cámara del Sello | Se puede robar a Nathalork en el Templo de Vaasa n.º 7 - Santuario, en una batalla de historia (rango 2), Nybeth en el Palacio de los Muertos n.º 100, en una batalla de historia (rango 2), Ifrit en el Templo de Xoshonell n.º 7 - Santuario, en una batalla de historia (rango 2), Sirene en episodio 1 de CODA - Cementerio de piratas n.º 11 - Hacia la oscuridad (rango 2)",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -8182,7 +8182,7 @@
     {
         "id": 1157,
         "name": "Arcano Tornado III",
-        "obtained": "Se obtiene al derrotar a Human hechicera en el Templo de Hahnela n.º 5 - 3rd Descent",
+        "obtained": "Se obtiene al derrotar a Human hechicera en el Templo de Hahnela n.º 5 - 3.ª Bajada",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -8202,7 +8202,7 @@
     {
         "id": 1159,
         "name": "Arcano Sílfide",
-        "obtained": "Se obtiene al derrotar a Human mago en el Templo de Hahnela n.º 6 - 4th Descent",
+        "obtained": "Se obtiene al derrotar a Human mago en el Templo de Hahnela n.º 6 - 4.ª Bajada",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -8222,7 +8222,7 @@
     {
         "id": 1161,
         "name": "Arcano Tifón",
-        "obtained": "Se obtiene al derrotar a Vainateya en el Templo de Hahnela n.º 7 - Santuario | Se puede robar a Vainateya en el Templo de Hahnela n.º 7 - Santuario batalla aleatoria (rango 2)",
+        "obtained": "Se obtiene al derrotar a Vainateya en el Templo de Hahnela n.º 7 - Santuario | Se puede robar a Vainateya en el Templo de Hahnela n.º 7 - Santuario, en una batalla aleatoria (rango 2)",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -8252,7 +8252,7 @@
     {
         "id": 1164,
         "name": "Arcano Ráfaga II",
-        "obtained": "Se obtiene al derrotar a Human mago en el Templo de Hahnela n.º 3 - 1st Descent",
+        "obtained": "Se obtiene al derrotar a Human mago en el Templo de Hahnela n.º 3 - 1.ª Bajada",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -8362,7 +8362,7 @@
     {
         "id": 1175,
         "name": "Arcano Derrumbe Rocoso III",
-        "obtained": "Se obtiene al derrotar a Human masculino nigromante en el Templo de Vaasa n.º 5 - 3rd Descent",
+        "obtained": "Se obtiene al derrotar a Human Nigromante en el Templo de Vaasa n.º 5 - 3.ª Bajada",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -8382,7 +8382,7 @@
     {
         "id": 1177,
         "name": "Arcano Gnomo",
-        "obtained": "Se obtiene al derrotar a Human femenino nigromante Templo de Vaasa n.º 6 - 4th Descent",
+        "obtained": "Se obtiene al derrotar a Human Nigromante Templo de Vaasa n.º 6 - 4.ª Bajada",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -8402,7 +8402,7 @@
     {
         "id": 1179,
         "name": "Arcano Gravitón",
-        "obtained": "Se obtiene al derrotar a Nathalork en el Templo de Vaasa n.º 7 - Santuario | Se puede robar a Nathalork en el Templo de Vaasa n.º 7 - Santuario batalla aleatoria (rango 2)",
+        "obtained": "Se obtiene al derrotar a Nathalork en el Templo de Vaasa n.º 7 - Santuario | Se puede robar a Nathalork en el Templo de Vaasa n.º 7 - Santuario, en una batalla aleatoria (rango 2)",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -8432,7 +8432,7 @@
     {
         "id": 1182,
         "name": "Arcano Temblor II",
-        "obtained": "Se obtiene al derrotar a Human masculino nigromante en el Templo de Vaasa n.º 3 - 1st Descent",
+        "obtained": "Se obtiene al derrotar a Human Nigromante en el Templo de Vaasa n.º 3 - 1.ª Bajada",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -8542,7 +8542,7 @@
     {
         "id": 1193,
         "name": "Arcano Fulgor Eléctrico III",
-        "obtained": "Se obtiene al derrotar a Human hechicera en el Templo de Nestharot n.º 5 - 3rd Descent",
+        "obtained": "Se obtiene al derrotar a Human hechicera en el Templo de Nestharot n.º 5 - 3.ª Bajada",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -8562,7 +8562,7 @@
     {
         "id": 1195,
         "name": "Arcano Cuervo de Tormenta",
-        "obtained": "Se obtiene al derrotar a Fairy hechicera en el Templo de Nestharot n.º 6 - 4th Descent",
+        "obtained": "Se obtiene al derrotar a Fairy hechicera en el Templo de Nestharot n.º 6 - 4.ª Bajada",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -8582,7 +8582,7 @@
     {
         "id": 1197,
         "name": "Arcano Arco de Luz",
-        "obtained": "Se obtiene al derrotar a Xolotl en el Templo de Nestharot n.º 7 - Santuario | Se puede robar a Xolotl en el Templo de Nestharot n.º 7 - Santuario batalla aleatoria (rango 2)",
+        "obtained": "Se obtiene al derrotar a Xolotl en el Templo de Nestharot n.º 7 - Santuario | Se puede robar a Xolotl en el Templo de Nestharot n.º 7 - Santuario, en una batalla aleatoria (rango 2)",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -8612,7 +8612,7 @@
     {
         "id": 1200,
         "name": "Arcano Relámpago II",
-        "obtained": "Se obtiene al derrotar a Basilisk en el Templo de Nestharot n.º 3 - 1st Descent",
+        "obtained": "Se obtiene al derrotar a Basilisk en el Templo de Nestharot n.º 3 - 1.ª Bajada",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -8722,7 +8722,7 @@
     {
         "id": 1211,
         "name": "Arcano Lluvia Ácida III",
-        "obtained": "Se obtiene al derrotar a Dagon en el Templo de Greuza n.º 5 - 3rd Descent",
+        "obtained": "Se obtiene al derrotar a Dagon en el Templo de Greuza n.º 5 - 3.ª Bajada",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -8742,7 +8742,7 @@
     {
         "id": 1213,
         "name": "Arcano Ondina",
-        "obtained": "Se obtiene al derrotar a Human Valkyrie en el Templo de Greuza n.º 6 - 4th Descent",
+        "obtained": "Se obtiene al derrotar a Human Valkyrie en el Templo de Greuza n.º 6 - 4.ª Bajada",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -8762,7 +8762,7 @@
     {
         "id": 1215,
         "name": "Arcano Maremoto",
-        "obtained": "Se obtiene al derrotar a Tlaloc en el Templo de Greuza n.º 7 - Santuario | Se puede robar a Tlaloc en el Templo de Greuza n.º 7 - Santuario batalla aleatoria (rango 2)",
+        "obtained": "Se obtiene al derrotar a Tlaloc en el Templo de Greuza n.º 7 - Santuario | Se puede robar a Tlaloc en el Templo de Greuza n.º 7 - Santuario, en una batalla aleatoria (rango 2)",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -8792,7 +8792,7 @@
     {
         "id": 1218,
         "name": "Arcano Ondulación II",
-        "obtained": "Se obtiene al derrotar a Human Spellblade en el Templo de Greuza n.º 3 - 1st Descent",
+        "obtained": "Se obtiene al derrotar a Human Spellblade en el Templo de Greuza n.º 3 - 1.ª Bajada",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -8902,7 +8902,7 @@
     {
         "id": 1229,
         "name": "Arcano Tormenta de Fuego III",
-        "obtained": "Se obtiene al derrotar a Orc Patriarch en el Templo de Xoshonell n.º 5 - 3rd Descent",
+        "obtained": "Se obtiene al derrotar a Orc Patriarch en el Templo de Xoshonell n.º 5 - 3.ª Bajada",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -8922,7 +8922,7 @@
     {
         "id": 1231,
         "name": "Arcano Salamandra",
-        "obtained": "Se obtiene al derrotar a Orc mago en el Templo de Xoshonell n.º 6 - 4th Descent",
+        "obtained": "Se obtiene al derrotar a Orc mago en el Templo de Xoshonell n.º 6 - 4.ª Bajada",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -8942,7 +8942,7 @@
     {
         "id": 1233,
         "name": "Arcano Supernova",
-        "obtained": "Se obtiene al derrotar a Ifrit en el Templo de Xoshonell n.º 7 - Santuario | Se puede robar a Ifrit en el Templo de Xoshonell n.º 7 - Santuario batalla aleatoria (rango 2)",
+        "obtained": "Se obtiene al derrotar a Ifrit en el Templo de Xoshonell n.º 7 - Santuario | Se puede robar a Ifrit en el Templo de Xoshonell n.º 7 - Santuario, en una batalla aleatoria (rango 2)",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -8972,7 +8972,7 @@
     {
         "id": 1236,
         "name": "Arcano Llamarada II",
-        "obtained": "Se obtiene al derrotar a Balor en el Templo de Xoshonell n.º 3 - 1st Descent",
+        "obtained": "Se obtiene al derrotar a Balor en el Templo de Xoshonell n.º 3 - 1.ª Bajada",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -9082,7 +9082,7 @@
     {
         "id": 1247,
         "name": "Arcano Avalancha III",
-        "obtained": "Se obtiene al derrotar a gorgona en el Templo de Lyuneram n.º 5 - 3rd Descent",
+        "obtained": "Se obtiene al derrotar a gorgona en el Templo de Lyuneram n.º 5 - 3.ª Bajada",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -9102,7 +9102,7 @@
     {
         "id": 1249,
         "name": "Arcano Wendigo",
-        "obtained": "Se obtiene al derrotar a Lamia hechicera en el Templo de Lyuneram n.º 6 - 4th Descent",
+        "obtained": "Se obtiene al derrotar a Lamia hechicera en el Templo de Lyuneram n.º 6 - 4.ª Bajada",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -9122,7 +9122,7 @@
     {
         "id": 1251,
         "name": "Arcano Réquiem de Hielo",
-        "obtained": "Se obtiene al derrotar a Lygenstzel en el Templo de Lyuneram n.º 7 - Santuario | Se puede robar a Lygenstzel en el Templo de Lyuneram n.º 7 - Santuario batalla aleatoria (rango 2)",
+        "obtained": "Se obtiene al derrotar a Lygenstzel en el Templo de Lyuneram n.º 7 - Santuario | Se puede robar a Lygenstzel en el Templo de Lyuneram n.º 7 - Santuario, en una batalla aleatoria (rango 2)",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -9152,7 +9152,7 @@
     {
         "id": 1254,
         "name": "Arcano Capa de Hielo II",
-        "obtained": "Se obtiene al derrotar a Lamia Valkyrie en el Templo de Lyuneram n.º 3 - 1st Descent",
+        "obtained": "Se obtiene al derrotar a Lamia Valkyrie en el Templo de Lyuneram n.º 3 - 1.ª Bajada",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -9262,7 +9262,7 @@
     {
         "id": 1265,
         "name": "Arcano Juicio III",
-        "obtained": "Se obtiene al derrotar a masculino Nephalem en San Bronsa - Ruinas flotantes n.º 5",
+        "obtained": "Se obtiene al derrotar a Nephalem masculino en San Bronsa - Ruinas flotantes n.º 5",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -9302,7 +9302,7 @@
     {
         "id": 1269,
         "name": "Arcano Estarión",
-        "obtained": "Se obtiene al derrotar a masculino Nephalem (1h sword) in San Bronsa - Ruinas flotantes n.º 16 - Central Garden | Se puede robar a masculino Nephalem (1h sword) in San Bronsa - Ruinas flotantes n.º 16 - Central Garden (rango 2)",
+        "obtained": "Se obtiene al derrotar a Nephalem masculino (espada de 1 mano) en San Bronsa - Ruinas flotantes n.º 16 - Jardín Central | Se puede robar a Nephalem masculino (espada de 1 mano) en San Bronsa - Ruinas flotantes n.º 16 - Jardín Central (rango 2)",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -9522,7 +9522,7 @@
     {
         "id": 1291,
         "name": "Arcano Cura II",
-        "obtained": "Se obtiene al derrotar a femenino Nephalem en San Bronsa - Ruinas flotantes n.º 5",
+        "obtained": "Se obtiene al derrotar a Nephalem femenino en San Bronsa - Ruinas flotantes n.º 5",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -9532,7 +9532,7 @@
     {
         "id": 1292,
         "name": "Arcano Fuego Funesto",
-        "obtained": "Se obtiene al derrotar a Balor en el Templo de Xoshonell n.º 4 - 2nd Descent",
+        "obtained": "Se obtiene al derrotar a Balor en el Templo de Xoshonell n.º 4 - 2.ª Bajada",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -9572,7 +9572,7 @@
     {
         "id": 1296,
         "name": "Arcano Fin de Tormenta",
-        "obtained": "Se obtiene al derrotar a Cherub en el Templo de Nestharot n.º 4 - 2nd Descent",
+        "obtained": "Se obtiene al derrotar a Cherub en el Templo de Nestharot n.º 4 - 2.ª Bajada",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -9592,7 +9592,7 @@
     {
         "id": 1298,
         "name": "Arcano Bomba Espiritual",
-        "obtained": "Se obtiene al derrotar a Nightwing en el capítulo 4, Bosque salvaje de Phorampa n.º 13 - Land of the Supplicant",
+        "obtained": "Se obtiene al derrotar a Nightwing en el capítulo 4, Bosque salvaje de Phorampa n.º 13 - Tierra del suplicante",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -9702,7 +9702,7 @@
     {
         "id": 1309,
         "name": "Arcano Hades",
-        "obtained": "Se obtiene al derrotar a Nybeth en el Palacio de los Muertos n.º 100, en una batalla de historia, Blackmoor en el Palacio de los Muertos n.º 100, en una batalla de historia (con las cuatro armas de los dioses del viento), masculino señor supremo en el Palacio de los Muertos n.º 100, en una batalla aleatoria | Se puede robar a masculino señor supremo en el Palacio de los Muertos n.º 100, en una batalla aleatoria (rango 2)",
+        "obtained": "Se obtiene al derrotar a Nybeth en el Palacio de los Muertos n.º 100, en una batalla de historia, Blackmoor en el Palacio de los Muertos n.º 100, en una batalla de historia (con las cuatro armas de los dioses del viento), Señor supremo masculino en el Palacio de los Muertos n.º 100, en una batalla aleatoria | Se puede robar a Señor supremo masculino en el Palacio de los Muertos n.º 100, en una batalla aleatoria (rango 2)",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -9762,7 +9762,7 @@
     {
         "id": 1315,
         "name": "Arcano Sombra Veloz II",
-        "obtained": "Se obtiene al derrotar a femenino Hexblade en el Palacio de los Muertos n.º 79",
+        "obtained": "Se obtiene al derrotar a Hoja maldita femenina en el Palacio de los Muertos n.º 79",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -10102,7 +10102,7 @@
     {
         "id": 1349,
         "name": "Arcano Trampolín",
-        "obtained": "Se obtiene al derrotar a masculino Wraith en el Palacio de los Muertos n.º 50",
+        "obtained": "Se obtiene al derrotar a Espectro masculino en el Palacio de los Muertos n.º 50",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -10112,7 +10112,7 @@
     {
         "id": 1350,
         "name": "Arcano Teletransporte",
-        "obtained": "Se obtiene al derrotar a femenino señor dragón en el Palacio de los Muertos n.º 93",
+        "obtained": "Se obtiene al derrotar a Señor dragón femenino en el Palacio de los Muertos n.º 93",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -10222,7 +10222,7 @@
     {
         "id": 1361,
         "name": "Arcano Martirio",
-        "obtained": "Se obtiene al derrotar a femenino Nephalem en San Bronsa - Ruinas flotantes n.º 7",
+        "obtained": "Se obtiene al derrotar a Nephalem femenino en San Bronsa - Ruinas flotantes n.º 7",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -10242,7 +10242,7 @@
     {
         "id": 1363,
         "name": "Arcano Muerto Viviente",
-        "obtained": "Se puede comprar en la tienda del Palacio de los Muertos desde el inicio del capítulo 4 | Se obtiene al derrotar a Cassandra en el capítulo 3 batalla neutral n.º 5 - Monte Hedon, Skeleton femenino caballero tétrico en el capítulo 4, Bosque salvaje de Phorampa n.º 13 - Land of the Supplicant",
+        "obtained": "Se puede comprar en la tienda del Palacio de los Muertos desde el inicio del capítulo 4 | Se obtiene al derrotar a Cassandra en el capítulo 3 batalla neutral n.º 5 - Monte Hedon, Skeleton femenino caballero tétrico en el capítulo 4, Bosque salvaje de Phorampa n.º 13 - Tierra del suplicante",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -10252,7 +10252,7 @@
     {
         "id": 1364,
         "name": "Arcano Destierro",
-        "obtained": "Se puede comprar en la tienda de Deneb o en la tienda del Palacio de los Muertos desde el inicio del capítulo 4 | Se obtiene al derrotar a Moldova en el capítulo 1 batalla n.º 5 - Krysaro, Trickster (1h Katana) in capítulo 2, Bosque salvaje de Phorampa n.º 3 - Fields of Fallen Shadow",
+        "obtained": "Se puede comprar en la tienda de Deneb o en la tienda del Palacio de los Muertos desde el inicio del capítulo 4 | Se obtiene al derrotar a Moldova en el capítulo 1 batalla n.º 5 - Krysaro, Trickster (1h Katana) en capítulo 2, Bosque salvaje de Phorampa n.º 3 - Fields of Fallen Shadow",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -10262,7 +10262,7 @@
     {
         "id": 1365,
         "name": "Arcano Maldición",
-        "obtained": "Se puede comprar en la tienda de Deneb o en la tienda del Palacio de los Muertos desde el inicio del capítulo 4 | Se obtiene al derrotar a masculino Ghost mago en el capítulo 3 batalla neutral n.º 4 - Puerto de Asyton, Human masculino nigromante en el capítulo 3 batalla de la ruta legal n.º 11 - Pasaje de Almorica, Human bruja en el capítulo 3, Bosque salvaje de Phorampa n.º 10 - Lie Down en Green Pastures",
+        "obtained": "Se puede comprar en la tienda de Deneb o en la tienda del Palacio de los Muertos desde el inicio del capítulo 4 | Se obtiene al derrotar a Mago fantasma en el capítulo 3 batalla neutral n.º 4 - Puerto de Asyton, Human Nigromante en el capítulo 3 batalla de la ruta legal n.º 11 - Pasaje de Almorica, Human bruja en el capítulo 3, Bosque salvaje de Phorampa n.º 10 - Lie Down en Green Pastures",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -10282,7 +10282,7 @@
     {
         "id": 1367,
         "name": "Arcano Reconstruir",
-        "obtained": "Se puede comprar en la tienda de Deneb o en la tienda del Palacio de los Muertos desde el inicio del capítulo 4 | Se obtiene al derrotar a femenino Ghost mago en el capítulo 1 batalla opcional - Quadriga Fort, Skeleton femenino caballero tétrico en el capítulo 2, Bosque salvaje de Phorampa n.º 5 - Unthrodden Marsh",
+        "obtained": "Se puede comprar en la tienda de Deneb o en la tienda del Palacio de los Muertos desde el inicio del capítulo 4 | Se obtiene al derrotar a Hechicera fantasma en el capítulo 1 batalla opcional - Quadriga Fort, Skeleton femenino caballero tétrico en el capítulo 2, Bosque salvaje de Phorampa n.º 5 - Unthrodden Marsh",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -10322,7 +10322,7 @@
     {
         "id": 1371,
         "name": "Arcano Tormento",
-        "obtained": "Se obtiene al derrotar a masculino señor supremo en el Cementerio de piratas n.º 12 - On Holy Ground batalla aleatoria",
+        "obtained": "Se obtiene al derrotar a Señor supremo masculino en el Cementerio de piratas n.º 12 - En tierra sagrada, en una batalla aleatoria",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -10362,7 +10362,7 @@
     {
         "id": 1375,
         "name": "Arcano Atrofia Mental",
-        "obtained": "Se puede comprar en la tienda de Deneb o en la tienda del Palacio de los Muertos desde el inicio del capítulo 4 | Se obtiene al derrotar a Cressida en el capítulo 3 batalla neutral n.º 6 - Hagia Banhamuba, Human masculino nigromante en el capítulo 2, Bosque salvaje de Phorampa n.º 7 - The Feral Shore",
+        "obtained": "Se puede comprar en la tienda de Deneb o en la tienda del Palacio de los Muertos desde el inicio del capítulo 4 | Se obtiene al derrotar a Cressida en el capítulo 3 batalla neutral n.º 6 - Hagia Banhamuba, Human Nigromante en el capítulo 2, Bosque salvaje de Phorampa n.º 7 - La Costa Salvaje",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -10382,7 +10382,7 @@
     {
         "id": 1377,
         "name": "Arcano Pluma negra",
-        "obtained": "Se obtiene al derrotar a femenino Lich en el Cementerio de piratas n.º 6 - Recuerdos turquesa",
+        "obtained": "Se obtiene al derrotar a Liche femenino en el Cementerio de piratas n.º 6 - Recuerdos turquesa",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -10422,7 +10422,7 @@
     {
         "id": 1381,
         "name": "Pergamino Señor Arácnido",
-        "obtained": "Se obtiene al derrotar a femenino acechador en el Palacio de los Muertos n.º 36",
+        "obtained": "Se obtiene al derrotar a Acechador femenino en el Palacio de los Muertos n.º 36",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -10452,7 +10452,7 @@
     {
         "id": 1384,
         "name": "Pergamino Señor Segador",
-        "obtained": "Se obtiene al derrotar a Nightwing (1h katana) in Palacio de los Muertos n.º 32",
+        "obtained": "Se obtiene al derrotar a Nightwing (1h katana) en Palacio de los Muertos n.º 32",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -10472,7 +10472,7 @@
     {
         "id": 1386,
         "name": "Arcano Colapso del Núcleo",
-        "obtained": "Se obtiene al derrotar a Nybeth en el Palacio de los Muertos n.º 100, en una batalla de historia, masculino señor supremo en el Palacio de los Muertos n.º 100, en una batalla aleatoria",
+        "obtained": "Se obtiene al derrotar a Nybeth en el Palacio de los Muertos n.º 100, en una batalla de historia, Señor supremo masculino en el Palacio de los Muertos n.º 100, en una batalla aleatoria",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -10482,7 +10482,7 @@
     {
         "id": 1387,
         "name": "Arcano Nube Ácida",
-        "obtained": "Se obtiene al derrotar a Beelzebuth en el Palacio de los Muertos n.º 74, en una batalla de historia, masculino señor dragón en el Palacio de los Muertos n.º 74, en una batalla aleatoria",
+        "obtained": "Se obtiene al derrotar a Beelzebuth en el Palacio de los Muertos n.º 74, en una batalla de historia, Señor dragón masculino en el Palacio de los Muertos n.º 74, en una batalla aleatoria",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -10492,7 +10492,7 @@
     {
         "id": 1388,
         "name": "Arcano Amanecer Sombrío",
-        "obtained": "Se obtiene al derrotar a femenino Lich en el Cementerio de piratas n.º 5 - Ripples of Grief batalla de historia, masculino Lich en el Cementerio de piratas n.º 5 - Ripples of Grief batalla aleatoria",
+        "obtained": "Se obtiene al derrotar a Liche femenino en el Cementerio de piratas n.º 5 - Ripples of Grief, en una batalla de historia, Liche masculino en el Cementerio de piratas n.º 5 - Ripples of Grief, en una batalla aleatoria",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -10722,7 +10722,7 @@
     {
         "id": 1411,
         "name": "Partitura Floreciente",
-        "obtained": "Se obtiene al derrotar a femenino Nephalem en San Bronsa - Ruinas flotantes n.º 11",
+        "obtained": "Se obtiene al derrotar a Nephalem femenino en San Bronsa - Ruinas flotantes n.º 11",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -10732,7 +10732,7 @@
     {
         "id": 1412,
         "name": "Partitura Arcana",
-        "obtained": "Se obtiene al derrotar a masculino Nephalem en San Bronsa - Ruinas flotantes n.º 13",
+        "obtained": "Se obtiene al derrotar a Nephalem masculino en San Bronsa - Ruinas flotantes n.º 13",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -10742,7 +10742,7 @@
     {
         "id": 1413,
         "name": "Partitura Exultante",
-        "obtained": "Se obtiene al derrotar a femenino Nephalem en San Bronsa - Ruinas flotantes n.º 14",
+        "obtained": "Se obtiene al derrotar a Nephalem femenino en San Bronsa - Ruinas flotantes n.º 14",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -10752,7 +10752,7 @@
     {
         "id": 1414,
         "name": "Calabaza de Cristal",
-        "obtained": "Se obtiene al derrotar a femenino mages en main campaign, Familiars/Cherubs en Phorampa o Cementerio de piratas | Se puede robar a Familiars/Cherubs en Phorampa o Cementerio de piratas",
+        "obtained": "Se obtiene al derrotar a magas en campaña principal, Familiares/Querubines en Phorampa o Cementerio de piratas | Se puede robar a Familiares/Querubines en Phorampa o Cementerio de piratas",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -10862,7 +10862,7 @@
     {
         "id": 1425,
         "name": "Marca de Dragoon",
-        "obtained": "Se puede comprar en cualquier tienda desde el inicio del capítulo 3 | Se obtiene al derrotar a Human masculino Dragoon en el capítulo 2, Bosque salvaje de Phorampa n.º 4 - Phorampa's Doorstep (nivel <14)",
+        "obtained": "Se puede comprar en cualquier tienda desde el inicio del capítulo 3 | Se obtiene al derrotar a Human Dragoon masculino en el capítulo 2, Bosque salvaje de Phorampa n.º 4 - Phorampa's Doorstep (nivel <14)",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -10872,7 +10872,7 @@
     {
         "id": 1426,
         "name": "Marca de Ninja",
-        "obtained": "Se puede comprar en cualquier tienda desde el inicio del capítulo 3 | Se obtiene al derrotar a Human Ninja (fist) in capítulo 2, Bosque salvaje de Phorampa n.º 6 - The Howling Hills (nivel <15)",
+        "obtained": "Se puede comprar en cualquier tienda desde el inicio del capítulo 3 | Se obtiene al derrotar a Human Ninja (fist) en capítulo 2, Bosque salvaje de Phorampa n.º 6 - The Howling Hills (nivel <15)",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -10882,7 +10882,7 @@
     {
         "id": 1427,
         "name": "Marca de Pícaro",
-        "obtained": "Se puede comprar en cualquier tienda desde el inicio del capítulo 3 | Se obtiene al derrotar a hombre halcón pícaro (dagger) in Golborza Plains batalla aleatoria (nivel <13), hombre halcón pícaro (sidearm) in capítulo 2, Bosque salvaje de Phorampa n.º 2 - Snowmelt Stream (nivel <14)",
+        "obtained": "Se puede comprar en cualquier tienda desde el inicio del capítulo 3 | Se obtiene al derrotar a hombre halcón pícaro (dagger) en Golborza Plains batalla aleatoria (nivel <13), hombre halcón pícaro (sidearm) en capítulo 2, Bosque salvaje de Phorampa n.º 2 - Snowmelt Stream (nivel <14)",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -10902,7 +10902,7 @@
     {
         "id": 1429,
         "name": "Marca de Domador",
-        "obtained": "Se puede comprar en cualquier tienda desde el inicio del capítulo 3 | Se obtiene al derrotar a hombre halcón domador de bestias (spear) in capítulo 2, Bosque salvaje de Phorampa n.º 2 - Snowmelt Stream (nivel <14)",
+        "obtained": "Se puede comprar en cualquier tienda desde el inicio del capítulo 3 | Se obtiene al derrotar a hombre halcón domador de bestias (lanza) en capítulo 2, Bosque salvaje de Phorampa n.º 2 - Snowmelt Stream (nivel <14)",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -10912,7 +10912,7 @@
     {
         "id": 1430,
         "name": "Marca de Brujo",
-        "obtained": "Se puede comprar en cualquier tienda desde el inicio del capítulo 3 | Se obtiene al derrotar a Ghost bruja (cudgel) in capítulo 2, Bosque salvaje de Phorampa n.º 7 - The Feral Shore (nivel <15)",
+        "obtained": "Se puede comprar en cualquier tienda desde el inicio del capítulo 3 | Se obtiene al derrotar a Ghost bruja (cudgel) en capítulo 2, Bosque salvaje de Phorampa n.º 7 - La Costa Salvaje (nivel <15)",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -10922,7 +10922,7 @@
     {
         "id": 1431,
         "name": "Marca de Nigromante",
-        "obtained": "Se fabrica con Falsificación | Se fabrica con Falsificación | Se obtiene al derrotar a some nigromantes | Se puede robar a Nybeth en el capítulo 1 batalla opcional - Quadriga Fort, Human nigromantes en el capítulo 2, Bosque salvaje de Phorampa n.º 7 - The Feral Shore, Nybeth en el capítulo 4 Chaos batalla opcional - Golyat during Cressida sidequest, nigromantes",
+        "obtained": "Se fabrica con Falsificación | Se fabrica con Falsificación | Se obtiene al derrotar a some nigromantes | Se puede robar a Nybeth en el capítulo 1 batalla opcional - Quadriga Fort, Nigromantes humanos en el capítulo 2, Bosque salvaje de Phorampa n.º 7 - La Costa Salvaje, Nybeth en el capítulo 4 Chaos batalla opcional - Golyat during Cressida sidequest, nigromantes",
         "craftbk": 1597,
         "ing1": 1508,
         "ing2": 1523,
@@ -11062,7 +11062,7 @@
     {
         "id": 1445,
         "name": "Marca de la Mano Divina",
-        "obtained": "Se obtiene al derrotar a Nightwing en el capítulo 4, Bosque salvaje de Phorampa n.º 13 - Land of the Supplicant | Se puede robar a Nightwing en el capítulo 4, Bosque salvaje de Phorampa n.º 13 - Land of the Supplicant",
+        "obtained": "Se obtiene al derrotar a Nightwing en el capítulo 4, Bosque salvaje de Phorampa n.º 13 - Tierra del suplicante | Se puede robar a Nightwing en el capítulo 4, Bosque salvaje de Phorampa n.º 13 - Tierra del suplicante",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -11132,7 +11132,7 @@
     {
         "id": 1452,
         "name": "Marca de Hereje",
-        "obtained": "Se obtiene al derrotar a Liches en el Cementerio de piratas | Se puede robar a Liches en el Cementerio de piratas, Brantyn en el capítulo 4 batalla n.º 15 - Heim Gran Salón, Catiua o Templar Cleric (fist) in capítulo 4 batalla n.º 10 - Barnicia Grand Staircase",
+        "obtained": "Se obtiene al derrotar a Liches en el Cementerio de piratas | Se puede robar a Liches en el Cementerio de piratas, Brantyn en el capítulo 4 batalla n.º 15 - Heim Gran Salón, Catiua o Templar Cleric (fist) en capítulo 4 batalla n.º 10 - Barnicia Grand Staircase",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -11172,7 +11172,7 @@
     {
         "id": 1456,
         "name": "Marca de Jinete del viento",
-        "obtained": "Se fabrica con Falsificación | Se obtiene al derrotar a Hawkmen en main campaign, hombre halcón arquero en el capítulo 2, Bosque salvaje de Phorampa n.º 2 - Snowmelt Stream | Se puede robar a Hawkmen during main campaign, hombre halcón arquero en el capítulo 2, Bosque salvaje de Phorampa n.º 2 - Snowmelt Stream",
+        "obtained": "Se fabrica con Falsificación | Se obtiene al derrotar a Hawkmen en campaña principal, hombre halcón arquero en el capítulo 2, Bosque salvaje de Phorampa n.º 2 - Snowmelt Stream | Se puede robar a Hawkmen during campaña principal, hombre halcón arquero en el capítulo 2, Bosque salvaje de Phorampa n.º 2 - Snowmelt Stream",
         "craftbk": 1597,
         "ing1": 1508,
         "ing2": 1510,
@@ -11192,7 +11192,7 @@
     {
         "id": 1458,
         "name": "Marca de Chamán",
-        "obtained": "Se obtiene en el capítulo 4 after completing the Six Temples quest | Se obtiene al derrotar a Temple Guardians en Temples n.º 7 - Santuario batalla aleatoria",
+        "obtained": "Se obtiene en el capítulo 4 after completing the Six Temples quest | Se obtiene al derrotar a Temple Guardians en Temples n.º 7 - Santuario, en una batalla aleatoria",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -11232,7 +11232,7 @@
     {
         "id": 1462,
         "name": "Marca de Pirata",
-        "obtained": "Se obtiene al derrotar a Skeleton Buccaneer en el Cementerio de piratas n.º 12 - On Holy Ground batalla aleatoria (if Azelstan is recruited) | Se puede robar a Skeleton Buccaneer en el Cementerio de piratas n.º 12 - On Holy Ground batalla aleatoria (if Azelstan is recruited)",
+        "obtained": "Se obtiene al derrotar a Skeleton Buccaneer en el Cementerio de piratas n.º 12 - En tierra sagrada, en una batalla aleatoria (if Azelstan is recruited) | Se puede robar a Skeleton Buccaneer en el Cementerio de piratas n.º 12 - En tierra sagrada, en una batalla aleatoria (if Azelstan is recruited)",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -12072,7 +12072,7 @@
     {
         "id": 1546,
         "name": "Cabeza de gorgona",
-        "obtained": "Se obtiene al derrotar a Lans Tartare en episodio 4 de CODA - Golyat - Aldea del norte, gorgona en el Palacio de los Muertos n.º 105, en una batalla de historia, gorgona (instrument) in Palacio de los Muertos n.º 112",
+        "obtained": "Se obtiene al derrotar a Lans Tartare en episodio 4 de CODA - Golyat - Aldea del norte, gorgona en el Palacio de los Muertos n.º 105, en una batalla de historia, gorgona (instrument) en Palacio de los Muertos n.º 112",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -12082,7 +12082,7 @@
     {
         "id": 1547,
         "name": "Piñón de Dédalo",
-        "obtained": "Se obtiene al derrotar a femenino señor dragóns/señor supremos en el Palacio de los Muertos",
+        "obtained": "Se obtiene al derrotar a Señor dragón femeninos/señor supremos en el Palacio de los Muertos",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -12092,7 +12092,7 @@
     {
         "id": 1548,
         "name": "Cremallera de Dédalo",
-        "obtained": "Se obtiene al derrotar a masculino señor dragóns/señor supremos en el Palacio de los Muertos",
+        "obtained": "Se obtiene al derrotar a Señor dragón masculinos/señor supremos en el Palacio de los Muertos",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -12122,7 +12122,7 @@
     {
         "id": 1551,
         "name": "El puño",
-        "obtained": "Se obtiene al derrotar a Nightwing en el capítulo 4, Bosque salvaje de Phorampa n.º 13 - Land of the Supplicant",
+        "obtained": "Se obtiene al derrotar a Nightwing en el capítulo 4, Bosque salvaje de Phorampa n.º 13 - Tierra del suplicante",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -12132,7 +12132,7 @@
     {
         "id": 1552,
         "name": "Guía de armas de puño",
-        "obtained": "Se obtiene al derrotar a Nightwing en el Templo de Hahnela n.º 4 - 2nd Descent",
+        "obtained": "Se obtiene al derrotar a Nightwing en el Templo de Hahnela n.º 4 - 2.ª Bajada",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -12152,7 +12152,7 @@
     {
         "id": 1554,
         "name": "Guía de dagas",
-        "obtained": "Se obtiene al derrotar a Human femenino pícaro en el Templo de Vaasa n.º 5 - 3rd Descent",
+        "obtained": "Se obtiene al derrotar a Human femenino pícaro en el Templo de Vaasa n.º 5 - 3.ª Bajada",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -12162,7 +12162,7 @@
     {
         "id": 1555,
         "name": "Guía de espadas",
-        "obtained": "Se obtiene al derrotar a femenino Knight en el Templo de Hahnela n.º 6 - 4th Descent",
+        "obtained": "Se obtiene al derrotar a Caballera en el Templo de Hahnela n.º 6 - 4.ª Bajada",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -12172,7 +12172,7 @@
     {
         "id": 1556,
         "name": "2H Sword Enchiridion",
-        "obtained": "Se obtiene al derrotar a Human femenino Dragoon en el Templo de Nestharot n.º 5 - 3rd Descent",
+        "obtained": "Se obtiene al derrotar a Human Dragoon femenino en el Templo de Nestharot n.º 5 - 3.ª Bajada",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -12192,7 +12192,7 @@
     {
         "id": 1558,
         "name": "Guía de hachas",
-        "obtained": "Se obtiene al derrotar a Orc bárbaro (axe) in Templo de Xoshonell n.º 5 - 3rd Descent",
+        "obtained": "Se obtiene al derrotar a Orc bárbaro (axe) en Templo de Xoshonell n.º 5 - 3.ª Bajada",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -12202,7 +12202,7 @@
     {
         "id": 1559,
         "name": "Guía de lanzas",
-        "obtained": "Se obtiene al derrotar a Lamia Valkyrie (spear) in Templo de Lyuneram n.º 5 - 3rd Descent",
+        "obtained": "Se obtiene al derrotar a Lamia Valkyrie (lanza) en Templo de Lyuneram n.º 5 - 3.ª Bajada",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -12212,7 +12212,7 @@
     {
         "id": 1560,
         "name": "Guía de martillos",
-        "obtained": "Se obtiene al derrotar a reptiliano bárbaro (hammer) in Templo de Greuza n.º 3 - 1st Descent",
+        "obtained": "Se obtiene al derrotar a reptiliano bárbaro (hammer) en Templo de Greuza n.º 3 - 1.ª Bajada",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -12232,7 +12232,7 @@
     {
         "id": 1562,
         "name": "Guía de katanas",
-        "obtained": "Se obtiene al derrotar a Kunoichi (1h katana) in Templo de Nestharot n.º 4 - 2nd Descent",
+        "obtained": "Se obtiene al derrotar a Kunoichi (1h katana) en Templo de Nestharot n.º 4 - 2.ª Bajada",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -12242,7 +12242,7 @@
     {
         "id": 1563,
         "name": "2H Katana Enchiridion",
-        "obtained": "Se obtiene al derrotar a reptiliano guerrero (2h katana) in Templo de Greuza n.º 4 - 2nd Descent",
+        "obtained": "Se obtiene al derrotar a reptiliano guerrero (2h katana) en Templo de Greuza n.º 4 - 2.ª Bajada",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -12262,7 +12262,7 @@
     {
         "id": 1565,
         "name": "Guía de herramientas mágicas",
-        "obtained": "Se obtiene al derrotar a Lamia gorgona en el Templo de Lyuneram n.º 6 - 4th Descent",
+        "obtained": "Se obtiene al derrotar a Lamia gorgona en el Templo de Lyuneram n.º 6 - 4.ª Bajada",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -12272,7 +12272,7 @@
     {
         "id": 1566,
         "name": "Guía de látigos",
-        "obtained": "Se obtiene al derrotar a Gremlin pícaro (whip) in Templo de Nestharot n.º 3 - 1st Descent",
+        "obtained": "Se obtiene al derrotar a Gremlin pícaro (whip) en Templo de Nestharot n.º 3 - 1.ª Bajada",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -12302,7 +12302,7 @@
     {
         "id": 1569,
         "name": "Guía de instrumentos",
-        "obtained": "Se obtiene al derrotar a Human femenino bruja en el Templo de Vaasa n.º 6 - 4th Descent",
+        "obtained": "Se obtiene al derrotar a Human femenino bruja en el Templo de Vaasa n.º 6 - 4.ª Bajada",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -12352,7 +12352,7 @@
     {
         "id": 1574,
         "name": "Guía de arcos",
-        "obtained": "Se obtiene al derrotar a Human femenino arquero en el Templo de Vaasa n.º 4 - 2nd Descent",
+        "obtained": "Se obtiene al derrotar a Human femenino arquero en el Templo de Vaasa n.º 4 - 2.ª Bajada",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -12362,7 +12362,7 @@
     {
         "id": 1575,
         "name": "La ballesta",
-        "obtained": "Se obtiene al derrotar a hombre halcón arquero (crossbow) in Cementerio de piratas n.º 3 - Crystal Halls batalla de historia, hombre halcón pícaro en el Cementerio de piratas n.º 3 - Crystal Halls batalla aleatoria",
+        "obtained": "Se obtiene al derrotar a hombre halcón arquero (crossarco) en Cementerio de piratas n.º 3 - Crystal Halls, en una batalla de historia, hombre halcón pícaro en el Cementerio de piratas n.º 3 - Crystal Halls, en una batalla aleatoria",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -12372,7 +12372,7 @@
     {
         "id": 1576,
         "name": "Guía de ballestas",
-        "obtained": "Se obtiene al derrotar a hombre halcón arquero (crossbow) in Templo de Hahnela n.º 3 - 1st Descent",
+        "obtained": "Se obtiene al derrotar a hombre halcón arquero (crossarco) en Templo de Hahnela n.º 3 - 1.ª Bajada",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -12392,7 +12392,7 @@
     {
         "id": 1578,
         "name": "Guía de fusiles",
-        "obtained": "Se obtiene al derrotar a Human masculino Fusilier en el Templo de Xoshonell n.º 6 - 4th Descent",
+        "obtained": "Se obtiene al derrotar a Human Fusilero en el Templo de Xoshonell n.º 6 - 4.ª Bajada",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -12452,7 +12452,7 @@
     {
         "id": 1584,
         "name": "Fabricación de escudos",
-        "obtained": "Se obtiene al derrotar a femenino Knight en el capítulo 4, Bosque salvaje de Phorampa n.º 14 - Corazón del Bosque Salvaje",
+        "obtained": "Se obtiene al derrotar a Caballera en el capítulo 4, Bosque salvaje de Phorampa n.º 14 - Corazón del Bosque Salvaje",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -12462,7 +12462,7 @@
     {
         "id": 1585,
         "name": "Guía de escudos",
-        "obtained": "Se obtiene al derrotar a reptiliano hoplita en el Templo de Greuza n.º 6 - 4th Descent",
+        "obtained": "Se obtiene al derrotar a reptiliano hoplita en el Templo de Greuza n.º 6 - 4.ª Bajada",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -12472,7 +12472,7 @@
     {
         "id": 1586,
         "name": "Guía de cascos",
-        "obtained": "Se obtiene al derrotar a Human Monk en el Templo de Nestharot n.º 6 - 4th Descent",
+        "obtained": "Se obtiene al derrotar a Human Monk en el Templo de Nestharot n.º 6 - 4.ª Bajada",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -12482,7 +12482,7 @@
     {
         "id": 1587,
         "name": "Guía de armaduras de torso",
-        "obtained": "Se obtiene al derrotar a Skeleton femenino caballero tétrico (axe) in Templo de Vaasa n.º 3 - 1st Descent",
+        "obtained": "Se obtiene al derrotar a Skeleton femenino caballero tétrico (axe) en Templo de Vaasa n.º 3 - 1.ª Bajada",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -12492,7 +12492,7 @@
     {
         "id": 1588,
         "name": "Guía de guardabrazos",
-        "obtained": "Se obtiene al derrotar a Orc Juggernaut (spear) in Templo de Xoshonell n.º 4 - 2nd Descent",
+        "obtained": "Se obtiene al derrotar a Juggernaut orco (lanza) en Templo de Xoshonell n.º 4 - 2.ª Bajada",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -12502,7 +12502,7 @@
     {
         "id": 1589,
         "name": "Guía de grebas",
-        "obtained": "Se obtiene al derrotar a reptiliano bárbaro en el Templo de Greuza n.º 5 - 3rd Descent",
+        "obtained": "Se obtiene al derrotar a reptiliano bárbaro en el Templo de Greuza n.º 5 - 3.ª Bajada",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -12532,7 +12532,7 @@
     {
         "id": 1592,
         "name": "Guía de joyería",
-        "obtained": "Se obtiene al derrotar a Lamia gorgona en el Templo de Lyuneram n.º 4 - 2nd Descent",
+        "obtained": "Se obtiene al derrotar a Lamia gorgona en el Templo de Lyuneram n.º 4 - 2.ª Bajada",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -12582,7 +12582,7 @@
     {
         "id": 1597,
         "name": "Falsificación",
-        "obtained": "Se obtiene al derrotar a Gremlin Trickster en el Cementerio de piratas n.º 5 - Ripples of Grief batalla aleatoria",
+        "obtained": "Se obtiene al derrotar a Gremlin Trickster en el Cementerio de piratas n.º 5 - Ripples of Grief, en una batalla aleatoria",
         "craftbk": 1567,
         "ing1": 1567,
         "ing2": 0,
@@ -12602,7 +12602,7 @@
     {
         "id": 1599,
         "name": "Equilibrio",
-        "obtained": "Se obtiene al derrotar a Temple Guardians en Temples n.º 7 - Santuario | Se puede robar a Temple Guardians en Temples n.º 7 - Santuario batalla aleatoria",
+        "obtained": "Se obtiene al derrotar a Temple Guardians en Temples n.º 7 - Santuario | Se puede robar a Temple Guardians en Temples n.º 7 - Santuario, en una batalla aleatoria",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
