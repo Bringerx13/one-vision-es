@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <title>Tactics Ogre - One Vision</title>
@@ -17,44 +17,44 @@
     <div class="page-cheats">
         <div class="ov-main-container container">
             <div class="ov-banner">
-                <h1>CWCheat Code Generator</h1>
+                <h1>Generador de códigos CWCheat</h1>
             </div>
             <div class="ov-content">
                 <ul id ="" class="ov-accordion">
                     <li class="open">
-                        <button class="accordion-title">General Enhancements</button>
+                        <button class="accordion-title">Mejoras generales</button>
                         <div class="accordion-content">
                             <div>
                                 <div class="generator">
-                                    <h5>Experience Scaling Fix</h5>
+                                    <h5>Ajuste de experiencia</h5>
                                     <div class="input-group">
                                         <div class="width-1-2">
-                                            <label for="lowLevelResult">Codes</label>
+                                            <label for="lowLevelResult">Códigos</label>
                                             <p id="lowLevelResult" class="result">
-                                                _C0 Low level EXP scaling fix
+                                                _C0 Ajuste de experiencia para niveles bajos
                                                 <br>_L 0x0001D1C4 0x00000011
                                             </p>
                                         </div>
                                     </div>
                                 </div>
                                 <p class="info">
-                                    This code isn't a cheat but more of a fix, it takes your total amount of XP earned in a battle and allocates a greater share to lower level classes, making them catch up much faster that they normally do.
+                                    Este código no es exactamente un truco, sino una corrección: toma la experiencia total obtenida en una batalla y asigna una mayor parte a las clases de nivel bajo, para que puedan ponerse al día mucho más rápido.
                                 </p>
                                 <p class="info">
-                                    This doesn't change the total XP earned and doesn't do anything if everyone is on the same level.
+                                    No cambia la cantidad total de experiencia obtenida y no tiene efecto si todas las clases tienen el mismo nivel.
                                 </p>
                                 <div class="generator">
-                                    <h5>Enemy Pickups go to Player</h5>
+                                    <h5>El botín de los enemigos pasa al jugador</h5>
                                     <div class="input-group">
                                         <div class="width-1-2">
-                                            <label for="enemyPickupsResult">Codes</label>
+                                            <label for="enemyPickupsResult">Códigos</label>
                                             <p id="enemyPickupsResult" class="result">
-                                                _C0 Enemy Pickups go to Player ON (US/EU)
+                                                _C0 El botín de los enemigos pasa al jugador ON (US/EU)
                                                 <br>_L 0x20025A9C 0x00000000
                                                 <br>_L 0x2002D298 0x00000000
                                                 <br>_L 0x2002D5E0 0x34050001
                                                 <br>
-                                                <br>_C0 Enemy Pickups go to Player OFF (US/EU)
+                                                <br>_C0 El botín de los enemigos pasa al jugador OFF (US/EU)
                                                 <br>_L 0x20025A9C 0x14A6001D
                                                 <br>_L 0x2002D298 0x14A40030
                                                 <br>_L 0x2002D5E0 0x00C02825
@@ -63,10 +63,10 @@
                                     </div>
                                 </div>
                                 <p class="info">
-                                    This code assigns the content of loot bags to the player if they get picked up by the enemy. If the enemy is thrown into a pit, the loot is still lost.
+                                    Este código entrega al jugador el contenido de las bolsas de botín que recojan los enemigos. Si el enemigo cae por un precipicio, el botín se pierde igualmente.
                                 </p>
                                 <p class="info">
-                                    To use this cheat you only need to activate the 'ON' code. To turn the code off, deactivate the 'ON' code and activate the 'OFF' code, when it gets applied you can deactivate that too if you want.
+                                    Para usar este truco, solo tienes que activar el código «ACTIVADO». Para desactivarlo, desactiva ese código y activa el código «DESACTIVADO». Una vez aplicado, también puedes desactivar este último.
                                 </p>
                             </div>
                         </div>
@@ -74,25 +74,25 @@
                 </ul>
                 <ul id ="templateTweaker" class="ov-accordion">
                     <li>
-                        <button class="accordion-title">Character Template Tweaker</button>
+                        <button class="accordion-title">Editor de plantillas de personaje</button>
                         <div class="accordion-content">
                             <div>
                                 <div class="generator">
                                     <div class="input-group">
                                         <div class="width-1-2">
-                                            <label for="tempTweakerTemplate">Pick a character template to modify</label>
+                                            <label for="tempTweakerTemplate">Elige la plantilla de personaje que quieres modificar</label>
                                             <select id="tempTweakerTemplate">
                                                 <option value="" selected></option>
                                             </select>
                                         </div>
                                         <div class="width-1-4 hidden">
-                                            <label for="tempTweakerRace">Racial Type</label>
+                                            <label for="tempTweakerRace">Tipo de raza</label>
                                             <select id="tempTweakerRace">
                                             </select>
                                         </div>
                                         <div class="width-1-5 hidden">
-                                            <label for="tempTweakerVoice">Voice</label>
-                                            <select id="tempTweakerVoice">
+                                            <label for="tempTweakerVoz">Voz</label>
+                                            <select id="tempTweakerVoz">
                                             </select>
                                         </div>
                                     </div>
@@ -103,76 +103,76 @@
                                                 <option value="" selected></option>
                                             </select>
                                             <p class="info">
-                                                Do not use monster sprites for humanoids, as they lack animations and will crash the game if you swing a weapon. Dorgalua's sprite lacks some animations too, notably finishers as he wasn't supposed to use them.
+                                                No uses sprites de monstruos para personajes humanoides: carecen de ciertas animaciones y el juego se bloqueará al blandir un arma. El sprite de Dorgalua también carece de algunas animaciones, especialmente las técnicas finales, que no estaba previsto que utilizara.
                                             </p>
                                             <p class="info">
-                                                Sprite/portrait change for Denam, Catiua and Vyce has additional codes, as their endgame appearances override the default ones and have to be changed too.
+                                                Los cambios de sprite y retrato de Denam, Catiua y Vyce requieren códigos adicionales, porque sus apariencias del final del juego sustituyen a las predeterminadas y también deben modificarse.
                                             </p>
                                         </div>
                                         <div class="width-1-4">
-                                            <label for="tempTweakerColor">Sprite Color</label>
+                                            <label for="tempTweakerColor">Color del sprite</label>
                                             <select id="tempTweakerColor">
                                                 <option value="" selected></option>
                                             </select>
                                             <p class="info">
-                                                These color descriptions are somewhat arbitrary, they can differ a lot, depending on sprite.
+                                                Los nombres de los colores son orientativos; el resultado puede variar bastante según el sprite.
                                             </p>
                                         </div>
                                         <div class="width-1-4">
-                                            <label for="tempTweakerPortrait">Portrait</label>
-                                            <select id="tempTweakerPortrait">
+                                            <label for="tempTweakerRetrato">Retrato</label>
+                                            <select id="tempTweakerRetrato">
                                                 <option value="" selected></option>
                                             </select>
                                         </div>
                                         <div class="width-1-4">
-                                            <label for="tempTweakerCcset">Class change set</label>
+                                            <label for="tempTweakerCcset">Conjunto de cambio de clase</label>
                                             <select id="tempTweakerCcset">
                                                 <option value="" selected></option>
                                             </select>
                                             <p class="info">
-                                                If you use this one in vanilla game, keep in mind that some class sets won't be defined, might have different classes available or apply to a different race.
+                                                Si utilizas esta opción en el juego original, ten en cuenta que algunos conjuntos de clases pueden no estar definidos, ofrecer clases diferentes o corresponder a otra raza.
                                             </p>
                                             <p class="info">
-                                                If that happens, and you see that a humanoid has monster classes listed or vice versa just try a different set.
+                                                Si ocurre y un personaje humanoide muestra clases de monstruo, o viceversa, prueba con otro conjunto.
                                             </p>
                                         </div>
                                     </div>
                                     <div class="input-group">
                                         <div class="width-1-2">
-                                            <label for="tempTweakerResult">Codes</label>
+                                            <label for="tempTweakerResult">Códigos</label>
                                             <p id="tempTweakerResult" class="result"></p>
                                         </div>
                                     </div>
                                 </div>
                                 <p class="info">
-                                    To see the sprite/portrait changes, either change the character's class, or save and reload (hard save, not a saved state).
+                                    Para ver los cambios de sprite o retrato, cambia la clase del personaje o guarda y vuelve a cargar la partida (una partida guardada normal, no un estado de guardado).
                                 </p>
                                 <p class="info">
-                                    Once the code is active, you can turn it off, it will persist as long as you save/load the game using saved states. If you turn the game off and then load a hard save you will have to run the code again as the game will reload the template defaults.
+                                    Una vez activado el código, puedes desactivarlo. Los cambios se conservarán mientras guardes y cargues la partida mediante estados de guardado. Si apagas el juego y cargas una partida guardada normal, tendrás que volver a ejecutar el código, ya que el juego recuperará los valores predeterminados de la plantilla.
                                 </p>
                                 <p class="info">
-                                    To customize a generic character you can use the template switcher below that will assign them the selected template, which you can then customize at will. You can use the template of a special character that you aren't intending to recruit, or one of the custom slots.
+                                    Para personalizar un personaje genérico, utiliza el selector de plantillas de abajo para asignarle una plantilla. Después podrás modificarla como quieras. Puedes usar la plantilla de un personaje especial que no tengas pensado reclutar o una de las ranuras personalizadas.
                                 </p>
                                 <ul class="ov-accordion">
                                     <li>
-                                        <button class="accordion-title">Template Switcher</button>
+                                        <button class="accordion-title">Selector de plantillas</button>
                                         <div class="accordion-content">
                                             <div>
                                                 <div class="generator">
                                                     <div class="input-group">
                                                         <div class="width-1-3">
-                                                            <label for="tempTweakerSwitchRoster">Unit Roster Number</label>
+                                                            <label for="tempTweakerSwitchRoster">Posición real de la unidad</label>
                                                             <input id="tempTweakerSwitchRoster" type="number" step="1" min="1" max="50" value=""/>
                                                         </div>
                                                         <div class="width-2-3">
                                                             <p class="info red">
-                                                                <b>Do not use the numbers you're seeing on the character roster.</b>
+                                                                <b>No utilices los números que aparecen en la lista de personajes.</b>
                                                             </p>
                                                             <p class="info">
-                                                                To find the unit's real position use the code below, once you run it the number will be shown as its current MP.
+                                                                Para encontrar la posición real de la unidad, ejecuta el siguiente código. Su posición aparecerá como sus PM actuales.
                                                             </p>
                                                             <p class="info monospace">
-                                                                _C0 MP Shows Real Order<br>
+                                                                _C0 Mostrar posición real como PM<br>
                                                                 _L 0x802D84B6 0x00320246<br>
                                                                 _L 0x10000001 0x00000001
                                                             </p>
@@ -180,7 +180,7 @@
                                                     </div>
                                                     <div class="input-group">
                                                         <div>
-                                                            <label for="tempTweakerSwitchResult">Codes</label>
+                                                            <label for="tempTweakerSwitchResult">Códigos</label>
                                                             <p id="tempTweakerSwitchResult" class="result"></p>
                                                         </div>
                                                     </div>
@@ -195,35 +195,35 @@
                 </ul>
                 <ul id ="classLevelSetter" class="ov-accordion">
                     <li class="">
-                        <button class="accordion-title">Class Level</button>
+                        <button class="accordion-title">Nivel de clase</button>
                         <div class="accordion-content">
                             <div>
                                 <div class="generator">
                                     <div class="input-group">
                                         <div class="width-1-2">
-                                            <label for="classLvClass">Choose a class</label>
+                                            <label for="classLvClass">Elige una clase</label>
                                             <select id="classLvClass">
                                                 <option value="" selected></option>
                                             </select>
-                                            <label class="check-label"><input type="checkbox" id="classLvAll"><span>All Classes</span></label>
+                                            <label class="check-label"><input type="checkbox" id="classLvAll"><span>Todas las clases</span></label>
                                         </div>
                                         <div class="width-1-4">
-                                            <label for="classLvLevel">Set Level</label>
+                                            <label for="classLvLevel">Establecer nivel</label>
                                             <input id="classLvLevel" type="number" step="1" min="1" max="50" value=""/>
                                         </div>
                                     </div>
                                     <div class="input-group">
                                         <div class="width-3-4">
-                                            <label for="classLvResult">Codes</label>
+                                            <label for="classLvResult">Códigos</label>
                                             <p id="classLvResult" class="result"></p>
                                         </div>
                                     </div>
                                 </div>
                                 <p class="info">
-                                    These codes will set the level and experience of a single class to the desired value.
+                                    Este código establecerá el nivel y la experiencia de una clase en el valor indicado.
                                 </p>
                                 <p class="info red">
-                                    <b>After running this code it should be turned off or the class level and experience will stay at these values.</b>
+                                    <b>Después de ejecutar este código, desactívalo; de lo contrario, el nivel y la experiencia de la clase permanecerán fijados en esos valores.</b>
                                 </p>
                             </div>
                         </div>
@@ -231,24 +231,24 @@
                 </ul>
                 <ul id ="characterRenamer" class="ov-accordion">
                     <li class="">
-                        <button class="accordion-title">Character Renamer</button>
+                        <button class="accordion-title">Cambiar nombre de personaje</button>
                         <div class="accordion-content">
                             <div>
                                 <div class="generator">
                                     <div class="input-group">
                                         <div class="width-1-4">
-                                            <label for="chRenameRoster">Unit Roster Number</label>
+                                            <label for="chRenameRoster">Posición real de la unidad</label>
                                             <input id="chRenameRoster" type="number" step="1" min="1" max="50" value=""/>
                                         </div>
                                         <div class="width-1-2">
                                             <p class="info red">
-                                                <b>Do not use the numbers you're seeing on the character roster.</b>
+                                                <b>No utilices los números que aparecen en la lista de personajes.</b>
                                             </p>
                                             <p class="info">
-                                                To find the unit's real position use the code below, once you run it the number will be shown as its current MP.
+                                                Para encontrar la posición real de la unidad, ejecuta el siguiente código. Su posición aparecerá como sus PM actuales.
                                             </p>
                                             <p class="info monospace">
-                                                _C0 MP Shows Real Order<br>
+                                                _C0 Mostrar posición real como PM<br>
                                                 _L 0x802D84B6 0x00320246<br>
                                                 _L 0x10000001 0x00000001
                                             </p>
@@ -256,19 +256,19 @@
                                     </div>
                                     <div class="input-group">
                                         <div class="width-1-2">
-                                            <label for="chRenameName">New Name</label>
+                                            <label for="chRenameName">Nombre nuevo</label>
                                             <input id="chRenameName" class="text-center" type="text" maxlength="22" value=""/>
                                         </div>
                                     </div>
                                     <div class="input-group">
                                         <div class="width-3-4">
-                                            <label for="chRenameResult">Codes</label>
+                                            <label for="chRenameResult">Códigos</label>
                                             <p id="chRenameResult" class="result"></p>
                                         </div>
                                     </div>
                                 </div>
                                 <p class="info">
-                                    You can use up to 22 characters, but the name might be too long if you have a lot of wide letters and not be fully visible on the character screen. This is just a cosmetic issue but if you're bothered by it you will have to use a shorter name.
+                                    Puedes utilizar hasta 22 caracteres, pero si el nombre contiene muchas letras anchas podría ser demasiado largo y no mostrarse completo en la pantalla del personaje. Es solo un problema visual; si te molesta, tendrás que usar un nombre más corto.
                                 </p>
                             </div>
                         </div>
@@ -276,7 +276,7 @@
                 </ul>
                 <ul id ="spellTeacher" class="ov-accordion">
                     <li class="">
-                        <button class="accordion-title">Spell Teacher</button>
+                        <button class="accordion-title">Enseñar hechizos</button>
                         <div class="accordion-content">
                             <div>
                                 <div class="generator">
@@ -286,26 +286,26 @@
                                             </div>
                                         </div>
                                         <div class="width-1-2">
-                                            <label for="spTeachRoster">Unit Roster Number</label>
+                                            <label for="spTeachRoster">Posición real de la unidad</label>
                                             <input id="spTeachRoster" type="number" step="1" min="1" max="50" value=""/>
                                             <p class="info red">
-                                                <b>Do not use the numbers you're seeing on the character roster.</b>
+                                                <b>No utilices los números que aparecen en la lista de personajes.</b>
                                             </p>
                                             <p class="info">
-                                                To find the unit's real position use the code below, once you run it the number will be shown as its current MP.
+                                                Para encontrar la posición real de la unidad, ejecuta el siguiente código. Su posición aparecerá como sus PM actuales.
                                             </p>
                                             <p class="info monospace">
-                                                _C0 MP Shows Real Order<br>
+                                                _C0 Mostrar posición real como PM<br>
                                                 _L 0x802D84B6 0x00320246<br>
                                                 _L 0x10000001 0x00000001
                                             </p>
-                                            <label for="spTeachResult">Codes</label>
+                                            <label for="spTeachResult">Códigos</label>
                                             <p id="spTeachResult" class="result"></p>
                                             <p class="info">
-                                                These codes will set the unit's learned spells to those you pick on the left. If none are selected, the unit's spell list will be wiped clean. Exit the formation screen and reenter to see the changes.
+                                                Este código enseñará a la unidad los hechizos que selecciones a la izquierda. Si no seleccionas ninguno, se borrará toda su lista de hechizos. Sal de la pantalla de formación y vuelve a entrar para ver los cambios.
                                             </p>
                                             <p class="info">
-                                                The effect is permanent, once the code has been activated, it can be turned off.
+                                                El efecto es permanente. Una vez aplicado el código, puedes desactivarlo.
                                             </p>
                                         </div>
                                     </div>
@@ -319,20 +319,20 @@
             <div class="ov-navigation">
                 <div class="accordion-content">
                     <ul>
-                        <li><a href="weapons.html"><img src="img/icons/equip-sword2h.png">Weapons</a></li>
-                        <li><a href="armor.html"><img src="img/icons/equip-armorheavy.png">Armor</a></li>
-                        <li><a href="sundries.html"><img src="img/icons/item-consumable.png">Sundries</a></li>
-                        <li><a href="characters.html"><img src="img/icons/category-character.png">Characters</a></li>
-                        <li><a href="classes.html"><img src="img/icons/category-class.png">Classes</a></li>
-                        <li><a href="skills.html"><img src="img/icons/category-skill.png">Skills</a></li>
-                        <li><a href="abilities.html"><img src="img/icons/category-ability.png">Abilities</a></li>
+                        <li><a href="weapons.html"><img src="img/icons/equip-sword2h.png">Armas</a></li>
+                        <li><a href="armor.html"><img src="img/icons/equip-armorheavy.png">Armaduras</a></li>
+                        <li><a href="sundries.html"><img src="img/icons/item-consumable.png">Miscelánea</a></li>
+                        <li><a href="characters.html"><img src="img/icons/category-character.png">Personajes</a></li>
+                        <li><a href="classes.html"><img src="img/icons/category-class.png">Clases</a></li>
+                        <li><a href="skills.html"><img src="img/icons/category-skill.png">Habilidades</a></li>
+                        <li><a href="abilities.html"><img src="img/icons/category-ability.png">Capacidades</a></li>
                         <hr>
-                        <li><a href="tarot.html"><img src="img/icons/category-tarot.png">Tarot Quiz</a></li>
-                        <li><a href="drops.html"><img src="img/icons/item-treasure.png">Drop Table</a></li>
-                        <li class="active"><a href="cheats.html"><img src="img/icons/category-cheat.png">CWC Codes</a></li>
-                        <li><a href="calculator.html"><img src="img/icons/category-calculator.png">Calculations</a></li>
+                        <li><a href="tarot.html"><img src="img/icons/category-tarot.png">Prueba del tarot</a></li>
+                        <li><a href="drops.html"><img src="img/icons/item-treasure.png">Tabla de botín</a></li>
+                        <li class="active"><a href="cheats.html"><img src="img/icons/category-cheat.png">CWC Códigos</a></li>
+                        <li><a href="calculator.html"><img src="img/icons/category-calculator.png">Cálculos</a></li>
                         <hr>
-                        <li><a href="installation.html"><img src="img/icons/icon-installation.png">Install Guide</a></li>
+                        <li><a href="installation.html"><img src="img/icons/icon-installation.png">Guía de instalación</a></li>
                     </ul>
                 </div>
                 <button class="accordion-title"><i></i></button>
