@@ -1,61 +1,61 @@
 
 const elements = {
     '0': {
-        'name': 'None',
+        'name': 'Ninguno',
         'icon': 'img/icons/icon-blank.png',
         'icon-crop': 'img/icons/icon-blank.png',
         'res': ''
     },
     '1': {
-        'name': 'Air',
+        'name': 'Aire',
         'icon': 'img/icons/element-air.png',
         'icon-crop': 'img/icons/element-air-crop.png',
         'res': 'resair'
     },
     '2': {
-        'name': 'Earth',
+        'name': 'Tierra',
         'icon': 'img/icons/element-earth.png',
         'icon-crop': 'img/icons/element-earth-crop.png',
         'res': 'resea'
     },
     '3': {
-        'name': 'Lightning',
+        'name': 'Rayo',
         'icon': 'img/icons/element-lightning.png',
         'icon-crop': 'img/icons/element-lightning-crop.png',
         'res': 'reslghtn'
     },
     '4': {
-        'name': 'Water',
+        'name': 'Agua',
         'icon': 'img/icons/element-water.png',
         'icon-crop': 'img/icons/element-water-crop.png',
         'res': 'reswtr'
     },
     '5': {
-        'name': 'Fire',
+        'name': 'Fuego',
         'icon': 'img/icons/element-fire.png',
         'icon-crop': 'img/icons/element-fire-crop.png',
         'res': 'resfire'
     },
     '6': {
-        'name': 'Ice',
+        'name': 'Hielo',
         'icon': 'img/icons/element-ice.png',
         'icon-crop': 'img/icons/element-ice-crop.png',
         'res': 'resice'
     },
     '7': {
-        'name': 'Light',
+        'name': 'Luz',
         'icon': 'img/icons/element-light.png',
         'icon-crop': 'img/icons/element-light-crop.png',
         'res': 'reslght'
     },
     '8': {
-        'name': 'Dark',
+        'name': 'Oscuridad',
         'icon': 'img/icons/element-dark.png',
         'icon-crop': 'img/icons/element-dark-crop.png',
         'res': 'resdark'
     },
     '9': {
-        'name': 'Draconic',
+        'name': 'Dracónico',
         'icon': 'img/icons/element-dark.png',
         'icon-crop': 'img/icons/element-dark-crop.png',
         'res': ''
@@ -67,7 +67,7 @@ const elements = {
         'res': ''
     },
     '12': {
-        'name': 'Art Of War',
+        'name': 'Arte de Guerra',
         'icon': 'img/icons/element-dark.png',
         'icon-crop': 'img/icons/element-dark-crop.png',
         'res': ''
@@ -76,59 +76,59 @@ const elements = {
 
 const classTypes = {
     'B': {
-        'name': 'Basic Humanoid',
+        'name': 'Humano básico',
         'class': 'basic'
     },
     'A': {
-        'name': 'Advanced Humanoid',
+        'name': 'Humano avanzado',
         'class': 'advanced'
     },
     'S': {
-        'name': 'Special Humanoid',
+        'name': 'Humano especial',
         'class': 'special'
     },
     'D': {
-        'name': 'Demihuman',
+        'name': 'Semihumano',
         'class': 'demi'
     },
     'M': {
-        'name': 'Monster',
+        'name': 'Monstruo',
         'class': 'monster'
     },
     'U': {
-        'name': 'Unique',
+        'name': 'Único',
         'class': 'special'
     }
 };
 
 const races = {
     '0': {
-        'name': 'None',
+        'name': 'Ninguno',
         'icon': 'img/icons/icon-blank.png',
         'res': ''
     },
     '2': {
-        'name': 'Human',
+        'name': 'Humano',
         'icon': 'img/icons/damage-human.png',
         'res': 'reshum'
     },
     '4': {
-        'name': 'Beast',
+        'name': 'Bestia',
         'icon': 'img/icons/damage-beast.png',
         'res': 'resbst'
     },
     '6': {
-        'name': 'Reptile',
+        'name': 'Reptil',
         'icon': 'img/icons/damage-reptile.png',
         'res': 'resrep'
     },
     '8': {
-        'name': 'Dragon',
+        'name': 'Dragón',
         'icon': 'img/icons/damage-dragon.png',
         'res': 'resdrg'
     },
     '10': {
-        'name': 'Divine',
+        'name': 'Divino',
         'icon': 'img/icons/damage-divine.png',
         'res': 'resdiv'
     },
@@ -138,37 +138,37 @@ const races = {
         'res': 'resum'
     },
     '14': {
-        'name': 'Faerie',
+        'name': 'Hada',
         'icon': 'img/icons/damage-faerie.png',
         'res': 'resfae'
     },
     '16': {
-        'name': 'Phantom',
+        'name': 'Fantasma',
         'icon': 'img/icons/damage-phantom.png',
         'res': 'resph'
     },
     '18': {
-        'name': 'Golem',
+        'name': 'Gólem',
         'icon': 'img/icons/damage-golem.png',
         'res': 'resgol'
     },
     '38': {
-        'name': 'Unknown',
+        'name': 'Desconocido',
         'icon': 'img/icons/icon-unknown.png',
         'res': ''
     }
 };
 
 const alignments = {
-    '0': 'Unknown',
-    '1': 'Lawful',
+    '0': 'Desconocido',
+    '1': 'Legal',
     '2': 'Neutral',
-    '3': 'Chaotic'
+    '3': 'Caótico'
 };
 
 const clans = {
     '0': {
-        'name': 'Unknown'
+        'name': 'Desconocido'
     },
     '1': {
         'name': 'Walister'
@@ -270,37 +270,37 @@ const statBonusGeneric = {
 
 const damageTypes = {
     '0': {
-        'name': 'None',
+        'name': 'Ninguno',
         'icon': 'img/icons/icon-blank.png',
         'res': ''
     },
     '1': {
-        'name': 'Crushing',
+        'name': 'Contundente',
         'icon': 'img/icons/damage-crush.png',
         'res': 'rescr'
     },
     '2': {
-        'name': 'Slashing',
+        'name': 'Cortante',
         'icon': 'img/icons/damage-slash.png',
         'res': 'ressl'
     },
     '3': {
-        'name': 'Piercing',
+        'name': 'Perforante',
         'icon': 'img/icons/damage-pierce.png',
         'res': 'resprc'
     },
     '4': {
-        'name': 'Percentage',
+        'name': 'Porcentaje',
         'icon': 'img/icons/damage-percentage.png',
         'res': ''
     },
     '5': {
-        'name': 'Raw',
+        'name': 'Bruto',
         'icon': 'img/icons/damage-raw.png',
         'res': ''
     },
     '6': {
-        'name': 'Void',
+        'name': 'Vacío',
         'icon': 'img/icons/damage-void.png',
         'res': ''
     }
@@ -308,152 +308,152 @@ const damageTypes = {
 
 const itemTypes = {
     '32': {
-        'name': 'Consumables',
+        'name': 'Consumibles',
         'icon': 'img/icons/item-consumable.png'
     },
     '33': {
-        'name': 'Treasure',
+        'name': 'Tesoros',
         'icon': 'img/icons/item-treasure.png'
     },
     '34': {
-        'name': 'Arcana',
+        'name': 'Arcanos',
         'icon': 'img/icons/item-arcana.png'
     },
     '35': {
-        'name': 'Classmarks',
+        'name': 'Emblemas de clase',
         'icon': 'img/icons/item-classmark.png'
     },
     '36': {
-        'name': 'Ingredients',
+        'name': 'Ingredientes',
         'icon': 'img/icons/item-material.png'
     },
     '37': {
-        'name': 'Recipes',
+        'name': 'Recetas',
         'icon': 'img/icons/item-recipe.png'
     },
     '161': {
-        'name': 'Fists',
+        'name': 'Puños',
         'icon1': 'img/icons/equip-claw.png',
         'icon2': 'img/icons/equip-claw.png'
     },
     '162': {
-        'name': 'Daggers',
+        'name': 'Dagas',
         'icon1': 'img/icons/equip-dagger.png',
         'icon2': 'img/icons/equip-dagger.png'
     },
     '163': {
-        'name': '1H Swords',
+        'name': 'Espadas de 1 mano',
         'icon1': 'img/icons/equip-sword1h.png',
         'icon2': 'img/icons/equip-sword1hb.png'
     },
     '164': {
-        'name': '2H Swords',
+        'name': 'Espadas de 2 manos',
         'icon1': 'img/icons/equip-sword2h.png',
         'icon2': 'img/icons/equip-sword2h.png'
     },
     '165': {
-        'name': 'Axes',
+        'name': 'Hachas',
         'icon1': 'img/icons/equip-axe1h.png',
         'icon2': 'img/icons/equip-axe2h.png'
     },
     '167': {
-        'name': 'Spears',
+        'name': 'Lanzas',
         'icon1': 'img/icons/equip-spear1h.png',
         'icon2': 'img/icons/equip-spear2h.png'
     },
     '168': {
-        'name': 'Hammers',
+        'name': 'Martillos',
         'icon1': 'img/icons/equip-hammer1h.png',
         'icon2': 'img/icons/equip-hammer2h.png'
     },
     '170': {
-        'name': '1H Katana',
+        'name': 'Katanas de 1 mano',
         'icon1': 'img/icons/equip-katana1h.png',
         'icon2': 'img/icons/equip-katana1h.png'
     },
     '171': {
-        'name': '2H Katana',
+        'name': 'Katanas de 2 manos',
         'icon1': 'img/icons/equip-katana2h.png',
         'icon2': 'img/icons/equip-katana2h.png'
     },
     '172': {
-        'name': 'Staves',
+        'name': 'Bastones',
         'icon1': 'img/icons/equip-cudgel1h.png',
         'icon2': 'img/icons/equip-cudgel2h.png'
     },
     '174': {
-        'name': 'Whips',
+        'name': 'Látigos',
         'icon1': 'img/icons/equip-whip.png',
         'icon2': 'img/icons/equip-whip.png'
     },
     '175': {
-        'name': 'Spellbooks',
+        'name': 'Grimorios',
         'icon1': 'img/icons/equip-spellbook.png',
         'icon2': 'img/icons/equip-spellbook.png'
     },
     '176': {
-        'name': 'Instruments',
+        'name': 'Instrumentos',
         'icon1': 'img/icons/equip-instrument.png',
         'icon2': 'img/icons/equip-instrument.png'
     },
     '177': {
-        'name': 'Sidearms',
+        'name': 'Armas secundarias',
         'icon1': 'img/icons/equip-sidearm.png',
         'icon2': 'img/icons/equip-throwing.png'
     },
     '178': {
-        'name': 'Bows',
+        'name': 'Arcos',
         'icon1': 'img/icons/equip-bow1h.png',
         'icon2': 'img/icons/equip-bow2h.png'
     },
     '179': {
-        'name': 'Crossbows',
+        'name': 'Ballestas',
         'icon1': 'img/icons/equip-crossbow2h.png',
         'icon2': 'img/icons/equip-crossbow1h.png'
     },
     '180': {
-        'name': 'Fusils',
+        'name': 'Fusiles',
         'icon1': 'img/icons/equip-fusil1h.png',
         'icon2': 'img/icons/equip-fusil2h.png'
     },
     '245': {
-        'name': 'Lobber',
+        'name': 'Lanzador',
         'icon1': 'img/icons/equip-lobber.png',
         'icon2': 'img/icons/equip-lobber.png'
     },
     '261': {
-        'name': 'Innate Melee',
+        'name': 'Cuerpo a cuerpo innato',
         'icon1': 'img/icons/equip-unarmed.png',
         'icon2': 'img/icons/equip-unarmed.png'
     },
     '277': {
-        'name': 'Innate Ranged',
+        'name': 'A distancia innata',
         'icon1': 'img/icons/equip-throw.png',
         'icon2': 'img/icons/equip-throw.png'
     },
     '290': {
-        'name': 'Innate Melee',
+        'name': 'Cuerpo a cuerpo innato',
         'icon1': 'img/icons/equip-unarmed.png',
         'icon2': 'img/icons/equip-unarmed.png'
     },
     '291': {
-        'name': 'Innate Ranged',
+        'name': 'A distancia innata',
         'icon1': 'img/icons/equip-throw.png',
         'icon2': 'img/icons/equip-throw.png'
     },
     '345': {
-        'name': 'Innate Lobber',
+        'name': 'Lanzador innato',
         'icon1': 'img/icons/equip-lobber.png',
         'icon2': 'img/icons/equip-lobber.png'
     },
     '182': {
-        'name': 'Shields',
+        'name': 'Escudos',
         'iconc': 'img/icons/equip-shieldcloth.png',
         'iconl': 'img/icons/equip-shieldlight.png',
         'iconh': 'img/icons/equip-shieldheavy.png'
     },
     '23': {
-        'name': 'Helms',
+        'name': 'Cascos',
         'iconc': 'img/icons/equip-helmcloth.png',
         'iconl': 'img/icons/equip-helmlight.png',
         'iconh': 'img/icons/equip-helmheavy.png',
@@ -461,7 +461,7 @@ const itemTypes = {
         'icona': 'img/icons/equip-helmsniper.png'
     },
     '24': {
-        'name': 'Body Armor',
+        'name': 'Armaduras de torso',
         'iconc': 'img/icons/equip-armorcloth.png',
         'iconl': 'img/icons/equip-armorlight.png',
         'iconh': 'img/icons/equip-armorheavy.png',
@@ -469,7 +469,7 @@ const itemTypes = {
         'icona': 'img/icons/equip-armorlight.png'
     },
     '25': {
-        'name': 'Armguards',
+        'name': 'Brazales',
         'iconc': 'img/icons/equip-armcloth.png',
         'iconl': 'img/icons/equip-armlight.png',
         'iconh': 'img/icons/equip-armheavy.png',
@@ -478,7 +478,7 @@ const itemTypes = {
         'icond': 'img/icons/equip-armhealer.png'
     },
     '27': {
-        'name': 'Legguards',
+        'name': 'Grebas',
         'iconc': 'img/icons/equip-legcloth.png',
         'iconl': 'img/icons/equip-leglight.png',
         'iconh': 'img/icons/equip-legheavy.png',
@@ -487,7 +487,7 @@ const itemTypes = {
         'icond': 'img/icons/equip-leghealer.png'
     },
     '29': {
-        'name': 'Jewelry',
+        'name': 'Joyas',
         'icon': 'img/icons/equip-jewelry.png',
         'icona': 'img/icons/equip-jewelry.png'
     }
@@ -495,93 +495,93 @@ const itemTypes = {
 
 const armorTypes = {
     'c': {
-        'name': 'Cloth'
+        'name': 'Tela'
     },
     'l': {
-        'name': 'Light'
+        'name': 'Ligera'
     },
     'h': {
-        'name': 'Heavy'
+        'name': 'Pesada'
     },
     'm': {
-        'name': 'Mage'
+        'name': 'Mago'
     },
     'a': {
-        'name': 'Sniper'
+        'name': 'Francotirador'
     },
     'd': {
-        'name': 'Healer'
+        'name': 'Sanador'
     }
 };
 
 const attackType = {
     '1': {
-        'name': 'Direct'
+        'name': 'Directo'
     },
     '2': {
-        'name': 'Line'
+        'name': 'Línea'
     },
     '11': {
-        'name': 'Straight'
+        'name': 'Recto'
     },
     '12': {
-        'name': 'Arc'
+        'name': 'Arco'
     },
     '15': {
-        'name': 'Line-First'
+        'name': 'Línea prioritaria'
     },
     '24': {
-        'name': 'Lob Item'
+        'name': 'Lanzar objeto'
     },
     '25': {
-        'name': 'Line-Shot'
+        'name': 'Disparo en línea'
     }
 };
 
 const itemSets = [
     {
         'id': 1,
-        'name': 'Legion',
+        'name': 'Legión',
         'short': 'LG',
         'active': 0,
         'passive': 190,
-        'description': '<b>Effect:</b><br/><small><i>(wear at least 3 set items)</i></small><br/><p>Wearer will not be directly attacked by enemies, unless they\'re the last standing unit on the field</p>',
+        'description': '<b>Efecto:</b><br/><small><i>(equipa al menos 3 piezas del conjunto)</i></small><br/><p>Los enemigos no atacarán directamente al portador, salvo que sea la última unidad que quede en el campo de batalla</p>',
         'color': 'yellow'
     },
     {
         'id': 2,
-        'name': 'Ogre',
+        'name': 'Ogro',
         'short': 'OG',
         'active': 0,
         'passive': 195,
-        'description': '<b>Effect:</b><br/><small><i>(wear at least 3 set items)</i></small><br/><p>Wearer gains a 1.2x multiplier to <b>Offense</b> and <b>Power</b>, as well as a 1.5x multiplier to <b>Toughness</b> and <b>Resilience</b></p>',
+        'description': '<b>Effect:</b><br/><small><i>(wear at least 3 set items)</i></small><br/><p>El portador obtiene un multiplicador de 1,2x en <b>Ofensiva</b> y <b>Potencia</b>, así como un multiplicador de 1,5x en <b>Dureza</b> y <b>Robustez</b></p>',
         'color': 'black'
     },
     {
         'id': 3,
-        'name': 'Shadowmaster',
+        'name': 'Maestro de las sombras',
         'short': 'SM',
         'active': 277,
         'passive': 0,
-        'description': '<b>Effect:</b><br/><small><i>(wear at least 3 set items)</i></small><br/><p>Wearer gains the use of <b>Evil Deeds</b> active skill</p>',
+        'description': '<b>Effect:</b><br/><small><i>(wear at least 3 set items)</i></small><br/><p>El portador puede usar la habilidad activa <b>Fechorías</b></p>',
         'color': 'purple'
     },
     {
         'id': 4,
-        'name': "Sniper",
+        'name': 'Francotirador',
         'short': 'SP',
         'active': 0,
         'passive': 200,
-        'description': '<b>Effect:</b><br/><small><i>(wear at least 3 set items)</i></small><br/><p>Wearer gains a 1.3x multiplier to <b>ranged offense</b></p>',
+        'description': '<b>Effect:</b><br/><small><i>(wear at least 3 set items)</i></small><br/><p>El portador obtiene un multiplicador de 1,3x en la <b>ofensiva a distancia</b></p>',
         'color': 'green'
     },
     {
         'id': 5,
-        'name': 'Dragonslayer',
+        'name': 'Matadragones',
         'short': 'DS',
         'active': 312,
         'passive': 0,
-        'description': '<b>Effect:</b><br/><small><i>(wear at least 3 set items)</i></small><br/><p>Wearer gains the use of <b>Dragonslayer</b> active skill</p>',
+        'description': '<b>Effect:</b><br/><small><i>(wear at least 3 set items)</i></small><br/><p>El portador puede usar la habilidad activa <b>Matadragones</b></p>',
         'color': 'red'
     }
 ];
@@ -591,159 +591,159 @@ const abilityRangeType = {
         'name': '—'
     },
     '1': {
-        'name': 'Direct'
+        'name': 'Directo'
     },
     '2': {
-        'name': 'Line'
+        'name': 'Línea'
     },
     '3': {
-        'name': 'Indirect'
+        'name': 'Indirecto'
     },
     '4': {
-        'name': 'Indirect'
+        'name': 'Indirecto'
     },
     '5': {
-        'name': 'Indirect'
+        'name': 'Indirecto'
     },
     '6': {
-        'name': 'Self'
+        'name': 'Usuario'
     },
     '7': {
-        'name': 'Special'
+        'name': 'Especial'
     },
     '10': {
-        'name': 'Self AoE'
+        'name': 'Área del usuario'
     },
     '11': {
-        'name': 'Cone'
+        'name': 'Cono'
     },
     '12': {
-        'name': 'Indirect'
+        'name': 'Indirecto'
     },
     '14': {
-        'name': 'All Enemies'
+        'name': 'Todos los enemigos'
     },
     '16': {
-        'name': 'Ground'
+        'name': 'Suelo'
     }
 };
 
 const abilityTargeting = {
     '0': '—',
-    '1': 'Self, Enemies',
-    '2': 'Self, Allies',
-    '3': 'Living',
+    '1': 'Usuario y enemigos',
+    '2': 'Usuario y aliados',
+    '3': 'Seres vivos',
     '4': '—',
-    '5': 'Allies, Enemies',
-    '6': 'Enemies',
-    '7': 'Allies',
-    '8': 'Living Except Self',
-    '9': 'Floating Units',
-    '10': 'Undead',
-    '11': 'Stilled Undead',
-    '12': 'Front-Facing Foes with Clear Line of Sight and no Shield Equipped',
-    '13': 'Humans',
-    '14': 'Beasts',
+    '5': 'Aliados y enemigos',
+    '6': 'Enemigos',
+    '7': 'Aliados',
+    '8': 'Seres vivos excepto el usuario',
+    '9': 'Unidades flotantes',
+    '10': 'No muertos',
+    '11': 'No muertos inmovilizados',
+    '12': 'Enemigos frente al usuario, con línea de visión despejada y sin escudo equipado',
+    '13': 'Humanos',
+    '14': 'Bestias',
     '15': 'Reptiles',
-    '16': 'Dragons',
-    '17': 'Divine',
+    '16': 'Dragones',
+    '17': 'Divinos',
     '18': 'Umbra',
-    '19': 'Faeries',
-    '20': 'Phantoms',
-    '21': 'Golems',
-    '22': 'Incapacitated',
-    '23': 'Male Only',
-    '24': 'Incapacitated, Stilled',
-    '25': 'No Obstacles',
-    '26': 'All',
-    '27': 'Zombies',
-    '28': 'Skeletons, Ghosts'
+    '19': 'Hadas',
+    '20': 'Fantasmas',
+    '21': 'Gólems',
+    '22': 'Incapacitados',
+    '23': 'Solo hombres',
+    '24': 'Incapacitados e inmovilizados',
+    '25': 'Sin obstáculos',
+    '26': 'Todos',
+    '27': 'Zombis',
+    '28': 'Esqueletos y fantasmas'
 };
 
 const statusEffects = {
     '1': {
-        'name': 'Damage HP'
+        'name': 'Daño a PS'
     },
     '2': {
-        'name': 'Restore HP'
+        'name': 'Restaurar PS'
     },
     '3': {
-        'name': 'Incapacitate'
+        'name': 'Incapacitar'
     },
     '4': {
-        'name': 'Damage MP'
+        'name': 'Daño a PM'
     },
     '5': {
-        'name': 'Charge MP'
+        'name': 'Cargar PM'
     },
     '6': {
-        'name': 'Reset MP to Zero'
+        'name': 'Restablecer PM a cero'
     },
     '7': {
         'name': '—'
     },
     '8': {
-        'name': 'Damage TP'
+        'name': 'Daño a PT'
     },
     '9': {
-        'name': 'Restore TP'
+        'name': 'Restaurar PT'
     },
     '10': {
-        'name': 'Reset TP to Zero'
+        'name': 'Restablecer PT a cero'
     },
     '11': {
         'name': '—'
     },
     '12': {
-        'name': 'Delay RT'
+        'name': 'Retrasar TE'
     },
     '13': {
-        'name': 'Advance RT to Zero'
+        'name': 'Adelantar TE a cero'
     },
     '14': {
-        'name': 'Rewind RT Countdown Back to Start'
+        'name': 'Reiniciar cuenta atrás de TE'
     },
     '15': {
         'name': '—'
     },
     '16': {
-        'name': 'Change Facing'
+        'name': 'Cambiar orientación'
     },
     '17': {
-        'name': 'Exorcise'
+        'name': 'Exorcizar'
     },
     '18': {
-        'name': 'inflict',
+        'name': 'infligir',
         '0': {
-            'name': 'Incapacitated',
+            'name': 'Incapacitado',
             'effect': 'Incapacitated units will lose 1 heart when their timer reaches zero'
         },
         '1': {
-            'name': 'Deceased',
+            'name': 'Fallecido',
             'effect': 'Deceased units have lost all 3 hearts and cannot be used anymore'
         },
         '2': {
-            'name': 'Stilled',
+            'name': 'Inmovilizado',
             'effect': 'Stilled undead will revive when their death counter reaches zero'
         },
         '3': {
-            'name': 'Near Death',
+            'name': 'Al borde de la muerte',
             'effect': 'The unit is on critically low HP'
         },
         '4': {
-            'name': 'Sleep',
+            'name': 'Sueño',
             'effect': 'Sleeping units cannot move or act on their turn<p><small><i>Taking damage will remove Sleep</i></small></p>'
         },
         '5': {
-            'name': 'Charm',
+            'name': 'Encanto',
             'effect': 'The unit will act as if it belongs to the enemy team<p><small><i>Taking damage will remove Charm</i></small></p>'
         },
         '6': {
-            'name': 'Bewitch',
+            'name': 'Embrujo',
             'effect': 'The unit will act as if it belongs to the enemy team and lose a small amount of loyalty each turn<p><small><i>Unlike Charm, Bewitch is not removed by taking damage</i></small></p>'
         },
         '7': {
-            'name': 'Spendthrift',
+            'name': 'Despilfarro',
             'effect': 'Player cannot control the unit and loses some Goth each turn'
         },
         '8': {
@@ -751,269 +751,269 @@ const statusEffects = {
             'effect': 'Player cannot control the unit, it will run from allies and refuse aid<br>Increases Attack and Projectile Spell Evasion by ' + Math.abs(accuracyScaling[1].defender.prnoia) + '%<br>Reduces Spell Evasion by ' + Math.abs(accuracyScaling[21].defender.prnoia) + '%'
         },
         '9': {
-            'name': 'Stun',
+            'name': 'Aturdimiento',
             'effect': 'Performing any action except active skills will fail 50% of the time<br>Reduces Attack and Projectile Spell Evasion by ' + Math.abs(accuracyScaling[1].defender.stn) + '%<p><small><i>Disables Counterhit, Mind\'s Eye and Preempt</i></small></p>'
         },
         '10': {
-            'name': 'Silence',
+            'name': 'Silencio',
             'effect': 'Silenced units are unable to cast spells<p><small><i>Abilities from Magic, Necromancy and Art of War command sets count as spells</i></small></p><p><small><i>Spells on items can still be used</i></small></p>'
         },
         '11': {
-            'name': 'Petrify',
+            'name': 'Petrificación',
             'effect': 'Petrified units cannot move or act on their turn<br>Increases Attack and Spell Resistance by ' + Math.abs(damageScaling[1].defender.ptrfy) + '%',
             'sharedEffect': 'Increases Attack and Spell Resistance by ' + Math.abs(damageScaling[1].defender.ptrfy) + '%',
             'bonus': 'ptrfy'
         },
         '12': {
-            'name': 'Bind',
+            'name': 'Ligadura',
             'effect': 'Movement is disabled</br><p><small><i>Bound units can still be knocked back or moved through other means</i></small></p>'
         },
         '13': {
-            'name': 'Shackle',
+            'name': 'Atado',
             'effect': 'Performing actions is disabled (except active skills)<p><small><i>Overwrites Bind</i></small></p>'
         },
         '14': {
-            'name': 'Stop',
+            'name': 'PARO',
             'effect': 'RT counter is stopped for the unit, preventing its turn from coming<p><small><i>Overwrites Bind and Shackle</i></small></p><p><small><i>The unit can still react with Counterhit, Mind\'s Eye and Preempt</i></small></p>'
         },
         '15': {
-            'name': 'Poison',
+            'name': 'Veneno',
             'effect': 'Deals a fixed amount of damage every 50 RT ticks</br><p><small><i>Poisoned units are immune to Sleep and taking poison damage will remove Charm</i></small></p>'
         },
         '16': {
-            'name': 'Poison',
+            'name': 'Veneno',
             'effect': 'Deals a fixed amount of damage every 50 RT ticks</br><p><small><i>Poisoned units are immune to Sleep and taking poison damage will remove Charm</i></small></p>'
         },
         '17': {
-            'name': 'Hobble',
+            'name': 'Cojera',
             'effect': 'Movement is reduced by 1'
         },
         '18': {
-            'name': 'Leaden',
+            'name': 'Pesado',
             'effect': 'Lowers up/down Jump value to 1 and disables Flying</br>Reduces Attack and Projectile Spell Evasion by ' + Math.abs(accuracyScaling[1].defender.ldn) + '%'
         },
         '19': {
-            'name': 'Wither',
+            'name': 'Marchitar',
             'effect': 'Reduces Max HP by 20%'
         },
         '20': {
-            'name': 'Addle',
+            'name': 'Confusión',
             'effect': 'Reduces Max MP by 20%'
         },
         '21': {
-            'name': 'Curse',
+            'name': 'Maldición',
             'effect': 'Reduces Max HP/MP by 20% and temporarily lowers Luck to lowest value<p><small><i>Disables Counterhit, Mind\'s Eye and Preempt</i></small></p>'
         },
         '22': {
-            'name': 'Frighten',
+            'name': 'Aterrorizar',
             'effect': 'Lowers Offense, Toughness, Power, Resilience, Attack and Defense by 15%'
         },
         '23': {
-            'name': 'Quicken',
+            'name': 'Acelerar',
             'effect': 'Quickens the unit\'s RT counter by 50%'
         },
         '24': {
-            'name': 'Slow',
+            'name': 'Ralentizar',
             'effect': 'Slows the unit\'s RT counter by 50%'
         },
         '25': {
             'name': '—'
         },
         '26': {
-            'name': 'Nimble',
+            'name': 'Ágil',
             'effect': 'The unit ignores height difference while moving'
         },
         '27': {
-            'name': 'Waterwalk',
+            'name': 'Caminar sobre el agua',
             'effect': 'The unit can walk and stop on water with no penalty'
         },
         '28': {
             'name': '—'
         },
         '29': {
-            'name': 'Lavawalk',
+            'name': 'Caminar sobre lava',
             'effect': 'The unit can walk and stop on lava with no penalty'
         },
         '30': {
-            'name': 'Warp',
+            'name': 'Teletransporte',
             'effect': 'The unit ignores height difference and physical obstacles while moving<p><small><i>It is still stopped by Rampart Aura</i></small></p>'
         },
         '31': {
-            'name': 'Levitate',
+            'name': 'Levitación',
             'effect': 'The unit ignores traps, can walk over water at no penalty, has their base jump set to 2&#8593;/4&#8595;, and counts as standing at +1 elevation'
         },
         '32': {
-            'name': 'Fly',
+            'name': 'Volar',
             'effect': 'The unit ignores height difference and all obstacles while moving'
         },
         '33': {
-            'name': 'Renewal',
+            'name': 'Renovación',
             'effect': 'Restores a fixed amount of HP every 50 RT ticks'
         },
         '34': {
-            'name': 'Pain Aura',
+            'name': 'Aura de dolor',
             'effect': 'Reduces damage resistance by ' + Math.abs(damageScaling[1].defender.pnra) + '% and reflects a part of damage received to the attacker',
             'sharedEffect': 'Reduces damage resistance by ' + Math.abs(damageScaling[1].defender.pnra) + '%',
             'bonus': 'pnra'
         },
         '35': {
-            'name': 'Nullify',
+            'name': 'Anular',
             'effect': 'The unit ignores one non-spell effect, regardless if it\'s harmful or not<p><small><i>Abilities from Magic, Necromancy and Art of War command sets count as spells</i></small></p>'
         },
         '36': {
-            'name': 'Negate',
+            'name': 'Repeler',
             'effect': 'The unit ignores one spell effect, regardless if it\'s harmful or not<p><small><i>Abilities from Magic, Necromancy and Art of War command sets count as spells</i></small></p>'
         },
         '37': {
-            'name': 'Sanctify',
+            'name': 'Santificar',
             'effect': 'Undead can not stop on tiles next to the unit'
         },
         '38': {
-            'name': 'Battering Ram',
+            'name': 'Ariete',
             'effect': 'The unit ignores Rampart Aura while moving'
         },
         '39': {
-            'name': 'Strengthen',
+            'name': 'Fortalecer',
             'effect': 'Increases Attack Damage Bonus by ' + Math.abs(damageScaling[1].attacker.strngthn) + '%',
             'group': 'damage',
             'bonus': 'strngthn'
         },
         '40': {
-            'name': 'Weaken',
+            'name': 'Debilitar',
             'effect': 'Reduces Attack Damage Bonus by ' + Math.abs(damageScaling[1].attacker.wkn) + '%',
             'group': 'damage',
             'bonus': 'wkn'
         },
         '41': {
-            'name': 'Spellcraft',
+            'name': 'Hechicería',
             'effect': 'Increases Spell Damage Bonus by ' + Math.abs(damageScaling[37].attacker.spllcrft) + '%',
             'group': 'damage',
             'bonus': 'spllcrft'
         },
         '42': {
-            'name': 'Feeblemind',
+            'name': 'Debilitar mente',
             'effect': 'Reduces Spell Damage Bonus by ' + Math.abs(damageScaling[37].attacker.fblmnd) + '%',
             'group': 'damage',
             'bonus': 'fblmnd'
         },
         '43': {
-            'name': 'Healcraft',
+            'name': 'Curación',
             'effect': 'Increases the Spell Healing amount by ' + Math.abs(healingScaling[1].attacker.healcr) + '%<p><small><i>Only works on healing that isn\'t a percentage or fixed amount</i></small></p>'
         },
         '44': {
-            'name': 'Spoilheal',
+            'name': 'Curación corrupta',
             'effect': 'Reduces the Spell Healing amount by ' + Math.abs(healingScaling[1].attacker.spoilh) + '%<p><small><i>Only works on healing that isn\'t a percentage or fixed amount</i></small></p>'
         },
         '45': {
-            'name': 'Fortify',
+            'name': 'Fortificar',
             'effect': 'Increases Attack Resistance by ' + Math.abs(damageScaling[1].defender.frtfy) + '%',
             'group': 'defense',
             'bonus': 'frtfy'
         },
         '46': {
-            'name': 'Breach',
+            'name': 'Brecha',
             'effect': 'Reduces Attack Resistance by ' + Math.abs(damageScaling[1].defender.brch) + '%',
             'group': 'defense',
             'bonus': 'brch'
         },
         '47': {
-            'name': 'Resilient',
+            'name': 'Resistente',
             'effect': 'Increases Spell Resistance by ' + Math.abs(damageScaling[37].defender.rslnt) + '%',
             'group': 'defense',
             'bonus': 'rslnt'
         },
         '48': {
-            'name': 'Rupture',
+            'name': 'Ruptura',
             'effect': 'Reduces Spell Resistance by ' + Math.abs(damageScaling[37].defender.rptr) + '%',
             'group': 'defense',
             'bonus': 'rptr'
         },
         '49': {
-            'name': 'Precision',
+            'name': 'Precisión',
             'effect': 'Increases Accuracy by ' + Math.abs(accuracyScaling[1].attacker.prcsn) + '%'
         },
         '50': {
-            'name': 'Blind',
+            'name': 'Ceguera',
             'effect': 'Reduces Accuracy by ' + Math.abs(accuracyScaling[1].attacker.blnd) + '%'
         },
         '51': {
-            'name': 'REMOVED',
+            'name': 'ELIMINADO',
             'effect': 'Increases Ranged Accuracy by 50%'
         },
         '52': {
-            'name': 'REMOVED',
+            'name': 'ELIMINADO',
             'effect': 'Reduces Ranged Accuracy by 50%'
         },
         '53': {
-            'name': 'Spellstrike',
+            'name': 'Golpe mágico',
             'effect': 'Increases Spell Accuracy by ' + Math.abs(accuracyScaling[21].attacker.spllstrk) + '%'
         },
         '54': {
-            'name': 'Spellslip',
+            'name': 'Evasión mágica',
             'effect': 'Reduces Spell Accuracy by ' + Math.abs(accuracyScaling[21].attacker.spllslp) + '%'
         },
         '55': {
-            'name': 'Dodge',
+            'name': 'Esquivar',
             'effect': 'Increases Evasion by ' + Math.abs(accuracyScaling[1].defender.ddg) + '%'
         },
         '56': {
-            'name': 'Stagger',
+            'name': 'Tambalear',
             'effect': 'Reduces Evasion by ' + Math.abs(accuracyScaling[1].defender.stggr) + '%'
         },
         '57': {
-            'name': 'Ward',
+            'name': 'Protección',
             'effect': 'Increases Spell Evasion by ' + Math.abs(accuracyScaling[21].defender.wrd) + '%'
         },
         '58': {
-            'name': 'Daze',
+            'name': 'Aturdimiento',
             'effect': 'Reduces Spell Evasion by ' + Math.abs(accuracyScaling[21].defender.dzd) + '%'
         },
         '59': {
-            'name': 'Air-bringer',
+            'name': 'Imbuido de aire',
             'effect': 'Adds 25% of Attack damage dealt as extra Air damage<p><small><i>This damage increases Augment rank, but is unaffected by any bonuses</i></small></p>'
         },
         '60': {
-            'name': 'Earth-bringer',
+            'name': 'Imbuido de tierra',
             'effect': 'Adds 25% of Attack damage dealt as extra Earth damage<p><small><i>This damage increases Augment rank, but is unaffected by any bonuses</i></small></p>'
         },
         '61': {
-            'name': 'Lightning-bringer',
+            'name': 'Imbuido de rayo',
             'effect': 'Adds 25% of Attack damage dealt as extra Lightning damage<p><small><i>This damage increases Augment rank, but is unaffected by any bonuses</i></small></p>'
         },
         '62': {
-            'name': 'Water-bringer',
+            'name': 'Imbuido de agua',
             'effect': 'Adds 25% of Attack damage dealt as extra Water damage<p><small><i>This damage increases Augment rank, but is unaffected by any bonuses</i></small></p>'
         },
         '63': {
-            'name': 'Fire-bringer',
+            'name': 'Imbuido de fuego',
             'effect': 'Adds 25% of Attack damage dealt as extra Fire damage<p><small><i>This damage increases Augment rank, but is unaffected by any bonuses</i></small></p>'
         },
         '64': {
-            'name': 'Ice-bringer',
+            'name': 'Imbuido de hielo',
             'effect': 'Adds 25% of Attack damage dealt as extra Ice damage<p><small><i>This damage increases Augment rank, but is unaffected by any bonuses</i></small></p>'
         },
         '65': {
-            'name': 'Light-bringer',
+            'name': 'Imbuido de luz',
             'effect': 'Adds 25% of Attack damage dealt as extra Light damage<p><small><i>This damage increases Augment rank, but is unaffected by any bonuses</i></small></p>'
         },
         '66': {
-            'name': 'Dark-bringer',
+            'name': 'Imbuido de oscuridad',
             'effect': 'Adds 25% of Attack damage dealt as extra Dark damage<p><small><i>This damage increases Augment rank, but is unaffected by any bonuses</i></small></p>'
         },
         '67': {
-            'name': 'Silence-Bringer',
+            'name': 'Imbuido de silencio',
             'effect': 'Attacks inflict Silence on hit'
         },
         '68': {
-            'name': 'Stun-Bringer',
+            'name': 'Imbuido de aturdimiento',
             'effect': 'Attacks inflict Stun on hit'
         },
         '69': {
-            'name': 'Poison-Bringer',
+            'name': 'Imbuido de veneno',
             'effect': 'Attacks inflict Poison on hit'
         },
         '70': {
-            'name': 'Resist Air',
+            'name': 'Resistencia al aire',
             'sharedName': 'Resist Element',
             'effect': 'Increases Air Resistance by ' + Math.abs(damageScaling[1].defender.elres) + '%',
             'sharedEffect': 'Increases Elemental resistance by ' + Math.abs(damageScaling[1].defender.elres) + '%',
@@ -1021,35 +1021,35 @@ const statusEffects = {
             'bonus': 'elres'
         },
         '71': {
-            'name': 'Resist Earth',
+            'name': 'Resistencia a la tierra',
             'effect': 'Increases Earth Resistance by ' + Math.abs(damageScaling[1].defender.elres) + '%'
         },
         '72': {
-            'name': 'Resist Lightning',
+            'name': 'Resistencia al rayo',
             'effect': 'Increases Lightning Resistance by ' + Math.abs(damageScaling[1].defender.elres) + '%'
         },
         '73': {
-            'name': 'Resist Water',
+            'name': 'Resistencia al agua',
             'effect': 'Increases Water Resistance by ' + Math.abs(damageScaling[1].defender.elres) + '%'
         },
         '74': {
-            'name': 'Resist Fire',
+            'name': 'Resistencia al fuego',
             'effect': 'Increases Fire Resistance by ' + Math.abs(damageScaling[1].defender.elres) + '%'
         },
         '75': {
-            'name': 'Resist Ice',
+            'name': 'Resistencia al hielo',
             'effect': 'Increases Ice Resistance by ' + Math.abs(damageScaling[1].defender.elres) + '%'
         },
         '76': {
-            'name': 'Resist Light',
+            'name': 'Resistencia a la luz',
             'effect': 'Increases Light Resistance by ' + Math.abs(damageScaling[1].defender.elres) + '%'
         },
         '77': {
-            'name': 'Resist Dark',
+            'name': 'Resistencia a la oscuridad',
             'effect': 'Increases Dark Resistance by ' + Math.abs(damageScaling[1].defender.elres) + '%'
         },
         '78': {
-            'name': 'Air-averse',
+            'name': 'Debilidad al aire',
             'sharedName': 'Element-averse',
             'effect': 'Reduces Air Resistance by ' + Math.abs(damageScaling[1].defender.elave) + '%',
             'sharedEffect': 'Reduces Elemental resistance by ' + Math.abs(damageScaling[1].defender.elave) + '%',
@@ -1057,31 +1057,31 @@ const statusEffects = {
             'bonus': 'elave'
         },
         '79': {
-            'name': 'Earth-averse',
+            'name': 'Debilidad a la tierra',
             'effect': 'Reduces Earth Resistance by ' + Math.abs(damageScaling[1].defender.elave) + '%'
         },
         '80': {
-            'name': 'Lightning-averse',
+            'name': 'Debilidad al rayo',
             'effect': 'Reduces Lightning Resistance by ' + Math.abs(damageScaling[1].defender.elave) + '%'
         },
         '81': {
-            'name': 'Water-averse',
+            'name': 'Debilidad al agua',
             'effect': 'Reduces Water Resistance by ' + Math.abs(damageScaling[1].defender.elave) + '%'
         },
         '82': {
-            'name': 'Fire-averse',
+            'name': 'Debilidad al fuego',
             'effect': 'Reduces Fire Resistance by ' + Math.abs(damageScaling[1].defender.elave) + '%'
         },
         '83': {
-            'name': 'Ice-averse',
+            'name': 'Debilidad al hielo',
             'effect': 'Reduces Ice Resistance by ' + Math.abs(damageScaling[1].defender.elave) + '%'
         },
         '84': {
-            'name': 'Light-averse',
+            'name': 'Debilidad a la luz',
             'effect': 'Reduces Light Resistance by ' + Math.abs(damageScaling[1].defender.elave) + '%'
         },
         '85': {
-            'name': 'Dark-averse',
+            'name': 'Debilidad a la oscuridad',
             'effect': 'Reduces Dark Resistance by ' + Math.abs(damageScaling[1].defender.elave) + '%'
         }
     },
@@ -1091,35 +1091,35 @@ const statusEffects = {
     '20': {
         'name': 'ready',
         '1': {
-            'name': 'Mighty Strike',
+            'name': 'Golpe poderoso',
             'effect': 'Next Melee attack is a guaranteed critical hit with 100% accuracy<p><small><i>This also guarantees the weapon on hit effect, if any</i></small></p>'
         },
         '2': {
-            'name': 'Surestrike',
+            'name': 'Golpe certero',
             'effect': 'Next Melee attack hits with 100% accuracy<p><small><i>This also guarantees the weapon on hit effect, if any</i></small></p>'
         },
         '3': {
-            'name': 'Double Strike',
+            'name': 'Golpe doble',
             'effect': 'Next Melee attack hits twice<p><small><i>Both attacks cost RT</i></small></p>'
         },
         '4': {
-            'name': 'Tremendous Shot',
+            'name': 'Disparo tremendo',
             'effect': 'Next Ranged attack is a guaranteed critical hit with 100% accuracy<p><small><i>This also guarantees the weapon on hit effect, if any</i></small></p><p><small><i>Does not work on Fusils</i></small></p>'
         },
         '5': {
-            'name': 'Sureshot',
+            'name': 'Disparo certero',
             'effect': 'Next Ranged attack hits with 100% accuracy<p><small><i>This also guarantees the weapon on hit effect, if any</i></small></p><p><small><i>Does not work on Fusils</i></small></p>'
         },
         '6': {
-            'name': 'Double Shot',
+            'name': 'Disparo doble',
             'effect': 'Next Ranged attack hits twice<p><small><i>You can\'t attack past the designated weapon range with this ability</i></small></p><p><small><i>Both attacks cost RT</i></small></p><p><small><i>Does not work on Fusils or Lobber</i></small></p>'
         },
         '7': {
-            'name': 'Conserve RT',
+            'name': 'Conservar TE',
             'effect': 'Next Spell costs no RT'
         },
         '8': {
-            'name': 'Extend',
+            'name': 'Prolongar',
             'effect': 'Next Spell has 3 extra Range'
         },
         '9': {
@@ -1127,35 +1127,35 @@ const statusEffects = {
             'effect': 'Next Divine spell heals for twice the amount<p><small><i>If the spell doesn\'t heal, the effect is wasted</i></small></p><p><small><i>Percentage healing isn\'t affected</i></small></p>'
         },
         '10': {
-            'name': 'Conserve MP',
+            'name': 'Conservar PM',
             'effect': 'Next Spell costs no MP'
         },
         '11': {
-            'name': 'Old Phalanx',
+            'name': 'Falange antigua',
             'effect': 'Damage taken is reduced by 90% until next turn<br>Disables Counterhit'
         },
         '12': {
-            'name': 'Guardian Force',
+            'name': 'Fuerza guardiana',
             'effect': 'Redirects 50% of damage taken by allies within 2 tiles to the user\'s HP until next turn'
         },
         '13': {
-            'name': 'Fearful Impact',
+            'name': 'Impacto aterrador',
             'effect': 'Next Melee attack hits with 100% accuracy and inflicts Fear<p><small><i>This also guarantees the weapon on hit effect, if any</i></small></p>'
         },
         '14': {
-            'name': 'Berserk',
+            'name': 'Frenesí',
             'effect': 'Next Melee attack will hit all tiles in front and to the sides of the user<p><small><i>All units struck will Counterhit, if able</i></small></p>'
         },
         '15': {
-            'name': 'Adrenaline',
+            'name': 'Adrenalina',
             'effect': 'Next Melee attack is delivered as if the user\'s STR is 50% higher'
         },
         '16': {
-            'name': 'Meat Shield',
+            'name': 'Escudo humano',
             'effect': 'Allies within 2 tiles will absorb 50% of the damage taken by the user until next turn'
         },
         '17': {
-            'name': 'Blade Spirit',
+            'name': 'Espíritu de la espada',
             'effect': 'Next Katana attack is delivered as if the weapon\'s ATK score is 25% higher'
         },
         '18': {
@@ -1163,93 +1163,93 @@ const statusEffects = {
             'effect': 'User is guaranteed to evade all basic Melee attacks until next turn'
         },
         '19': {
-            'name': 'Preempt',
+            'name': 'Anticipación',
             'effect': 'User will intercept all basic Melee attacks with an attack of their own, if in range'
         },
         '20': {
-            'name': 'Dragonslayer',
+            'name': 'Matadragones',
             'effect': 'Next attack will have 50% higher Offense and ATK against Dragons and hit with 100% accuracy<p><small><i>This also guarantees the weapon on hit effect, if any</i></small></p>',
             'sharedName': '<Race> Slayer',
             'sharedEffect': 'Next attack will have 50% higher Offense and ATK against target race'
         },
         '21': {
-            'name': 'Dragonsbane',
+            'name': 'Azote de dragones',
             'effect': 'Next Melee attack will have 25% higher Offense and ATK against Dragons',
             'sharedName': '<Race> Bane',
             'sharedEffect': 'Next Melee attack will have 25% higher Offense and ATK against target race'
         },
         '22': {
-            'name': 'Empower Dragon',
+            'name': 'Potenciar dragones',
             'effect': 'Next attack by a Dragon will deal double damage',
             'sharedName': 'Empower <Race>',
             'sharedEffect': 'Next attack will deal double damage'
         },
         '23': {
-            'name': 'Repel Dragon',
+            'name': 'Repeler dragones',
             'effect': 'User is guaranteed to evade all attacks from Dragons until next turn<br>Disables Counterhit'
         },
         '24': {
-            'name': 'Concentration',
+            'name': 'Concentración',
             'effect': 'Next Ninjutsu will hit with 100% accuracy'
         },
         '25': {
-            'name': 'Steelstance',
+            'name': 'Postura de acero',
             'effect': 'Toughness, Resilience and DEF are 50% higher until next turn'
         },
         '26': {
-            'name': 'Sneak Attack',
+            'name': 'Ataque furtivo',
             'effect': 'Next Melee attack will have 30% higher Offense and ATK if delivered from behind'
         },
         '27': {
-            'name': 'Sharpshoot',
+            'name': 'Tiro preciso',
             'effect': 'Next Fusil attack is a guaranteed critical hit with 100% accuracy<p><small><i>This also guarantees the weapon on hit effect, if any</i></small></p>'
         },
         '28': {
-            'name': 'Course Correction',
+            'name': 'Corrección de rumbo',
             'effect': 'Next Fusil attack will ignore obstacles and hit with 100% accuracy<p><small><i>This also guarantees the weapon on hit effect, if any</i></small></p>'
         },
         '29': {
-            'name': 'Beastslayer',
+            'name': 'Matabestias',
             'effect': 'Next attack will have 50% higher Offense and ATK against Beasts and hit with 100% accuracy<p><small><i>This also guarantees the weapon on hit effect, if any</i></small></p>'
         },
         '30': {
-            'name': 'Beastbane',
+            'name': 'Azote de bestias',
             'effect': 'Next Melee attack will have 25% higher Offense and ATK against Beasts'
         },
         '31': {
-            'name': 'Empower Beast',
+            'name': 'Potenciar bestias',
             'effect': 'Next attack by a Beast will deal double damage'
         },
         '32': {
-            'name': 'Repel Beast',
+            'name': 'Repeler bestias',
             'effect': 'User is guaranteed to evade all attacks from Beasts until next turn<br>Disables Counterhit'
         },
         '33': {
-            'name': 'Golemsbane',
+            'name': 'Azote de gólems',
             'effect': 'Next Melee attack will have 25% higher Offense and ATK against Golems'
         },
         '34': {
-            'name': 'Empower Golem',
+            'name': 'Potenciar gólems',
             'effect': 'Next attack by a Golem will deal double damage'
         },
         '35': {
-            'name': 'Reflection',
+            'name': 'Reflejo',
             'effect': 'Next Spell cast on the user will be reflected back on the caster'
         },
         '36': {
-            'name': 'Evilsbane',
+            'name': 'Azote del mal',
             'effect': 'Next Melee attack will have 25% higher Offense and ATK against Umbra'
         },
         '37': {
-            'name': 'Taunt',
+            'name': 'Provocación',
             'effect': 'The user is more likely to be attacked by enemies until next turn<p><small><i>Supposedly</i></small></p>'
         },
         '38': {
-            'name': 'Aquaveil',
+            'name': 'Velo acuático',
             'effect': 'Until the next attack, user is treated as standing in water'
         },
         '39': {
-            'name': 'Gordian Lock',
+            'name': 'Nudo gordiano',
             'effect': 'Damage taken is reduced by 90% until next turn and added to the user\'s TP reserves<br>Disables Counterhit',
             'sharedEffect': 'Damage taken is reduced by 90% until next turn'
         },
@@ -1258,177 +1258,177 @@ const statusEffects = {
             'effect': 'Next Spell will have a 1.5x bonus to damage dealt'
         },
         '41': {
-            'name': 'Echoing Voice',
+            'name': 'Voz resonante',
             'effect': 'Next Song will have double Duration'
         },
         '42': {
-            'name': 'Resounding Voice',
+            'name': 'Voz atronadora',
             'effect': 'Next Song will have 1 extra Area'
         },
         '43': {
-            'name': 'Dash',
+            'name': 'Carrera',
             'effect': 'Next Movement will have 3 extra Range'
         },
         '44': {
-            'name': 'Instinct',
+            'name': 'Instinto',
             'effect': 'Next Special skill will hit with 100% accuracy<p><small><i>This also guarantees the skill on hit effect, if any</i></small></p>'
         },
         '45': {
-            'name': 'Spike Skin',
+            'name': 'Piel espinosa',
             'effect': 'Damage taken is reduced by 80% until next turn and reflected to the attacker<br>Disables Counterhit',
             'sharedEffect': 'Damage taken is reduced by 80% until next turn'
         },
         '46': {
-            'name': 'Feint',
+            'name': 'Finta',
             'effect': 'Next Attack will have the same accuracy as if it was delivered from behind'
         },
         '47': {
-            'name': 'Broaden Force',
+            'name': 'Ampliar fuerza',
             'effect': 'Rampart Aura will count as being 1 tier higher until next turn<p><small><i>This is the only way to have Rampart Aura V</i></small></p>'
         },
         '48': {
-            'name': 'Apostate',
+            'name': 'Apóstata',
             'effect': 'The unit ignores all spell effects until next turn, regardless if they\'re harmful or not<p><small><i>Abilities from Magic, Necromancy and Art of War command sets count as spells</i></small></p>'
         },
         '49': {
-            'name': 'Ivory Tower',
+            'name': 'Torre de marfil',
             'effect': 'The unit ignores all non-spell effects until next turn, regardless if they\'re harmful or not<p><small><i>Abilities from Magic, Necromancy and Art of War command sets count as spells</i></small></p>'
         }
     },
     '21': {
-        'name': 'Worsen weather'
+        'name': 'Empeorar el clima'
     },
     '22': {
-        'name': 'Improve weather'
+        'name': 'Mejorar el clima'
     },
     '23': {
-        'name': 'Remove a single buff'
+        'name': 'Eliminar un beneficio'
     },
     '24': {
-        'name': 'Clear a single debuff'
+        'name': 'Eliminar un perjuicio'
     },
     '25': {
-        'name': 'Fully clear debuffs'
+        'name': 'Eliminar todos los perjuicios'
     },
     '26': {
-        'name': 'Face the User'
+        'name': 'Mirar hacia el usuario'
     },
     '27': {
-        'name': 'Knockback'
+        'name': 'Empuje'
     },
     '28': {
-        'name': 'Meditate'
+        'name': 'Meditar'
     },
     '29': {
-        'name': 'Recruit'
+        'name': 'Reclutar'
     },
     '30': {
-        'name': 'Convert TP to HP'
+        'name': 'Convertir PT en PS'
     },
     '31': {
-        'name': 'Convert TP to MP'
+        'name': 'Convertir PT en PM'
     },
     '32': {
-        'name': 'Spendthrift'
+        'name': 'Despilfarro'
     },
     '33': {
-        'name': 'Rampart Clone'
+        'name': 'Clon de Aura de Muralla'
     },
     '34': {
-        'name': 'Sanctuary Clone'
+        'name': 'Clon de Santuario'
     },
     '35': {
-        'name': 'Shadowbreak'
+        'name': 'Rompe sombras'
     },
     '36': {
-        'name': 'Flee the Battlefield'
+        'name': 'Huir del campo de batalla'
     },
     '37': {
-        'name': 'Teleport the Target Unit'
+        'name': 'Teletransportar a la unidad objetivo'
     },
     '38': {
-        'name': 'Disarm Trap on Tile'
+        'name': 'Desactivar trampa en la casilla'
     },
     '39': {
-        'name': 'Disarm Random Tile'
+        'name': 'Desactivar trampa en una casilla aleatoria'
     },
     '40': {
-        'name': 'Detect Trap'
+        'name': 'Detectar trampas'
     },
     '41': {
-        'name': 'Remove Readied Skill'
+        'name': 'Quitar habilidad preparada'
     },
     '42': {
-        'name': 'Random Facing'
+        'name': 'Orientación aleatoria'
     },
     '43': {
-        'name': 'Display Points'
+        'name': 'Mostrar puntos'
     },
     '44': {
-        'name': 'Steal'
+        'name': 'Robar'
     },
     '45': {
-        'name': 'Set Trap'
+        'name': 'Colocar trampa'
     },
     '46': {
-        'name': 'Prevent Undead from Rising'
+        'name': 'Impedir que los no muertos se levanten'
     },
     '47': {
-        'name': 'Prevent Reviving'
+        'name': 'Impedir la resurrección'
     },
     '48': {
-        'name': 'Absorb or Share MP'
+        'name': 'Absorber o compartir PM'
     },
     '49': {
-        'name': 'Summon Reinforcements'
+        'name': 'Invocar refuerzos'
     },
     '50': {
-        'name': 'Enable Reviving'
+        'name': 'Permitir la resurrección'
     },
     '51': {
-        'name': 'Clear Zombification'
+        'name': 'Eliminar zombificación'
     },
     '52': {
-        'name': 'Create Doppelganger'
+        'name': 'Crear doble'
     },
     '53': {
-        'name': 'Turn into Zombie'
+        'name': 'Convertir en zombi'
     },
     '54': {
-        'name': 'Move Incapacitated or Stilled Unit'
+        'name': 'Mover unidad incapacitada o inmovilizada'
     },
     '55': {
-        'name': 'Turn into Skeleton or Ghost'
+        'name': 'Convertir en esqueleto o fantasma'
     },
     '56': {
-        'name': 'Turn into Lich'
+        'name': 'Convertir en liche'
     },
     '57': {
-        'name': 'Turn into Angel Knight'
+        'name': 'Convertir en caballero ángel'
     },
     '58': {
-        'name': 'Turn into Human'
+        'name': 'Convertir en humano'
     },
     '59': {
-        'name': 'Swap Bodies with Enemy'
+        'name': 'Intercambiar cuerpos con un enemigo'
     },
     '60': {
-        'name': 'Turn User into Weapon'
+        'name': 'Convertir al usuario en arma'
     },
     '61': {
-        'name': 'Remove 1 Heart'
+        'name': 'Quitar 1 corazón'
     },
     '62': {
-        'name': 'Restore 1 Heart'
+        'name': 'Restaurar 1 corazón'
     },
     '63': {
-        'name': 'Convert TP into HP (split)'
+        'name': 'Convertir PT en PS (repartido)'
     },
     '64': {
-        'name': 'Petrification Gaze'
+        'name': 'Mirada petrificante'
     },
     '65': {
-        'name': 'Raise Stat Permanently'
+        'name': 'Aumentar atributo permanentemente'
     },
     '66': {
         'name': '—'
@@ -1440,22 +1440,22 @@ const statusEffects = {
         'name': "Create Jack o' Lantern"
     },
     '69': {
-        'name': 'Create Barricade'
+        'name': 'Crear barricada'
     },
     '70': {
-        'name': 'Reveal Elemental Affinity'
+        'name': 'Revelar afinidad elemental'
     },
     '71': {
-        'name': 'Destroy Barricade'
+        'name': 'Destruir barricada'
     },
     '72': {
-        'name': 'Advance RT counter by TP/MP spent (split)'
+        'name': 'Adelantar contador de TE según PT/PM gastados (repartido)'
     },
     '73': {
-        'name': 'Raise Luck Temporarily'
+        'name': 'Aumentar suerte temporalmente'
     },
     '74': {
-        'name': 'Move Again'
+        'name': 'Mover de nuevo'
     }
 };
 
@@ -1653,50 +1653,50 @@ const abilityType = {
 
 const skillType = {
     '1': {
-        'name': 'Support',
+        'name': 'Apoyo',
         'icon': 'img/icons/skill-support.png'
     },
     '1w': {
-        'name': 'Weapon Skill'
+        'name': 'Habilidad de arma'
     },
     '1ma': {
-        'name': 'Mastery'
+        'name': 'Maestría'
     },
     '1mr': {
-        'name': 'Mastery'
+        'name': 'Maestría'
     },
     '1md': {
-        'name': 'Mastery'
+        'name': 'Maestría'
     },
     '1mo': {
-        'name': 'Mastery'
+        'name': 'Maestría'
     },
     '1ar': {
-        'name': 'Support'
+        'name': 'Apoyo'
     },
     '1as': {
-        'name': 'Support'
+        'name': 'Apoyo'
     },
     '2': {
-        'name': 'Action',
+        'name': 'Acción',
         'icon': 'img/icons/skill-action.png'
     },
     '2ie': {
-        'name': 'Action'
+        'name': 'Acción'
     },
     '3': {
-        'name': 'Command',
+        'name': 'Comando',
         'icon': 'img/icons/skill-command.png'
     },
     '4': {
-        'name': 'Special',
+        'name': 'Especial',
         'icon': 'img/icons/skill-special.png'
     }
 };
 
 const skillGroup = {
     '1': {
-        'name': 'Defense Mastery',
+        'name': 'Maestría defensiva',
         'symbol': 'DM'
     },
     '3': {
@@ -1704,63 +1704,63 @@ const skillGroup = {
         'symbol': 'A'
     },
     '4': {
-        'name': 'Counterhit',
+        'name': 'Contraataque',
         'symbol': 'CH'
     },
     '5': {
-        'name': 'Bash',
+        'name': 'Golpe contundente',
         'symbol': 'B'
     },
     '6': {
-        'name': 'Golem Core',
+        'name': 'Núcleo de gólem',
         'symbol': 'GC'
     },
     '18': {
-        'name': 'Clarity',
+        'name': 'Claridad',
         'symbol': 'CL'
     },
     '19': {
-        'name': 'Efficacy',
+        'name': 'Eficacia',
         'symbol': 'EF'
     },
     '21': {
-        'name': 'Jump',
+        'name': 'Salto',
         'symbol': 'J'
     },
     '22': {
-        'name': 'Wade',
+        'name': 'Vadeo',
         'symbol': 'WD'
     },
     '24': {
-        'name': 'Field Alchemy',
+        'name': 'Alquimia de campo',
         'symbol': 'FA'
     },
     '25': {
-        'name': 'Max TP',
+        'name': 'PT máximo',
         'symbol': 'TP'
     },
     '27': {
-        'name': 'Tactician',
+        'name': 'Estratega',
         'symbol': 'T'
     },
     '31': {
-        'name': 'Mirror Instill',
+        'name': 'Imbuir espejo',
         'symbol': 'MI'
     },
     '32': {
-        'name': 'Mirror Mastery',
+        'name': 'Maestría del espejo',
         'symbol': 'MM'
     },
     '33': {
-        'name': 'Mirror',
+        'name': 'Espejo',
         'symbol': 'M'
     },
     '34': {
-        'name': 'Ward',
+        'name': 'Protección',
         'symbol': 'W'
     },
     '35': {
-        'name': 'Mirror Resonance',
+        'name': 'Resonancia del espejo',
         'symbol': 'MR'
     }
 };
@@ -1770,52 +1770,52 @@ const skillPassives = {
         'text': 'Adds <b>' + damageScaling[1].attacker.wskl + ' Offense</b> and <b>' + accuracyScaling[1].attacker.wskl +'% Hit Chance</b> per <b>Rank</b> to <b>[insert1]</b> Attacks and Finishers'
     },
     '1': {
-        'insert1': 'Fist'
+        'insert1': 'Puño'
     },
     '2': {
-        'insert1': 'Dagger'
+        'insert1': 'Daga'
     },
     '3': {
-        'insert1': '1H Sword'
+        'insert1': 'Espada de 1 mano'
     },
     '4': {
-        'insert1': '2H Sword'
+        'insert1': 'Espada de 2 manos'
     },
     '5': {
-        'insert1': 'Axe'
+        'insert1': 'Hacha'
     },
     '7': {
-        'insert1': 'Spear'
+        'insert1': 'Lanza'
     },
     '8': {
-        'insert1': 'Hammer'
+        'insert1': 'Martillo'
     },
     '10': {
-        'insert1': '1H Katana'
+        'insert1': 'Katana de 1 mano'
     },
     '11': {
-        'insert1': '2H Katana'
+        'insert1': 'Katana de 2 manos'
     },
     '12': {
-        'insert1': 'Cudgel'
+        'insert1': 'Maza'
     },
     '14': {
-        'insert1': 'Whip'
+        'insert1': 'Látigo'
     },
     '15': {
-        'insert1': 'Spellbook'
+        'insert1': 'Grimorio'
     },
     '16': {
-        'insert1': 'Instrument'
+        'insert1': 'Instrumento'
     },
     '17': {
-        'insert1': 'Sidearm'
+        'insert1': 'Arma secundaria'
     },
     '18': {
-        'insert1': 'Bow'
+        'insert1': 'Arco'
     },
     '19': {
-        'insert1': 'Crossbow'
+        'insert1': 'Ballesta'
     },
     '20': {
         'insert1': 'Fusil'
@@ -1824,66 +1824,66 @@ const skillPassives = {
         'text': 'Adds <b>' + damageScaling[1].attacker.rac + ' Offense</b> per <b>Rank</b> to any hits delivered against <b>[insert1]</b> units'
     },
     '22': {
-        'insert1': 'Human'
+        'insert1': 'Humano'
     },
     '23': {
-        'insert1': 'Beast'
+        'insert1': 'Bestia'
     },
     '24': {
-        'insert1': 'Reptile'
+        'insert1': 'Reptil'
     },
     '25': {
-        'insert1': 'Dragon'
+        'insert1': 'Dragón'
     },
     '26': {
-        'insert1': 'Divine'
+        'insert1': 'Divino'
     },
     '27': {
         'insert1': 'Umbra'
     },
     '28': {
-        'insert1': 'Faerie'
+        'insert1': 'Hada'
     },
     '29': {
-        'insert1': 'Phantom'
+        'insert1': 'Fantasma'
     },
     '30': {
-        'insert1': 'Golem'
+        'insert1': 'Gólem'
     },
     'var-ma': {
         'text': 'Adds <b>' + damageScaling[1].attacker.aug + ' Offense/Power</b> per <b>Rank</b> to any <b>[insert1]</b> Element hits | Adds <b>' + damageScaling[1].defender.aug + ' Toughness/Resilience</b> per <b>Rank</b> against any incoming <b>[insert2]</b> Element hits'
     },
     '31': {
-        'insert1': 'Air',
-        'insert2': 'Air'
+        'insert1': 'Aire',
+        'insert2': 'Aire'
     },
     '32': {
-        'insert1': 'Earth',
-        'insert2': 'Earth'
+        'insert1': 'Tierra',
+        'insert2': 'Tierra'
     },
     '33': {
-        'insert1': 'Lightning',
-        'insert2': 'Lightning'
+        'insert1': 'Rayo',
+        'insert2': 'Rayo'
     },
     '34': {
-        'insert1': 'Water',
-        'insert2': 'Water'
+        'insert1': 'Agua',
+        'insert2': 'Agua'
     },
     '35': {
-        'insert1': 'Fire',
-        'insert2': 'Fire'
+        'insert1': 'Fuego',
+        'insert2': 'Fuego'
     },
     '36': {
-        'insert1': 'Ice',
-        'insert2': 'Ice'
+        'insert1': 'Hielo',
+        'insert2': 'Hielo'
     },
     '37': {
-        'insert1': 'Light',
-        'insert2': 'Dark'
+        'insert1': 'Luz',
+        'insert2': 'Oscuridad'
     },
     '38': {
-        'insert1': 'Dark',
-        'insert2': 'Light'
+        'insert1': 'Oscuridad',
+        'insert2': 'Luz'
     },
     '39': {
         'text': 'Adds a separate chance of <b>5%</b>(?) per <b>Rank</b> to <b>Parry</b> a <b>Melee</b> Basic Attack, if Avoiding it fails'
@@ -1898,36 +1898,36 @@ const skillPassives = {
         'text': 'If <b>Augment [insert1]</b> is also equipped, this skill will reduce the <b>Final Damage</b> of any incoming <b>[insert2]</b> Element hits by <b>4%</b> per <b>Augment Rank</b>'
     },
     '71': {
-        'insert1': 'Air',
-        'insert2': 'Air'
+        'insert1': 'Aire',
+        'insert2': 'Aire'
     },
     '72': {
-        'insert1': 'Earth',
-        'insert2': 'Earth'
+        'insert1': 'Tierra',
+        'insert2': 'Tierra'
     },
     '73': {
-        'insert1': 'Lightning',
-        'insert2': 'Lightning'
+        'insert1': 'Rayo',
+        'insert2': 'Rayo'
     },
     '74': {
-        'insert1': 'Water',
-        'insert2': 'Water'
+        'insert1': 'Agua',
+        'insert2': 'Agua'
     },
     '75': {
-        'insert1': 'Fire',
-        'insert2': 'Fire'
+        'insert1': 'Fuego',
+        'insert2': 'Fuego'
     },
     '76': {
-        'insert1': 'Ice',
-        'insert2': 'Ice'
+        'insert1': 'Hielo',
+        'insert2': 'Hielo'
     },
     '77': {
-        'insert1': 'Light',
-        'insert2': 'Dark'
+        'insert1': 'Luz',
+        'insert2': 'Oscuridad'
     },
     '78': {
         'insert1': 'Darkness',
-        'insert2': 'Light'
+        'insert2': 'Luz'
     },
     'var-ar': {
         'text': 'Stops the <b>Enemy</b> unit movement in an area of [insert1]'
@@ -2149,46 +2149,46 @@ const skillPassives = {
 
 const npcClasses = {
     '71': {
-        'name': 'NPC Knight Commander'
+        'name': 'Comandante caballero (PNJ)'
     },
     '72': {
-        'name': 'Death Templar'
+        'name': 'Templario mortal'
     },
     '73': {
-        'name': 'Dark Bishop'
+        'name': 'Obispo oscuro'
     },
     '76': {
-        'name': 'Dark Lord (Dorgalua)'
+        'name': 'Señor oscuro (Dorgalua)'
     },
     '77': {
-        'name': 'Dark Lord (Ogre)'
+        'name': 'Señor oscuro (Ogro)'
     },
     '78': {
-        'name': 'Revenant (Rodrick)'
+        'name': 'Resucitado (Rodrick)'
     }
 };
 
 const storyPoints = {
-    '1': 'at the start of Chapter 1',
-    '2': 'at the middle of Chapter 1',
-    '3': 'at the end of Chapter 1',
-    '4': 'at the start of Chapter 2',
-    '5': 'at the middle of Chapter 2',
-    '6': 'at the end of Chapter 2',
-    '7': 'at the start of Chapter 3',
-    '8': 'at the middle of Chapter 3',
-    '9': 'at the end of Chapter 3',
-    '10': 'at the start of Chapter 4',
-    '11': 'in Chapter 4 after Hagia Banhamuba',
-    '12': 'in Chapter 4 after Barnicia',
-    '13': 'in Chapter 4 after Heim',
-    '14': 'after CODA - Episode 1',
-    '15': 'after CODA - Final Episode',
-    '201': 'when the class is acquired (Deneb has to be recruited)',
-    '202': 'when the class is acquired (Deneb has to be recruited)',
-    '203': 'when the class is acquired (Deneb has to be recruited)',
-    '204': 'when the class is acquired (Deneb has to be recruited)',
-    '205': 'when the class is acquired (Deneb has to be recruited)'
+    '1': 'al inicio del capítulo 1',
+    '2': 'a mediados del capítulo 1',
+    '3': 'al final del capítulo 1',
+    '4': 'al inicio del capítulo 2',
+    '5': 'a mediados del capítulo 2',
+    '6': 'al final del capítulo 2',
+    '7': 'al inicio del capítulo 3',
+    '8': 'a mediados del capítulo 3',
+    '9': 'al final del capítulo 3',
+    '10': 'al inicio del capítulo 4',
+    '11': 'en el capítulo 4, después de Hagia Banhamuba',
+    '12': 'en el capítulo 4, después de Barnicia',
+    '13': 'en el capítulo 4, después de Heim',
+    '14': 'después de CODA - Episodio 1',
+    '15': 'después de CODA - Episodio final',
+    '201': 'al obtener la clase (es necesario reclutar a Deneb)',
+    '202': 'al obtener la clase (es necesario reclutar a Deneb)',
+    '203': 'al obtener la clase (es necesario reclutar a Deneb)',
+    '204': 'al obtener la clase (es necesario reclutar a Deneb)',
+    '205': 'al obtener la clase (es necesario reclutar a Deneb)'
 };
 
 const baseStats = {
@@ -2199,31 +2199,31 @@ const baseStats = {
         'name': 'MP'
     },
     '2': {
-        'name': 'Strength'
+        'name': 'Fuerza'
     },
     '3': {
-        'name': 'Vitality'
+        'name': 'Vitalidad'
     },
     '4': {
-        'name': 'Dexterity'
+        'name': 'Destreza'
     },
     '5': {
-        'name': 'Agility'
+        'name': 'Agilidad'
     },
     '6': {
-        'name': 'Avoidance'
+        'name': 'Evasión'
     },
     '7': {
-        'name': 'Intelligence'
+        'name': 'Inteligencia'
     },
     '8': {
-        'name': 'Mind'
+        'name': 'Mente'
     },
     '9': {
-        'name': 'Resistance'
+        'name': 'Resistencia'
     },
     '10': {
-        'name': 'Luck'
+        'name': 'Suerte'
     }
 };
 
@@ -2231,14 +2231,14 @@ const movementType = {
     '1': '2/3',
     '2': '3/4',
     '3': '1/2',
-    '4': 'Warp',
-    '5': 'Fly',
-    '6': 'Float'
+    '4': 'Teletransporte',
+    '5': 'Volar',
+    '6': 'Flotar'
 };
 
 const movementPerk = {
-    '7': 'Wade',
-    '8': 'Swim',
+    '7': 'Vadear',
+    '8': 'Nadar',
     '10': 'Lava'
 };
 
