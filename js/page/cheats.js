@@ -532,307 +532,307 @@ document.addEventListener('DOMContentLoaded', function() {
         },
         {
             "id": 35,
-            "name": "Custom 1"
+            "name": "Personalizada 1"
         },
         {
             "id": 36,
-            "name": "Custom 2"
+            "name": "Personalizada 2"
         },
         {
             "id": 37,
-            "name": "Custom 3"
+            "name": "Personalizada 3"
         },
         {
             "id": 153,
-            "name": "Custom 4"
+            "name": "Personalizada 4"
         },
         {
             "id": 239,
-            "name": "Custom 5"
+            "name": "Personalizada 5"
         },
         {
             "id": 240,
-            "name": "Custom 6"
+            "name": "Personalizada 6"
         },
         {
             "id": 247,
-            "name": "Custom 7"
+            "name": "Personalizada 7"
         },
         {
             "id": 248,
-            "name": "Custom 8"
+            "name": "Personalizada 8"
         },
         {
             "id": 255,
-            "name": "Custom 9"
+            "name": "Personalizada 9"
         },
         {
             "id": 320,
-            "name": "Custom 10"
+            "name": "Personalizada 10"
         },
         {
             "id": 321,
-            "name": "Custom 11"
+            "name": "Personalizada 11"
         },
         {
             "id": 322,
-            "name": "Custom 12"
+            "name": "Personalizada 12"
         },
         {
             "id": 323,
-            "name": "Custom 13"
+            "name": "Personalizada 13"
         },
         {
             "id": 324,
-            "name": "Custom 14"
+            "name": "Personalizada 14"
         },
         {
             "id": 325,
-            "name": "Custom 15"
+            "name": "Personalizada 15"
         },
         {
             "id": 326,
-            "name": "Custom 16"
+            "name": "Personalizada 16"
         },
         {
             "id": 327,
-            "name": "Custom 17"
+            "name": "Personalizada 17"
         },
         {
             "id": 432,
-            "name": "Custom 18"
+            "name": "Personalizada 18"
         },
         {
             "id": 433,
-            "name": "Custom 19"
+            "name": "Personalizada 19"
         },
         {
             "id": 434,
-            "name": "Custom 20"
+            "name": "Personalizada 20"
         },
         {
             "id": 435,
-            "name": "Custom 21"
+            "name": "Personalizada 21"
         },
         {
             "id": 436,
-            "name": "Custom 22"
+            "name": "Personalizada 22"
         },
         {
             "id": 437,
-            "name": "Custom 23"
+            "name": "Personalizada 23"
         },
         {
             "id": 438,
-            "name": "Custom 24"
+            "name": "Personalizada 24"
         },
         {
             "id": 439,
-            "name": "Custom 25"
+            "name": "Personalizada 25"
         },
         {
             "id": 440,
-            "name": "Custom 26"
+            "name": "Personalizada 26"
         },
         {
             "id": 441,
-            "name": "Custom 27"
+            "name": "Personalizada 27"
         },
         {
             "id": 442,
-            "name": "Custom 28"
+            "name": "Personalizada 28"
         },
         {
             "id": 443,
-            "name": "Custom 29"
+            "name": "Personalizada 29"
         },
         {
             "id": 444,
-            "name": "Custom 30"
+            "name": "Personalizada 30"
         },
         {
             "id": 445,
-            "name": "Custom 31"
+            "name": "Personalizada 31"
         },
         {
             "id": 446,
-            "name": "Custom 32"
+            "name": "Personalizada 32"
         },
         {
             "id": 447,
-            "name": "Custom 33"
+            "name": "Personalizada 33"
         },
         {
             "id": 448,
-            "name": "Custom 34"
+            "name": "Personalizada 34"
         },
         {
             "id": 449,
-            "name": "Custom 35"
+            "name": "Personalizada 35"
         },
         {
             "id": 450,
-            "name": "Custom 36"
+            "name": "Personalizada 36"
         },
         {
             "id": 451,
-            "name": "Custom 37"
+            "name": "Personalizada 37"
         },
         {
             "id": 452,
-            "name": "Custom 38"
+            "name": "Personalizada 38"
         },
         {
             "id": 453,
-            "name": "Custom 39"
+            "name": "Personalizada 39"
         },
         {
             "id": 454,
-            "name": "Custom 40"
+            "name": "Personalizada 40"
         },
         {
             "id": 455,
-            "name": "Custom 41"
+            "name": "Personalizada 41"
         },
         {
             "id": 456,
-            "name": "Custom 42"
+            "name": "Personalizada 42"
         },
         {
             "id": 457,
-            "name": "Custom 43"
+            "name": "Personalizada 43"
         },
         {
             "id": 458,
-            "name": "Custom 44"
+            "name": "Personalizada 44"
         },
         {
             "id": 459,
-            "name": "Custom 45"
+            "name": "Personalizada 45"
         },
         {
             "id": 460,
-            "name": "Custom 46"
+            "name": "Personalizada 46"
         },
         {
             "id": 461,
-            "name": "Custom 47"
+            "name": "Personalizada 47"
         },
         {
             "id": 462,
-            "name": "Custom 48"
+            "name": "Personalizada 48"
         },
         {
             "id": 463,
-            "name": "Custom 49"
+            "name": "Personalizada 49"
         },
         {
             "id": 464,
-            "name": "Custom 50"
+            "name": "Personalizada 50"
         },
         {
             "id": 465,
-            "name": "Custom 51"
+            "name": "Personalizada 51"
         },
         {
             "id": 466,
-            "name": "Custom 52"
+            "name": "Personalizada 52"
         },
         {
             "id": 467,
-            "name": "Custom 53"
+            "name": "Personalizada 53"
         },
         {
             "id": 468,
-            "name": "Custom 54"
+            "name": "Personalizada 54"
         },
         {
             "id": 469,
-            "name": "Custom 55"
+            "name": "Personalizada 55"
         },
         {
             "id": 470,
-            "name": "Custom 56"
+            "name": "Personalizada 56"
         },
         {
             "id": 471,
-            "name": "Custom 57"
+            "name": "Personalizada 57"
         },
         {
             "id": 472,
-            "name": "Custom 58"
+            "name": "Personalizada 58"
         },
         {
             "id": 473,
-            "name": "Custom 59"
+            "name": "Personalizada 59"
         },
         {
             "id": 474,
-            "name": "Custom 60"
+            "name": "Personalizada 60"
         },
         {
             "id": 475,
-            "name": "Custom 61"
+            "name": "Personalizada 61"
         },
         {
             "id": 476,
-            "name": "Custom 62"
+            "name": "Personalizada 62"
         },
         {
             "id": 477,
-            "name": "Custom 63"
+            "name": "Personalizada 63"
         },
         {
             "id": 478,
-            "name": "Custom 64"
+            "name": "Personalizada 64"
         },
         {
             "id": 479,
-            "name": "Custom 65"
+            "name": "Personalizada 65"
         },
         {
             "id": 480,
-            "name": "Custom 66"
+            "name": "Personalizada 66"
         },
         {
             "id": 481,
-            "name": "Custom 67"
+            "name": "Personalizada 67"
         },
         {
             "id": 482,
-            "name": "Custom 68"
+            "name": "Personalizada 68"
         },
         {
             "id": 483,
-            "name": "Custom 69"
+            "name": "Personalizada 69"
         },
         {
             "id": 484,
-            "name": "Custom 70"
+            "name": "Personalizada 70"
         },
         {
             "id": 485,
-            "name": "Custom 71"
+            "name": "Personalizada 71"
         },
         {
             "id": 486,
-            "name": "Custom 72"
+            "name": "Personalizada 72"
         },
         {
             "id": 487,
-            "name": "Custom 73"
+            "name": "Personalizada 73"
         },
         {
             "id": 488,
-            "name": "Custom 74"
+            "name": "Personalizada 74"
         },
         {
             "id": 489,
-            "name": "Custom 75"
+            "name": "Personalizada 75"
         },
         {
             "id": 503,
-            "name": "Custom 76"
+            "name": "Personalizada 76"
         }
     ];
 
@@ -930,7 +930,7 @@ document.addEventListener('DOMContentLoaded', function() {
         },
         {
             'id': 8,
-            'name': 'Orc',
+            'name': 'Orco',
             'large': false,
             'race': 6,
             'gender': 0,
@@ -1169,7 +1169,7 @@ document.addEventListener('DOMContentLoaded', function() {
         },
         {
             'id': 7,
-            'name': 'Dragon'
+            'name': 'Dragón'
         }
     ]
 
