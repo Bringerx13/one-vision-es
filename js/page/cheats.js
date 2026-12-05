@@ -4508,39 +4508,39 @@ document.addEventListener('DOMContentLoaded', function() {
     const availableClasses = [
         {
             'id': 1,
-            'name': 'Warrior/Amazon'
+            'name': 'Guerrero/Amazona'
         },
         {
             'id': 2,
-            'name': 'Archer'
+            'name': 'Arquero'
         },
         {
             'id': 3,
-            'name': 'Wizard/Sorceress'
+            'name': 'Mago/Hechicera'
         },
         {
             'id': 4,
-            'name': 'Cleric/Monk'
+            'name': 'Clérigo/Monja'
         },
         {
             'id': 5,
-            'name': 'Spellblade/Valkyrie'
+            'name': 'Espadachín Mágico/Valquiria'
         },
         {
             'id': 6,
-            'name': 'Knight'
+            'name': 'Caballero'
         },
         {
             'id': 7,
-            'name': 'Terror Knight'
+            'name': 'Caballero Tétrico'
         },
         {
             'id': 8,
-            'name': 'Berserker/Maenad'
+            'name': 'Bárbaro/Ménade'
         },
         {
             'id': 9,
-            'name': 'Swordmaster/Blademaiden'
+            'name': 'Maestro Espadachín/Dama de la Espada'
         },
         {
             'id': 10,
@@ -4552,35 +4552,35 @@ document.addEventListener('DOMContentLoaded', function() {
         },
         {
             'id': 12,
-            'name': 'Rogue'
+            'name': 'Pícaro'
         },
         {
             'id': 13,
-            'name': 'Fusilier'
+            'name': 'Fusilero'
         },
         {
             'id': 14,
-            'name': 'Beast Tamer/Dragoner'
+            'name': 'Domador/Dragonaria'
         },
         {
             'id': 15,
-            'name': 'Warlock/Witch'
+            'name': 'Brujo/Bruja'
         },
         {
             'id': 16,
-            'name': 'Necromancer'
+            'name': 'Nigromante'
         },
         {
             'id': 17,
-            'name': 'Lich'
+            'name': 'Liche'
         },
         {
             'id': 18,
-            'name': 'Angel Knight'
+            'name': 'Caballero Ángel'
         },
         {
             'id': 19,
-            'name': 'Hoplite'
+            'name': 'Hoplita'
         },
         {
             'id': 20,
@@ -4588,7 +4588,7 @@ document.addEventListener('DOMContentLoaded', function() {
         },
         {
             'id': 21,
-            'name': 'Patriarch/Matriarch'
+            'name': 'Patriarca/Matriarca'
         },
         {
             'id': 22,
@@ -4596,11 +4596,11 @@ document.addEventListener('DOMContentLoaded', function() {
         },
         {
             'id': 37,
-            'name': 'Trickster'
+            'name': 'Embaucador'
         },
         {
             'id': 38,
-            'name': 'Warden'
+            'name': 'Guardián'
         },
         {
             'id': 27,
@@ -4636,55 +4636,55 @@ document.addEventListener('DOMContentLoaded', function() {
         },
         {
             'id': 35,
-            'name': 'Hydra'
+            'name': 'Hidra'
         },
         {
             'id': 36,
-            'name': 'Golem'
+            'name': 'Gólem'
         },
         {
             'id': 40,
-            'name': 'Gryphon'
+            'name': 'Grifo'
         },
         {
             'id': 41,
-            'name': 'Cockatrice'
+            'name': 'Cocatriz'
         },
         {
             'id': 42,
-            'name': 'Octopus'
+            'name': 'Pulpo'
         },
         {
             'id': 43,
-            'name': 'Cyclops'
+            'name': 'Cíclope'
         },
         {
             'id': 51,
-            'name': 'Lord/Lady'
+            'name': 'Lord/Dama'
         },
         {
             'id': 52,
-            'name': 'Ranger'
+            'name': 'Explorador'
         },
         {
             'id': 53,
-            'name': 'Priest/Sibyl'
+            'name': 'Sacerdote/Sibila'
         },
         {
             'id': 54,
-            'name': 'Heretic'
+            'name': 'Hereje'
         },
         {
             'id': 55,
-            'name': 'Prince/Princess'
+            'name': 'Príncipe/Princesa'
         },
         {
             'id': 56,
-            'name': 'Paladin/Freya'
+            'name': 'Paladín/Freya'
         },
         {
             'id': 57,
-            'name': 'Astromancer/Oracle'
+            'name': 'Astromante/Oráculo'
         },
         {
             'id': 58,
@@ -4692,71 +4692,71 @@ document.addEventListener('DOMContentLoaded', function() {
         },
         {
             'id': 59,
-            'name': 'White Knight'
+            'name': 'Caballero Blanco'
         },
         {
             'id': 60,
-            'name': 'Shaman'
+            'name': 'Chamán'
         },
         {
             'id': 61,
-            'name': 'Sage/Wicce'
+            'name': 'Sabio/Wicca'
         },
         {
             'id': 62,
-            'name': 'Bard/Songstress'
+            'name': 'Bardo/Cantante'
         },
         {
             'id': 63,
-            'name': 'Buccaneer'
+            'name': 'Bucanero'
         },
         {
             'id': 70,
-            'name': 'Knight Commander (Ozma)'
+            'name': 'Comandante Caballero (Ozma)'
         },
         {
             'id': 39,
-            'name': 'Dragonborn'
+            'name': 'Dracónido'
         },
         {
             'id': 65,
-            'name': 'Sacred Fist'
+            'name': 'Puño Sagrado'
         },
         {
             'id': 66,
-            'name': 'Geomancer'
+            'name': 'Geomante'
         },
         {
             'id': 67,
-            'name': 'Sword Saint'
+            'name': 'Santo de la Espada'
         },
         {
             'id': 68,
-            'name': 'Enchanter'
+            'name': 'Encantador'
         },
         {
             'id': 74,
-            'name': 'Commando'
+            'name': 'Comando'
         },
         {
             'id': 69,
-            'name': 'Headhunter'
+            'name': 'Cazador de Cabezas'
         },
         {
             'id': 75,
-            'name': 'Death Knight'
+            'name': 'Caballero Mortal'
         },
         {
             'id': 73,
-            'name': 'Harbinger/Furia'
+            'name': 'Heraldo/Furia'
         },
         {
             'id': 71,
-            'name': 'Knight Commander (NPC)'
+            'name': 'Comandante Caballero (PNJ)'
         },
         {
             'id': 72,
-            'name': 'Death Templar'
+            'name': 'Templario Mortal'
         }
     ];
 
