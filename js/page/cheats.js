@@ -33,8 +33,37 @@ document.addEventListener('DOMContentLoaded', function() {
     let magic = [],
         templates = [];
 
-    // En la ISO española, los campos de la tabla de plantillas están desplazados +0xD90 respecto a la referencia inglesa.
-    const templateAddressOffset = 0xD90;
+    // Tabla de plantillas de la ISO española.
+    // La plantilla 35 comienza en 0x4B2972 y cada registro ocupa 0x40 bytes.
+    // Por tanto, la base del registro 1 es 0x4B20F2.
+    // Comprobado con los códigos de Personalizada 1 (ID 35) y Personalizada 2 (ID 36).
+    const templateTableBaseAddress = 0x4B20F2;
+    const templateRecordStride = 0x40;
+    const templateFieldOffsets = {
+        genderRace: 0x00,
+        voice: 0x02,
+        race: 0x04,
+        noItems: 0x06,
+        rt: 0x1E,
+        movement: 0x20,
+        classSet: 0x28,
+        sprite: 0x2A,
+        color: 0x2D,
+        large: 0x2C,
+        scavengeGroup: 0x2F,
+        portrait: 0x30
+    };
+
+    function getTemplateFieldAddress(templateId, field) {
+        const id = Number.parseInt(templateId, 10);
+        const fieldOffset = templateFieldOffsets[field];
+
+        if (!Number.isInteger(id) || id < 1 || !Number.isInteger(fieldOffset)) {
+            throw new Error('ID de plantilla o campo de dirección no válido.');
+        }
+
+        return templateTableBaseAddress + templateRecordStride * (id - 1) + fieldOffset;
+    }
 
     const templateOptionExactTranslations = {
         'Class-Dependent': 'Según la clase',
@@ -412,7 +441,7 @@ document.addEventListener('DOMContentLoaded', function() {
             tempTweakerResult.innerHTML += '_C0 Cambiar plantilla (' + tempTweakerTemplate.options[tempTweakerTemplate.selectedIndex].text + ')';
             if (tempTweakerSprite.value !== '') {
                 let sprite = parseInt(tempTweakerSprite.value);
-                tempTweakerResult.innerHTML += '<br>_L 0x00' + decToHex(parseInt('4B138C', 16) + templateAddressOffset + 64 * (template - 1), 3) + ' 0x000000' + decToHex(sprite, 1);
+                tempTweakerResult.innerHTML += '<br>_L 0x00' + decToHex(getTemplateFieldAddress(template, 'sprite'), 3) + ' 0x000000' + decToHex(sprite, 1);
                 if (template === 1)
                     tempTweakerResult.innerHTML += '<br>_L 0x00471E10 0x000000' + decToHex(sprite, 1) + '<br>_L 0x00471E12 0x000000' + decToHex(sprite, 1);
                 if (template === 2)
@@ -422,7 +451,7 @@ document.addEventListener('DOMContentLoaded', function() {
             }
             if (tempTweakerColor.value !== '') {
                 let color = parseInt(tempTweakerColor.value);
-                tempTweakerResult.innerHTML += '<br>_L 0x00' + decToHex(parseInt('4B138F', 16) + templateAddressOffset + 64 * (template - 1), 3) + ' 0x000000' + decToHex(color, 1);
+                tempTweakerResult.innerHTML += '<br>_L 0x00' + decToHex(getTemplateFieldAddress(template, 'color'), 3) + ' 0x000000' + decToHex(color, 1);
                 if (template === 1)
                     tempTweakerResult.innerHTML += '<br>_L 0x00471E14 0x000000' + decToHex(color, 1);
                 if (template === 2)
@@ -432,7 +461,7 @@ document.addEventListener('DOMContentLoaded', function() {
             }
             if (tempTweakerPortrait.value !== '') {
                 let portrait = parseInt(tempTweakerPortrait.value);
-                tempTweakerResult.innerHTML += '<br>_L 0x10' + decToHex(parseInt('4B1392', 16) + templateAddressOffset + 64 * (template - 1), 3) + ' 0x0000' + decToHex(portrait, 2);
+                tempTweakerResult.innerHTML += '<br>_L 0x10' + decToHex(getTemplateFieldAddress(template, 'portrait'), 3) + ' 0x0000' + decToHex(portrait, 2);
                 if (template === 1)
                     tempTweakerResult.innerHTML += '<br>_L 0x80471DEA 0x000E0001<br>_L 0x1000' + decToHex(portrait, 2) + ' 0x00000000';
                 if (template === 2)
@@ -442,20 +471,20 @@ document.addEventListener('DOMContentLoaded', function() {
             }
             if (tempTweakerCcset.value !== '') {
                 let classSet = parseInt(tempTweakerCcset.value);
-                tempTweakerResult.innerHTML += '<br>_L 0x00' + decToHex(parseInt('4B138A', 16) + templateAddressOffset + 64 * (template - 1), 3) + ' 0x000000' + decToHex(classSet, 1);
+                tempTweakerResult.innerHTML += '<br>_L 0x00' + decToHex(getTemplateFieldAddress(template, 'classSet'), 3) + ' 0x000000' + decToHex(classSet, 1);
             }
 
             if (customTemplate) {
                 let defaultTemplate = templates.find((row) => row['id'] === customTemplate.default);
-                tempTweakerResult.innerHTML += '<br>_L 0x10' + decToHex(parseInt('4B1362', 16) + templateAddressOffset + 64 * (template - 1), 3) + ' 0x0000' + decToHex(customTemplate.gender, 1) + decToHex(customTemplate.race, 1);
-                tempTweakerResult.innerHTML += '<br>_L 0x00' + decToHex(parseInt('4B1364', 16) + templateAddressOffset + 64 * (template - 1), 3) + ' 0x000000' + decToHex(tempTweakerVoice.value, 1);
-                tempTweakerResult.innerHTML += '<br>_L 0x00' + decToHex(parseInt('4B1366', 16) + templateAddressOffset + 64 * (template - 1), 3) + ' 0x000000' + decToHex(customTemplate.race === 8 ? 249 : 248, 1);
-                tempTweakerResult.innerHTML += '<br>_L 0x00' + decToHex(parseInt('4B1368', 16) + templateAddressOffset + 64 * (template - 1), 3) + ' 0x000000' + decToHex(customTemplate.noItems, 1);
-                tempTweakerResult.innerHTML += '<br>_L 0x00' + decToHex(parseInt('4B1380', 16) + templateAddressOffset + 64 * (template - 1), 3) + ' 0x000000' + decToHex(defaultTemplate.rt, 1);
-                tempTweakerResult.innerHTML += '<br>_L 0x00' + decToHex(parseInt('4B1382', 16) + templateAddressOffset + 64 * (template - 1), 3) + ' 0x000000' + decToHex(customTemplate.movement, 1);
-                tempTweakerResult.innerHTML += '<br>_L 0x00' + decToHex(parseInt('4B138B', 16) + templateAddressOffset + 64 * (template - 1), 3) + ' 0x000000' + decToHex(customTemplate.classSet, 1);
-                tempTweakerResult.innerHTML += '<br>_L 0x00' + decToHex(parseInt('4B138E', 16) + templateAddressOffset + 64 * (template - 1), 3) + ' 0x000000' + decToHex(customTemplate.large ? 6 : 0, 1);
-                tempTweakerResult.innerHTML += '<br>_L 0x00' + decToHex(parseInt('4B1391', 16) + templateAddressOffset + 64 * (template - 1), 3) + ' 0x000000' + decToHex(customTemplate.scavengeGroup, 1);
+                tempTweakerResult.innerHTML += '<br>_L 0x10' + decToHex(getTemplateFieldAddress(template, 'genderRace'), 3) + ' 0x0000' + decToHex(customTemplate.gender, 1) + decToHex(customTemplate.race, 1);
+                tempTweakerResult.innerHTML += '<br>_L 0x00' + decToHex(getTemplateFieldAddress(template, 'voice'), 3) + ' 0x000000' + decToHex(tempTweakerVoice.value, 1);
+                tempTweakerResult.innerHTML += '<br>_L 0x00' + decToHex(getTemplateFieldAddress(template, 'race'), 3) + ' 0x000000' + decToHex(customTemplate.race === 8 ? 249 : 248, 1);
+                tempTweakerResult.innerHTML += '<br>_L 0x00' + decToHex(getTemplateFieldAddress(template, 'noItems'), 3) + ' 0x000000' + decToHex(customTemplate.noItems, 1);
+                tempTweakerResult.innerHTML += '<br>_L 0x00' + decToHex(getTemplateFieldAddress(template, 'rt'), 3) + ' 0x000000' + decToHex(defaultTemplate.rt, 1);
+                tempTweakerResult.innerHTML += '<br>_L 0x00' + decToHex(getTemplateFieldAddress(template, 'movement'), 3) + ' 0x000000' + decToHex(customTemplate.movement, 1);
+                tempTweakerResult.innerHTML += '<br>_L 0x00' + decToHex(getTemplateFieldAddress(template, 'classSet'), 3) + ' 0x000000' + decToHex(customTemplate.classSet, 1);
+                tempTweakerResult.innerHTML += '<br>_L 0x00' + decToHex(getTemplateFieldAddress(template, 'large'), 3) + ' 0x000000' + decToHex(customTemplate.large ? 6 : 0, 1);
+                tempTweakerResult.innerHTML += '<br>_L 0x00' + decToHex(getTemplateFieldAddress(template, 'scavengeGroup'), 3) + ' 0x000000' + decToHex(customTemplate.scavengeGroup, 1);
             }
         }
     }
