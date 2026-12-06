@@ -47,6 +47,7 @@ document.addEventListener('DOMContentLoaded', function() {
         rt: 0x1E,
         movement: 0x20,
         classSet: 0x28,
+        classSetByte: 0x29,
         sprite: 0x2A,
         color: 0x2D,
         large: 0x2C,
@@ -482,7 +483,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 tempTweakerResult.innerHTML += '<br>_L 0x00' + decToHex(getTemplateFieldAddress(template, 'noItems'), 3) + ' 0x000000' + decToHex(customTemplate.noItems, 1);
                 tempTweakerResult.innerHTML += '<br>_L 0x00' + decToHex(getTemplateFieldAddress(template, 'rt'), 3) + ' 0x000000' + decToHex(defaultTemplate.rt, 1);
                 tempTweakerResult.innerHTML += '<br>_L 0x00' + decToHex(getTemplateFieldAddress(template, 'movement'), 3) + ' 0x000000' + decToHex(customTemplate.movement, 1);
-                tempTweakerResult.innerHTML += '<br>_L 0x00' + decToHex(getTemplateFieldAddress(template, 'classSet'), 3) + ' 0x000000' + decToHex(customTemplate.classSet, 1);
+                tempTweakerResult.innerHTML += '<br>_L 0x00' + decToHex(getTemplateFieldAddress(template, 'classSetByte'), 3) + ' 0x000000' + decToHex(customTemplate.classSet, 1);
                 tempTweakerResult.innerHTML += '<br>_L 0x00' + decToHex(getTemplateFieldAddress(template, 'large'), 3) + ' 0x000000' + decToHex(customTemplate.large ? 6 : 0, 1);
                 tempTweakerResult.innerHTML += '<br>_L 0x00' + decToHex(getTemplateFieldAddress(template, 'scavengeGroup'), 3) + ' 0x000000' + decToHex(customTemplate.scavengeGroup, 1);
             }
