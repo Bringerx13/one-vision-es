@@ -33,7 +33,7 @@ document.addEventListener('DOMContentLoaded', function() {
     let magic = [],
         templates = [];
 
-    // Offset de direcciones de plantillas para la ISO española.
+    // En la ISO española, los campos de la tabla de plantillas están desplazados +0xD90 respecto a la referencia inglesa.
     const templateAddressOffset = 0xD90;
 
     const templateOptionExactTranslations = {
