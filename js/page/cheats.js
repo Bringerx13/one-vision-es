@@ -33,11 +33,12 @@ document.addEventListener('DOMContentLoaded', function() {
     let magic = [],
         templates = [];
 
-    // Tabla de plantillas de la ISO española.
-    // La plantilla 35 comienza en 0x4B2972 y cada registro ocupa 0x40 bytes.
-    // Por tanto, la base del registro 1 es 0x4B20F2.
-    // Comprobado con los códigos de Personalizada 1 (ID 35) y Personalizada 2 (ID 36).
-    const templateTableBaseAddress = 0x4B20F2;
+    // Tabla de plantillas de la ISO española nueva.
+    // Los registros 1, 2 y 3 coinciden con RAM_ENG desplazados +0xD80.
+    // La plantilla 35 comienza en 0x4B2962 y cada registro ocupa 0x40 bytes.
+    // Por tanto, la base correcta del registro 1 es 0x4B20E2.
+    // Verificado con RAM_ENG_Tweaker.dump y RAM_ESP_Tweaker.dump.
+    const templateTableBaseAddress = 0x4B20E2;
     const templateRecordStride = 0x40;
     const templateFieldOffsets = {
         genderRace: 0x00,
