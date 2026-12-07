@@ -2,12 +2,77 @@
 document.addEventListener('DOMContentLoaded', function() {
 
     const obtainsJson = 'data/obtains.json',
+        dropLabelsJson = 'data/drop_labels.json',
         weaponsJson = 'data/weapons.json',
         armorJson = 'data/armor.json',
         sundriesJson = 'data/sundries.json';
 
-    fetchJSON(obtainsJson).then(items => {
-        items = items.filter((rows) => (rows['obtained'] && (/Dropped by|Stolen from/).test(rows['obtained'])));
+    Promise.all([fetchJSON(obtainsJson), fetchJSON(dropLabelsJson)]).then(([items, dropLabels]) => {
+        items = items.filter((rows) => (rows['obtained_en'] && (/Dropped by|Stolen from/).test(rows['obtained_en'])));
+
+        const translateTarget = (targetName) => {
+            const known = dropLabels.targets && dropLabels.targets[targetName];
+            if (known) return known;
+            let translated = targetName;
+            const substitutions = [
+                [/^Male /i, 'Masculino '], [/^Female /i, 'Femenino '], [/^Human /i, 'Humano '],
+                [/^Hawkman /i, 'Hombre halcón '], [/^Lizardman /i, 'Hombre lagarto '],
+                [/^Orc /i, 'Orco '], [/^Skeleton /i, 'Esqueleto '], [/^Lamia /i, 'Lamia '],
+                [/^Gremlin /i, 'Gremlin '], [/^Ghost /i, 'Espectro '], [/^Zombie /i, 'Zombi '],
+                [/\bNephalem\b/gi, 'Nefalem'], [/\bSellsword\b/gi, 'Mercenario'],
+                [/\bSlayer\b/gi, 'Verdugo'], [/\bDreadnought\b/gi, 'Acorazado'],
+                [/\bOverlord\b/gi, 'Monarca Supremo'], [/\bDragonlord\b/gi, 'Monarca Dragón'],
+                [/\bDeadeye\b/gi, 'Tirador certero'], [/\bSniper\b/gi, 'Francotirador'],
+                [/\bMarauder\b/gi, 'Saqueador'], [/\bCannibal\b/gi, 'Caníbal'],
+                [/\bOutlaw\b/gi, 'Forajido'], [/\bArcher\b/gi, 'Arquero'], [/\bWizard\b/gi, 'Mago'],
+                [/\bSorceress\b/gi, 'Hechicera'], [/\bWitch\b/gi, 'Bruja'], [/\bRogue\b/gi, 'Pícaro'],
+                [/\bWarrior\b/gi, 'Guerrero'], [/\bDragoon\b/gi, 'Dragón'],
+                [/\bTerror Knight\b/gi, 'Caballero Tétrico'], [/\bBeast Tamer\b/gi, 'Domador de bestias'],
+                [/\bHoplite\b/gi, 'Hoplita'], [/\bBerserker\b/gi, 'Berserker'],
+                [/\bJuggernaut\b/gi, 'Juggernaut'], [/\bFusilier\b/gi, 'Mosquetero'],
+                [/\bValkyrie\b/gi, 'Valquiria'], [/\bBlademaiden\b/gi, 'Doncella de guerra'],
+                [/\bHexblade\b/gi, 'Hoja maldita'], [/\bGorgon\b/gi, 'Gorgona'],
+                [/\bGryphon\b/gi, 'Grifo'], [/\bCherub\b/gi, 'Querubín'],
+                [/\bIncubus\b/gi, 'Íncubo'], [/\bBasilisk\b/gi, 'Basilisco']
+            ];
+            substitutions.forEach(([pattern, replacement]) => { translated = translated.replace(pattern, replacement); });
+            return translated.replace(/\(1h sword\)/gi, '(espada de 1 mano)')
+                             .replace(/\(2h sword\)/gi, '(espada de 2 manos)')
+                             .replace(/\(1h katana\)/gi, '(katana de 1 mano)')
+                             .replace(/\(2h katana\)/gi, '(katana de 2 manos)')
+                             .replace(/\(crossbow\)/gi, '(ballesta)').replace(/\(spear\)/gi, '(lanza)')
+                             .replace(/\(hammer\)/gi, '(martillo)').replace(/\(axe\)/gi, '(hacha)')
+                             .replace(/\(dagger\)/gi, '(daga)').replace(/\(whip\)/gi, '(látigo)')
+                             .replace(/\(fist\)/gi, '(puños)');
+        };
+
+        const translateArea = (areaName) => {
+            if (!areaName || areaName === 'a') return '—';
+            const known = dropLabels.areas && dropLabels.areas[areaName];
+            if (known) return known;
+            const floorMatch = /^Floor (\d+)(.*)$/i.exec(areaName);
+            if (floorMatch) {
+                let suffix = floorMatch[2].replace(/^\s*-\s*/, '').trim().replace(/^The /, '');
+                const translatedSuffix = (dropLabels.areas && dropLabels.areas[suffix]) || suffix;
+                return 'Planta ' + floorMatch[1] + (translatedSuffix ? ' - ' + translatedSuffix : '');
+            }
+            const replacements = [
+                [/^Palace of the Dead$/i, 'Palacio de los Muertos'],
+                [/^Pirate's Graveyard$/i, 'Cementerio de piratas'],
+                [/^San Bronsa - Tower of Law Eternal$/i, 'San Bronsa - Torre de la Ley Eterna'],
+                [/^San Bronsa - Floating Ruins$/i, 'San Bronsa - Ruinas flotantes'],
+                [/^Sanctum$/i, 'Santuario'], [/^Temple of /i, 'Templo de '],
+                [/^Golyat - North Village$/i, 'Golyat - Aldea del norte'],
+                [/^Golyat - South Village$/i, 'Golyat - Aldea del sur'],
+                [/^Golyat - Quayside$/i, 'Golyat - Muelle'],
+                [/^Golyat - Sailor's Way$/i, 'Golyat - Camino del Marinero'],
+                [/^Golyat during ambush$/i, 'Golyat durante la emboscada'],
+                [/^1st Descent$/i, '1.er descenso'], [/^2nd Descent$/i, '2.º descenso'],
+                [/^3rd Descent$/i, '3.er descenso'], [/^4th Descent$/i, '4.º descenso']
+            ];
+            for (const [pattern, replacement] of replacements) if (pattern.test(areaName)) return areaName.replace(pattern, replacement);
+            return areaName;
+        };
 
         let campaign = {
             act1: [],
@@ -36,7 +101,7 @@ document.addEventListener('DOMContentLoaded', function() {
         let itemList = [];
 
         items.forEach( (item) => {
-            let obtainWays = item.obtained.split(' | ');
+            let obtainWays = item.obtained_en.split(' | ');
             obtainWays.forEach( (obt) => {
 
                 let source = '';
@@ -70,12 +135,12 @@ document.addEventListener('DOMContentLoaded', function() {
 
                             if (area.includes('Hanging Gardens') || area.includes('Heart of the Gardens')) {
                                 act += 'hg';
-                                location.area = (/#\d+ - (.+)/).exec(area)[1];
+                                location.area = (/#\d+ - (.+)/).exec(area)?.[1] || area;
                             } else if (area.startsWith('CODA')) {
-                                location.area = (/ - (.+)/).exec(area)[1];
+                                location.area = (/ - (.+)/).exec(area)?.[1] || area;
                             } else if (area.includes('main campaign')) {
                                 location.area = 'a';
-                            } else location.area = (/ - (.+)/).exec(area)[1];
+                            } else location.area = (/ - (.+)/).exec(area)?.[1] || area;
 
                             if (location.area.includes('(rank')) {
                                 location.rank = (/\(rank(\d)/).exec(location.area)[1];
@@ -272,17 +337,17 @@ document.addEventListener('DOMContentLoaded', function() {
                     let battle = document.createElement('td');
                     battle.classList.add('battle');
                     if (drop.battle / 100 >= 2 && drop.battle / 100 < 3) {
-                        battle.innerText = 'end';
+                        battle.innerText = 'final';
                         if (drop.battle > 200) battle.innerText += drop.battle - 200;
                     } else if (drop.battle / 100 >= 3 && drop.battle / 100 < 4) {
                         battle.innerText = 'end';
                         if (drop.battle > 300) battle.innerText += drop.battle - 300;
                     } else if (drop.battle / 100 >= 4 && drop.battle / 100 < 5) {
-                        battle.innerText = 'opt';
+                        battle.innerText = 'opc.';
                     } else if (drop.battle / 100 >= 5 && drop.battle / 100 < 6) {
                         battle.innerText = '';
                     } else {
-                        battle.innerText = (section === 'act4c' ? 'ep' : '') + drop.battle;
+                        battle.innerText = (section === 'act4c' ? 'ep. ' : '') + drop.battle;
                     }
                     tr.append(battle);
                 }
@@ -290,13 +355,19 @@ document.addEventListener('DOMContentLoaded', function() {
                 area.classList.add('area');
                 if (drop.hg)
                     area.innerHTML += '<i class="hg">&nbsp;</i>';
-                area.innerHTML += drop.area === 'a' ? '—' : drop.area;
+                area.appendChild(document.createTextNode(translateArea(drop.area)));
                 let target = document.createElement('td');
                 target.classList.add('target');
-                target.innerHTML += '<i class="' + (drop.source === 'd' ? 'drop' : 'steal') + '">' + (drop.rank ? drop.rank : '&nbsp;') + '</i>';
-                target.innerHTML += drop.target;
-                if (drop.level)
-                    target.innerHTML += '<small>Lv.' + drop.level + '</small>';
+                let sourceIcon = document.createElement('i');
+                sourceIcon.className = drop.source === 'd' ? 'drop' : 'steal';
+                sourceIcon.textContent = drop.rank ? drop.rank : '';
+                target.appendChild(sourceIcon);
+                target.appendChild(document.createTextNode(translateTarget(drop.target)));
+                if (drop.level) {
+                    let level = document.createElement('small');
+                    level.textContent = 'Niv. ' + drop.level;
+                    target.appendChild(level);
+                }
                 let loot = document.createElement('td');
                 loot.classList.add('loot');
                 let item = itemList.find((row) => row.id === drop.id);
