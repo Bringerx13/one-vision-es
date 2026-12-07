@@ -2,105 +2,19 @@
 function listObtains (itemId) {
     let obtainElement = document.createElement('div');
     let obtain = obtains.find((row) => row['id'] === itemId);
-    let obtainWays = obtain.obtained.split(' | ');
-    obtainWays.forEach((obt) => {
-        if ( obt.indexOf('Obtained ') >= 0 ) {
-            obt = obt.replace('Obtained ','');
-            let locations = obt.split(', ');
-            let infoGet = document.createElement('ul');
-            infoGet.classList.add('get');
-            infoGet.innerHTML = '<b>Received</b>';
-            locations.forEach( (obt) => {
-                let get = document.createElement('li');
-                get.innerText = obt;
-                infoGet.appendChild(get);
-            });
-            obtainElement.appendChild(infoGet);
-        }
-        if (obt.indexOf('Buy in ') >= 0) {
-            obt = obt.replace('Buy in ','');
-            let locations = obt.split(', ');
-            let infoBuy = document.createElement('ul');
-            infoBuy.classList.add('buy');
-            infoBuy.innerHTML = '<b>Buy in</b>';
-            locations.forEach( (obt) => {
-                let buy = document.createElement('li');
-                buy.innerText = obt;
-                infoBuy.appendChild(buy);
-            });
-            obtainElement.appendChild(infoBuy);
-        }
-        if (obt.indexOf('Dropped by ') >= 0) {
-            obt = obt.replace('Dropped by ','');
-            let locations = obt.split(', ');
-            let infoDrop = document.createElement('ul');
-            infoDrop.classList.add('drop');
-            infoDrop.innerHTML = '<b>Dropped by</b>';
-            locations.forEach( (obt) => {
-                let drop = document.createElement('li');
-                drop.innerText = obt;
-                infoDrop.appendChild(drop);
-            });
-            obtainElement.appendChild(infoDrop);
-        }
-        if (obt.indexOf('Stolen from ') >= 0) {
-            obt = obt.replace('Stolen from ','');
-            let locations = obt.split(', ');
-            let infoSteal = document.createElement('ul');
-            infoSteal.classList.add('steal');
-            infoSteal.innerHTML = '<b>Stolen from</b>';
-            locations.forEach( (obt) => {
-                let steal = document.createElement('li');
-                steal.innerText = obt;
-                infoSteal.appendChild(steal);
-            });
-            obtainElement.appendChild(infoSteal);
-        }
-        if (obt.indexOf('Craft with ') >= 0) {
-            obt = obt.replace('Craft with ','');
-            let infoCraft = document.createElement('ul');
-            infoCraft.classList.add('craft');
-            infoCraft.innerHTML = '<b>Craft with <span class="green">' + obt + '</span></b>';
-            let ingredients = [];
-            let ingNum = 0;
-            for (let i = 1; i <= 4; i++) {
-                if ( obtain['ing' + i] ) {
-                    if ( i > 1 && obtain['ing' + (i - 1)] === obtain['ing' + i] ) {
-                        ingredients[ingNum - 1]['amt']++;
-                    } else {
-                        ingredients.push({
-                            'id': obtain['ing' + i],
-                            'amt': 1
-                        });
-                        ingNum++;
-                    }
-                }
-            }
-            ingredients.forEach( (ing) => {
-                let ingredient = obtains.find((row) => row['id'] === ing.id);
-                let craft = document.createElement('li');
-                craft.innerHTML = '<span>' + ingredient.name + '</span><b>x' + ing.amt + '</b>';
-                infoCraft.appendChild(craft);
-            });
-            obtainElement.appendChild(infoCraft);
-        }
-        if (obt.indexOf('Auctioned from ') >= 0) {
-            obt = obt.replace('Auctioned from ','');
-            let locations = obt.split(', ');
-            let infoAuction = document.createElement('ul');
-            infoAuction.classList.add('auction');
-            infoAuction.innerHTML = '<b>Auctioned from</b>';
-            locations.forEach( (obt) => {
-                let auction = document.createElement('li');
-                auction.innerText = obt;
-                infoAuction.appendChild(auction);
-            });
-            obtainElement.appendChild(infoAuction);
-        }
+    if (!obtain || !obtain.obtained) return '';
+    let obtainWays = obtain.obtained.split(' | ').map((way) => way.trim()).filter(Boolean);
+    if (!obtainWays.length) return '';
+    let infoList = document.createElement('ul');
+    infoList.classList.add('obtained');
+    obtainWays.forEach((way) => {
+        let entry = document.createElement('li');
+        entry.textContent = way;
+        infoList.appendChild(entry);
     });
+    obtainElement.appendChild(infoList);
     return obtainElement.innerHTML;
 }
-
 function unmaskBits (integer) {
 
     let unmaskedBits = [0,0,0,0,0,0,0,0];
@@ -185,20 +99,20 @@ function getEffectText (ability, effectSet) {
                 `</span>`;
             if ( ability.typ >= 22 && ability.typ <= 43 && ability[scaling] <= 17 ) effectText += ' +W.Skill';
         } else {
-            effectText += 'Damage ';
+            effectText += 'Daño ';
         }
         if ( ability[formula] === 0 && ability.eff1form === 16 )
-            effectText += 'for User\'s MaxHP - CurrentHP if Above 50%, or CurrentHP if Below';
+            effectText += 'según la diferencia entre PS máximos y actuales si supera el 50 %, o según los PS actuales si no';
         else if (ability[formula] === 0)
-            effectText += 'for the Amount of Main';
+            effectText += 'por la cantidad del efecto principal';
         else if (ability[formula] === 1)
-            effectText += 'for the Amount of Previous';
+            effectText += 'por la cantidad del efecto anterior';
         else if (ability[formula] === 9)
-            effectText += 'for ' + ability[power] + '% of Max HP';
+            effectText += 'por ' + ability[power] + '% de los PS máximos';
         else if (ability[formula] === 10)
-            effectText += 'for ' + ability[power] + '% of Current HP';
+            effectText += 'por ' + ability[power] + '% de los PS actuales';
         else if (ability[formula] === 16)
-            effectText += 'for MaxHP - CurrentHP';
+            effectText += 'por la diferencia entre los PS máximos y actuales';
         else if (ability[power] > 0)
             effectText += ' +' + ability[power];
     } else if (ability[effect1] === 2) {
@@ -209,15 +123,15 @@ function getEffectText (ability, effectSet) {
                 healingScaling[ability[scaling]].name + (ability[power] > 0 ? ' +' + ability[power] : '') +
                 `</span>`;
         else {
-            effectText += 'Heal ';
+            effectText += 'Restaurar ';
             if ( ability[formula] === 9 || ability[formula] === 14 )
-                effectText += 'for ' + ability[power] + '% of Max';
+                effectText += 'por ' + ability[power] + '% of Max';
             else if (ability[formula] === 10)
-                effectText += 'for ' + ability[power] + '% of Current';
+                effectText += 'por ' + ability[power] + '% of Current';
             else if (ability[formula] === 0)
-                effectText += 'for the Amount of Main';
+                effectText += 'por la cantidad del efecto principal';
             else if (ability[formula] === 1)
-                effectText += 'for the Amount of Previous';
+                effectText += 'por la cantidad del efecto anterior';
             else
                 effectText += ability[power];
         }
@@ -231,25 +145,25 @@ function getEffectText (ability, effectSet) {
                 `</span>`;
             if ( ability.typ >= 22 && ability.typ <= 43 && ability.scaling <= 17 ) effectText += ' +W.Skill';
         } else {
-            effectText += 'Damage';
+            effectText += 'Daño';
         }
-        effectText += ' to MP ';
+        effectText += ' a PM ';
         if (ability[formula] === 5)
-            effectText += 'for ' + ability[power] + ' - ' + ability[power] * 1.5;
+            effectText += 'por ' + ability[power] + ' - ' + ability[power] * 1.5;
         else if ( ability[formula] === 17 || ability[formula] === 18 )
-            effectText += 'for ' + ability[power] + '% of Current';
+            effectText += 'por ' + ability[power] + '% of Current';
         else if (ability[formula] === 16)
             effectText += 'for 100% of Max';
         else if (ability[power] > 0)
-            effectText += 'for ' + ability[power];
+            effectText += 'por ' + ability[power];
     } else if (ability[effect1] === 5) {
-        effectText += 'Charge MP ';
+        effectText += 'Cargar PM ';
         if (ability[formula] === 21 )
-            effectText += 'for ' + ability[power] + '% of Max';
+            effectText += 'por ' + ability[power] + '% of Max';
         else if (ability[formula] === 0)
-            effectText += 'for the Amount of Main';
+            effectText += 'por la cantidad del efecto principal';
         else if (ability[formula] === 1)
-            effectText += 'for the Amount of Previous';
+            effectText += 'por la cantidad del efecto anterior';
         else
             effectText += ability[power];
     } else if (ability[effect1] === 8) {
@@ -262,11 +176,11 @@ function getEffectText (ability, effectSet) {
                 `</span>`;
             if ( ability.typ >= 22 && ability.typ <= 43 && ability.scaling <= 17 ) effectText += ' +W.Skill';
         } else {
-            effectText += 'Damage';
+            effectText += 'Daño';
         }
-        effectText += ' to TP ';
+        effectText += ' a PT ';
         if (ability[formula] === 23)
-            effectText += 'for ' + ability[power] + '% of Current';
+            effectText += 'por ' + ability[power] + '% of Current';
         else if (ability[formula] === 16)
             effectText += 'for 100% of Max';
         else if (ability[formula] === 5)
@@ -274,40 +188,40 @@ function getEffectText (ability, effectSet) {
         else
             effectText += ability[power];
     } else if (ability[effect1] === 9) {
-        effectText += 'Charge TP ';
+        effectText += 'Cargar PT ';
         if (ability[formula] === 9)
-            effectText += 'for ' + ability[power] + '% of Max HP';
+            effectText += 'por ' + ability[power] + '% de los PS máximos';
         if (ability[formula] === 10)
-            effectText += 'for ' + ability[power] + '% of Current HP';
+            effectText += 'por ' + ability[power] + '% de los PS actuales';
         if (ability[formula] === 23)
-            effectText += 'for ' + ability[power] + '% of Current TP';
+            effectText += 'por ' + ability[power] + '% of Current TP';
         else if (ability[formula] === 0)
-            effectText += 'for the Amount of Main';
+            effectText += 'por la cantidad del efecto principal';
         else if (ability[formula] === 1)
-            effectText += 'for the Amount of Previous';
+            effectText += 'por la cantidad del efecto anterior';
         else
             effectText += ability[power];
     } else if (ability[effect1] === 12) {
-        effectText += 'Delay RT by ';
+        effectText += 'Aumentar TE en ';
         if (ability[formula] === 5)
             effectText += ability[power] + ' - ' + ability[power] * 1.5;
         else effectText += ability[power];
     } else if (ability[effect1] === 18) {
         let duration = '';
         if (ability[formula] === 6)
-            duration = ' for ' + ability[power] + ' Turns';
+            duration = ' for ' + ability[power] + ' turnos';
         else if (ability[formula] === 8)
-            duration = ' for ' + ability[power] * 10 + ' RT';
+            duration = ' for ' + ability[power] * 10 + ' TE';
         effectText += '<span data-tooltip="status-18-' + ability[effect2] + '">'
             + statusEffects[18][ability[effect2]].name + '</span>' + duration;
     } else if (ability[effect1] === 19) {
-        effectText += 'Remove ' +  '<span data-tooltip="status-18-' + ability[effect2] + '">'
+        effectText += 'Eliminar ' +  '<span data-tooltip="status-18-' + ability[effect2] + '">'
             + statusEffects[18][ability[effect2]].name + '</span>';
     } else if (ability[effect1] === 20) {
-        effectText += 'Ready ' +  '<span data-tooltip="status-20-' + ability[effect2] + '">'
+        effectText += 'Preparar ' +  '<span data-tooltip="status-20-' + ability[effect2] + '">'
             + statusEffects[20][ability[effect2]].name + '</span>';
     } else if (ability[effect1] === 65) {
-        effectText += 'Raise ' + baseStats[ability[effect2]].name + ' Permanently by ' + ability[power] / 10 + ' points';
+        effectText += 'Aumentar ' + baseStats[ability[effect2]].name + ' permanentemente en ' + ability[power] / 10 + ' puntos';
     } else {
         effectText += statusEffects[ability[effect1]].name;
     }
@@ -315,7 +229,7 @@ function getEffectText (ability, effectSet) {
     let restrictText = '';
     if ( ability[self] || ability[target] ) {
         if (ability[self])
-            restrictText = 'Self';
+            restrictText = 'Usuario';
         else if (ability[target] === 22 && ability[effect1] === 35)
             restrictText = 'Clones';
         else
@@ -341,9 +255,9 @@ function getEffectText (ability, effectSet) {
         accuracyText = '—';
     }
     if ([1,3,4].includes(ability[hit1])) {
-        accuracyText += ' if Main Hits';
+        accuracyText += ' si impacta el efecto principal';
     } else if (ability[hit1] === 5) {
-        accuracyText += ' if Previous Hits';
+        accuracyText += ' si impacta el efecto anterior';
     }
 
     let damageProps = [];
