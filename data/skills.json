@@ -945,7 +945,7 @@
         "ss63": 255,
         "npconly": 0,
         "learnable": 19,
-        "notes": "Gains half of Rank EXP if the attack was avoided or parried"
+        "notes": "Obtiene la mitad de EXP de rango si el ataque se esquiva o se para."
     },
     {
         "id": 2,
@@ -2288,7 +2288,7 @@
         "ss63": 1,
         "npconly": 0,
         "learnable": 50,
-        "notes": "If a matching Instill skill is equipped, it will also reduce Final Damage of incoming hits from the element it protects against by 4% per Rank of this skill"
+        "notes": "Si se equipa una habilidad de Imbuir del mismo elemento, también reduce el daño final de los golpes recibidos de ese elemento un 4 % por cada rango de esta habilidad."
     },
     {
         "id": 32,
@@ -3631,7 +3631,7 @@
         "ss63": 9,
         "npconly": 0,
         "learnable": 41,
-        "notes": "Gains Rank EXP on getting hit or parrying the attack, zero if it was avoided"
+        "notes": "Obtiene EXP de rango al recibir un golpe o parar el ataque; no obtiene EXP si se esquiva."
     },
     {
         "id": 40,
@@ -3789,7 +3789,7 @@
         "ss63": 12,
         "npconly": 0,
         "learnable": 30,
-        "notes": "Gains Rank EXP if the attack was successful or parried, zero if it was avoided"
+        "notes": "Obtiene EXP de rango si el ataque acierta o se para; no obtiene EXP si se esquiva."
     },
     {
         "id": 80,
@@ -4184,7 +4184,7 @@
         "ss63": 255,
         "npconly": 0,
         "learnable": 0,
-        "notes": "Tier V is only available by using Broaden Force while having Tier IV equipped"
+        "notes": "El nivel V solo está disponible al usar Fuerza expansiva mientras se tiene equipado el nivel IV."
     },
     {
         "id": 87,
@@ -4500,7 +4500,7 @@
         "ss63": 3,
         "npconly": 0,
         "learnable": 49,
-        "notes": "It is only possible to knock back units in the same size category or smaller"
+        "notes": "Solo se pueden empujar unidades de la misma categoría de tamaño o de una inferior."
     },
     {
         "id": 93,
@@ -5369,7 +5369,7 @@
         "ss63": 8,
         "npconly": 0,
         "learnable": 37,
-        "notes": "This skill reduces the amount of spent MP, the original amount is still needed to cast the spell"
+        "notes": "Esta habilidad reduce la cantidad de PM consumida, pero sigue siendo necesario disponer de la cantidad original para lanzar el hechizo."
     },
     {
         "id": 163,
@@ -17535,7 +17535,7 @@
         "ss63": 5,
         "npconly": 0,
         "learnable": 34,
-        "notes": "Mages can use this skill to show the trajectory of their innate ranged attack, projectile spells will mostly match it"
+        "notes": "Los magos pueden usar esta habilidad para mostrar la trayectoria de su ataque a distancia innato; la trayectoria de los hechizos de proyectil suele coincidir con ella."
     },
     {
         "id": 219,
