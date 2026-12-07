@@ -99,7 +99,7 @@ document.addEventListener('DOMContentLoaded', function() {
                             let bold = document.createElement('b');
                                 bold.textContent = ability.name;
                             let span = document.createElement('span');
-                                span.textContent = 'Teaches ';
+                                span.textContent = 'Enseña ';
                                 span.appendChild(bold);
                             effect.appendChild(schoolImg);
                             effect.appendChild(span);
@@ -108,7 +108,7 @@ document.addEventListener('DOMContentLoaded', function() {
                         }
                     } else {
                         if ( item.typ === 35 ) {
-                            effect.textContent = 'Mark of ';
+                            effect.textContent = 'Marca de ';
                             let bold = document.createElement('b');
                                 bold.textContent = job.name;
                             effect.appendChild(bold);
@@ -166,25 +166,25 @@ document.addEventListener('DOMContentLoaded', function() {
             let job = jobs.find((row) => row['mark'] === item.id);
             if ( item.price === 50 ) {
                 infoTypeIcon.classList.add('mark-basic');
-                infoType.textContent = 'Basic Classmarks';
+                infoType.textContent = 'Marcas de clase básicas';
             }
             else if ( item.price === 100 ) {
                 if (job.mark >= 1424 && job.mark <= 1431) {
                     infoTypeIcon.classList.add('mark-advanced');
-                    infoType.textContent = 'Advanced Classmarks';
+                    infoType.textContent = 'Marcas de clase avanzadas';
                 }
                 else if (job.mark >= 1437 && job.mark <= 1444) {
                     infoTypeIcon.classList.add('mark-monster');
-                    infoType.textContent = 'Monster Classmarks';
+                    infoType.textContent = 'Marcas de clase de monstruo';
                 }
                 else {
                     infoTypeIcon.classList.add('mark-demi');
-                    infoType.textContent = 'Demihuman Classmarks';
+                    infoType.textContent = 'Marcas de clase semihumanoides';
                 }
             }
             else {
                 infoTypeIcon.classList.add('mark-special');
-                infoType.textContent = 'Special Classmarks';
+                infoType.textContent = 'Marcas de clase especiales';
             }
         } else {
             infoTypeIcon.classList.value = '';
@@ -194,9 +194,9 @@ document.addEventListener('DOMContentLoaded', function() {
         if (item.typ === 32 && item.effect) {
             infoFalch.parentNode.classList.remove('hidden');
             if (item.alch === 2)
-                infoFalch.innerHTML = 'Field Alchemy II';
+                infoFalch.innerHTML = 'Alquimia de campo II';
             else if (item.alch === 1)
-                infoFalch.innerHTML = 'Field Alchemy I';
+                infoFalch.innerHTML = 'Alquimia de campo I';
             else
                 infoFalch.innerHTML = '—';
         } else
@@ -209,7 +209,7 @@ document.addEventListener('DOMContentLoaded', function() {
             reagentFor.forEach( (el, index) => {
                 if (index > 0)
                     reagentAbilities.innerHTML = '<br>';
-                reagentAbilities.innerHTML += el.name + '<br>' + '<b>Needs: <b>' + el.reagamt + '</b></b>';
+                reagentAbilities.innerHTML += el.name + '<br>' + '<b>Necesita: <b>' + el.reagamt + '</b></b>';
             });
             infoReagent.classList.remove('hidden');
         } else
@@ -421,7 +421,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 infoClassList = jobs.filter((rows) => (inSkillsets.includes(rows['sklset']) && (rows['id'] < 27 || rows['id'] > 42 || [37,38,39].includes(rows['id']))));
             }
             if ( infoClassList.length === 0 )
-                infoClass.innerHTML = '<li>None</li>';
+                infoClass.innerHTML = '<li>Ninguna</li>';
             else if ( infoClassList.length < jobs.length ) {
                 infoClass.innerHTML = '';
                 infoClassList.forEach( (el, i) => {
@@ -429,7 +429,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     if ( infoClassList[i + 1] && infoClassList[i + 1].typ !== infoClassList[i].typ )
                         infoClass.innerHTML += '<li class="spacer"></li>';
                 });
-            } else infoClass.innerHTML = '<li>All</li>';
+            } else infoClass.innerHTML = '<li>Todas</li>';
             infoClass.closest('.class').classList.remove('hidden');
         } else infoClass.closest('.class').classList.add('hidden');
 
