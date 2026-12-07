@@ -1,19 +1,6 @@
 
 document.addEventListener('DOMContentLoaded', function() {
 
-    // Añade Inicio como primera opción del menú de categorías.
-    const homeNavigation = document.querySelector('.ov-navigation');
-    const navigationList = homeNavigation && homeNavigation.querySelector('.accordion-content > ul');
-    if (navigationList && !navigationList.querySelector('.ov-home-link')) {
-        const homeItem = document.createElement('li');
-        homeItem.className = 'ov-home-link';
-        homeItem.innerHTML = '<a href="index.html" aria-label="Volver a la página de inicio"><svg class="ov-home-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 10.5 12 3l9 7.5"></path><path d="M5.5 9.5V21h13V9.5"></path><path d="M9.5 21v-7h5v7"></path></svg>Inicio</a>';
-
-        const separator = document.createElement('hr');
-        navigationList.prepend(separator);
-        navigationList.prepend(homeItem);
-    }
-
     let obtains = [];
 
     const panelClose = document.querySelector('#panelClose');
