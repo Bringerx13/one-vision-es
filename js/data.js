@@ -752,7 +752,7 @@ const statusEffects = {
         },
         '9': {
             'name': 'Aturdimiento',
-            'effect': 'Las acciones que no sean habilidades activas fallan el 50 % de las veces.<br>Reduce la evasión de ataques y de hechizos de proyectil en ' + Math.abs(accuracyScaling[1].defender.stn) + '%<p><small><i>Disables Counterhit, Mind\'s Eye and Preempt</i></small></p>'
+            'effect': 'Las acciones que no sean habilidades activas fallan el 50 % de las veces.<br>Reduce la evasión de ataques y de hechizos de proyectil en ' + Math.abs(accuracyScaling[1].defender.stn) + '%<p><small><i>Desactiva Contraataque, Ojo de la mente y Anticipación.</i></small></p>'
         },
         '10': {
             'name': 'Silencio',
@@ -774,7 +774,7 @@ const statusEffects = {
         },
         '14': {
             'name': 'PARO',
-            'effect': 'RT counter is stopped for the unit, preventing its turn from coming<p><small><i>Overwrites Bind and Shackle</i></small></p><p><small><i>The unit can still react with Counterhit, Mind\'s Eye and Preempt</i></small></p>'
+            'effect': 'El contador de TE de la unidad se detiene e impide que llegue su turno.<p><small><i>Sobrescribe Inmóvil y Atado.</i></small></p><p><small><i>La unidad aún puede reaccionar con Contraataque, Ojo de la mente y Anticipación.</i></small></p>'
         },
         '15': {
             'name': 'Veneno',
@@ -802,7 +802,7 @@ const statusEffects = {
         },
         '21': {
             'name': 'Maldición',
-            'effect': 'Reduces Max HP/MP by 20% and temporarily lowers Luck to lowest value<p><small><i>Disables Counterhit, Mind\'s Eye and Preempt</i></small></p>'
+            'effect': 'Reduce los PS y PM máximos en un 20 % y baja temporalmente la Suerte al valor mínimo.<p><small><i>Desactiva Contraataque, Ojo de la mente y Anticipación.</i></small></p>'
         },
         '22': {
             'name': 'Aterrorizar',
@@ -810,11 +810,11 @@ const statusEffects = {
         },
         '23': {
             'name': 'Acelerar',
-            'effect': 'Quickens the unit\'s RT counter by 50%'
+            'effect': 'Acelera el contador de TE de la unidad en un 50 %.'
         },
         '24': {
             'name': 'Ralentizar',
-            'effect': 'Slows the unit\'s RT counter by 50%'
+            'effect': 'Ralentiza el contador de TE de la unidad en un 50 %.'
         },
         '25': {
             'name': '—'
@@ -852,17 +852,17 @@ const statusEffects = {
         },
         '34': {
             'name': 'Aura de dolor',
-            'effect': 'Reduce la resistencia al daño en ' + Math.abs(damageScaling[1].defender.pnra) + '% and reflects a part of damage received to the attacker',
+            'effect': 'Reduce la resistencia al daño en ' + Math.abs(damageScaling[1].defender.pnra) + '% y refleja parte del daño recibido al atacante',
             'sharedEffect': 'Reduce la resistencia al daño en ' + Math.abs(damageScaling[1].defender.pnra) + '%',
             'bonus': 'pnra'
         },
         '35': {
             'name': 'Anular',
-            'effect': 'The unit ignores one non-spell effect, regardless if it\'s harmful or not<p><small><i>Abilities from Magic, Necromancy and Art of War command sets count as spells</i></small></p>'
+            'effect': 'La unidad ignora un efecto que no sea un hechizo, tanto si es beneficioso como perjudicial.<p><small><i>Las habilidades de los conjuntos de comandos Magia, Nigromancia y Arte de Guerra cuentan como hechizos.</i></small></p>'
         },
         '36': {
             'name': 'Repeler',
-            'effect': 'The unit ignores one spell effect, regardless if it\'s harmful or not<p><small><i>Abilities from Magic, Necromancy and Art of War command sets count as spells</i></small></p>'
+            'effect': 'La unidad ignora un efecto de hechizo, tanto si es beneficioso como perjudicial.<p><small><i>Las habilidades de los conjuntos de comandos Magia, Nigromancia y Arte de Guerra cuentan como hechizos.</i></small></p>'
         },
         '37': {
             'name': 'Santificar',
@@ -898,11 +898,11 @@ const statusEffects = {
         },
         '43': {
             'name': 'Curación',
-            'effect': 'Aumenta la cantidad de curación de los hechizos en ' + Math.abs(healingScaling[1].attacker.healcr) + '%<p><small><i>Only works on healing that isn\'t a percentage or fixed amount</i></small></p>'
+            'effect': 'Aumenta la cantidad de curación de los hechizos en ' + Math.abs(healingScaling[1].attacker.healcr) + '%<p><small><i>Solo funciona con curaciones que no sean porcentuales ni de cantidad fija.</i></small></p>'
         },
         '44': {
             'name': 'Curación corrupta',
-            'effect': 'Reduce la cantidad de curación de los hechizos en ' + Math.abs(healingScaling[1].attacker.spoilh) + '%<p><small><i>Only works on healing that isn\'t a percentage or fixed amount</i></small></p>'
+            'effect': 'Reduce la cantidad de curación de los hechizos en ' + Math.abs(healingScaling[1].attacker.spoilh) + '%<p><small><i>Solo funciona con curaciones que no sean porcentuales ni de cantidad fija.</i></small></p>'
         },
         '45': {
             'name': 'Fortificar',
@@ -1112,7 +1112,7 @@ const statusEffects = {
         },
         '6': {
             'name': 'Disparo doble',
-            'effect': 'Next Ranged attack hits twice<p><small><i>You can\'t attack past the designated weapon range with this ability</i></small></p><p><small><i>Both attacks cost RT</i></small></p><p><small><i>Does not work on Fusils or Lobber</i></small></p>'
+            'effect': 'El próximo ataque a distancia golpeará dos veces.<p><small><i>Esta habilidad no permite atacar más allá del alcance indicado del arma.</i></small></p><p><small><i>Ambos golpes consumen TE.</i></small></p><p><small><i>No funciona con fusiles ni armas arrojadizas.</i></small></p>'
         },
         '7': {
             'name': 'Conservar TE',
@@ -1124,7 +1124,7 @@ const statusEffects = {
         },
         '9': {
             'name': 'Bendición maternal',
-            'effect': 'Next Divine spell heals for twice the amount<p><small><i>If the spell doesn\'t heal, the effect is wasted</i></small></p><p><small><i>Percentage healing isn\'t affected</i></small></p>'
+            'effect': 'El próximo hechizo divino restaurará el doble de PS.<p><small><i>Si el hechizo no restaura PS, el efecto se desperdicia.</i></small></p><p><small><i>Las curaciones porcentuales no se ven afectadas.</i></small></p>'
         },
         '10': {
             'name': 'Conservar PM',
@@ -1136,7 +1136,7 @@ const statusEffects = {
         },
         '12': {
             'name': 'Fuerza guardiana',
-            'effect': 'Redirects 50% of damage taken by allies within 2 tiles to the user\'s HP until next turn'
+            'effect': 'Redirige a los PS del usuario el 50 % del daño recibido por los aliados situados a 2 casillas o menos, hasta el siguiente turno.'
         },
         '13': {
             'name': 'Impacto aterrador',
@@ -1148,7 +1148,7 @@ const statusEffects = {
         },
         '15': {
             'name': 'Adrenalina',
-            'effect': 'Next Melee attack is delivered as if the user\'s STR is 50% higher'
+            'effect': 'El próximo ataque cuerpo a cuerpo se ejecutará como si la FUER fuera un 50 % mayor.'
         },
         '16': {
             'name': 'Escudo humano',
@@ -1156,7 +1156,7 @@ const statusEffects = {
         },
         '17': {
             'name': 'Espíritu de la espada',
-            'effect': 'Next Katana attack is delivered as if the weapon\'s ATK score is 25% higher'
+            'effect': 'El próximo ataque con katana se ejecutará como si el ATK del arma fuera un 25 % mayor.'
         },
         '18': {
             'name': 'Ojo de la mente',
@@ -1250,7 +1250,7 @@ const statusEffects = {
         },
         '39': {
             'name': 'Nudo gordiano',
-            'effect': 'Damage taken is reduced by 90% until next turn and added to the user\'s TP reserves<br>Disables Counterhit',
+            'effect': 'El daño recibido se reduce en un 90 % hasta el siguiente turno y se añade a las reservas de PT del usuario.<br>Disables Counterhit',
             'sharedEffect': 'El daño recibido se reduce en un 90 % hasta el siguiente turno.'
         },
         '40': {
@@ -1288,11 +1288,11 @@ const statusEffects = {
         },
         '48': {
             'name': 'Apóstata',
-            'effect': 'The unit ignores all spell effects until next turn, regardless if they\'re harmful or not<p><small><i>Abilities from Magic, Necromancy and Art of War command sets count as spells</i></small></p>'
+            'effect': 'La unidad ignora todos los efectos de hechizo hasta el siguiente turno, tanto si son beneficiosos como perjudiciales.<p><small><i>Las habilidades de los conjuntos de comandos Magia, Nigromancia y Arte de Guerra cuentan como hechizos.</i></small></p>'
         },
         '49': {
             'name': 'Torre de marfil',
-            'effect': 'The unit ignores all non-spell effects until next turn, regardless if they\'re harmful or not<p><small><i>Abilities from Magic, Necromancy and Art of War command sets count as spells</i></small></p>'
+            'effect': 'La unidad ignora todos los efectos que no sean hechizos hasta el siguiente turno, tanto si son beneficiosos como perjudiciales.<p><small><i>Las habilidades de los conjuntos de comandos Magia, Nigromancia y Arte de Guerra cuentan como hechizos.</i></small></p>'
         }
     },
     '21': {
