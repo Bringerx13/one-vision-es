@@ -1818,45 +1818,16 @@ ol {
   100%  {transform:rotate(360deg);}
 }
 
-/* Acceso directo a la portada, siempre visible junto al menú flotante. */
-.ov-navigation .ov-home-button {
-  background-color: #25282C;
-  color: @text-light;
-  position: fixed;
-  left: e('max(47px, 50% - 433px)');
-  bottom: 5px;
-  z-index: 1000;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 6px;
-  min-width: 84px;
-  height: 38px;
-  padding: 0 12px;
-  border-radius: 500px;
-  box-shadow: 0 1px 3px @background-dark;
-  outline: 2px solid #DABA40;
-  outline-offset: -3px;
-  font-size: 16px;
-  font-weight: bold;
-  white-space: nowrap;
 
-  svg {
-    width: 16px;
-    height: 16px;
-    fill: none;
-    stroke: currentColor;
-    stroke-width: 2;
-    stroke-linecap: round;
-    stroke-linejoin: round;
-  }
-
-  &:hover {
-    color: @color-orange;
-  }
-
-  &:focus-visible {
-    outline: 2px solid #fff;
-    outline-offset: 2px;
-  }
+/* Icono del acceso a Inicio dentro del menú desplegable. */
+.ov-navigation .accordion-content > ul > li.ov-home-link > a .ov-home-icon {
+  width: 20px;
+  height: 20px;
+  margin-right: 4px;
+  vertical-align: bottom;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
