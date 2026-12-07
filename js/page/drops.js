@@ -107,8 +107,8 @@ document.addEventListener('DOMContentLoaded', function() {
             obtainWays.forEach( (obt) => {
 
                 let source = '';
-                if ((/Dropped by .* in /).test(obt) || obt.includes('Stolen from ')) {
-                    if ((/Dropped by .* in /).test(obt))
+                if ((/Dropped by .* in /).test(obt) || obt.includes('Stolen from ') || (/^Dropped by .+ Temple of /).test(obt)) {
+                    if (obt.startsWith('Dropped by '))
                         source = 'd';
                     else if (obt.includes('Stolen from '))
                         source = 's';
@@ -118,13 +118,23 @@ document.addEventListener('DOMContentLoaded', function() {
                     let locations = obt.split(', ');
                     locations.forEach( (loc) => {
                         let location = {};
+                        let separator = loc.indexOf(' in ');
+                        let targetName = '';
+                        let area = '';
+                        if (separator >= 0) {
+                            targetName = loc.slice(0, separator);
+                            area = loc.slice(separator + 4);
+                        } else {
+                            let templeSeparator = loc.indexOf(' Temple of ');
+                            if (templeSeparator < 0) return;
+                            targetName = loc.slice(0, templeSeparator);
+                            area = loc.slice(templeSeparator + 1);
+                        }
 
                         location.id = item.id;
                         location.item = item.name;
-                        location.target = loc.split(' in ', 2)[0];
+                        location.target = targetName;
                         location.source = source;
-
-                        let area = loc.split(' in ', 2)[1];
                         if (area && ((area.startsWith('Chapter') && !area.includes('Phorampa'))
                             || (area.startsWith('CODA') && !area.includes('Palace of the Dead'))
                             || area.includes('main campaign'))) {
