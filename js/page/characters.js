@@ -203,9 +203,9 @@ document.addEventListener('DOMContentLoaded', function() {
                  else
                     infoRecruited.innerHTML = '<li>Capítulo ' + item.chapter + '</li>';
             } else if (item.chapter !== '0') {
-                if (recruitChapters[0] !== '0') infoRecruited.innerHTML += '<li>Capítulo ' + recruitChapters[0] + ' Law</li>';
+                if (recruitChapters[0] !== '0') infoRecruited.innerHTML += '<li>Capítulo ' + recruitChapters[0] + ' Legal</li>';
                 if (recruitChapters[1] !== '0' && recruitChapters[1] !== '2') infoRecruited.innerHTML += '<li>Capítulo ' + recruitChapters[1] + ' Neutral</li>';
-                if (recruitChapters[2] !== '0') infoRecruited.innerHTML += '<li>Capítulo ' + recruitChapters[2] + ' Chaos</li>';
+                if (recruitChapters[2] !== '0') infoRecruited.innerHTML += '<li>Capítulo ' + recruitChapters[2] + ' Caos</li>';
             } else {
                 infoRecruited.innerHTML = '<li>—</li>';
             }
