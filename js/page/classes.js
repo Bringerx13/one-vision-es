@@ -122,7 +122,7 @@ document.addEventListener('DOMContentLoaded', function() {
                             + (item.shield ? item.shield : '—');
                     }
                 let magic = document.createElement('td');
-                    magic.textContent = item.magic !== '-' ? item.magic : '—';
+                    magic.textContent = item.magic !== '-' ? ({'Basic':'Básico','Adept':'Adepto','Master':'Maestro'}[item.magic] || item.magic) : '—';
                 tr.append(type, name, move, jump, rt, armor, magic);
             itemList.appendChild(tr);
 
@@ -179,7 +179,7 @@ document.addEventListener('DOMContentLoaded', function() {
         else if (item.magic === 'Adept')
             infoSpellReq.innerHTML = '+2';
         else if (item.magic === 'Master')
-            infoSpellReq.innerHTML = '<small>Default</small>';
+            infoSpellReq.innerHTML = '<small>Predeterminado</small>';
         else
             infoSpellReq.innerHTML = '—';
 
@@ -224,81 +224,81 @@ document.addEventListener('DOMContentLoaded', function() {
         if (equipMelee.length > 0) {
             infoEquipMelee.innerHTML = '';
             if (item.id === 65 && equipMelee.find((row) => row['id'] === 1))
-                infoEquipMelee.innerHTML += '<li><b>Fists </b><small>(basic/special only)</small></li>';
+                infoEquipMelee.innerHTML += '<li><b>Puños </b><small>(solo clases básicas/especiales)</small></li>';
             else if (equipMelee.find((row) => row['id'] === 1))
-                infoEquipMelee.innerHTML += '<li><b>Fists</b></li>';
+                infoEquipMelee.innerHTML += '<li><b>Puños</b></li>';
             if (equipMelee.find((row) => row['id'] === 28))
-                infoEquipMelee.innerHTML += '<li><b>Daggers</b></li>';
+                infoEquipMelee.innerHTML += '<li><b>Dagas</b></li>';
             if (equipMelee.find((row) => row['id'] === 53))
-                infoEquipMelee.innerHTML += '<li><b>1H Swords</b></li>';
+                infoEquipMelee.innerHTML += '<li><b>Espadas de 1 mano</b></li>';
             else if (equipMelee.find((row) => row['id'] === 57))
-                infoEquipMelee.innerHTML += '<li><b>1H Swords </b><small>(bastard sword only)</small></li>';
+                infoEquipMelee.innerHTML += '<li><b>Espadas de 1 mano </b><small>(solo espada bastarda)</small></li>';
             if (equipMelee.find((row) => row['id'] === 86))
-                infoEquipMelee.innerHTML += '<li><b>2H Swords</b></li>';
+                infoEquipMelee.innerHTML += '<li><b>Espadas de 2 manos</b></li>';
             else if (equipMelee.find((row) => row['id'] === 395))
-                infoEquipMelee.innerHTML += '<li><b>2H Swords </b><small>(gunblade only)</small></li>';
+                infoEquipMelee.innerHTML += '<li><b>Espadas de 2 manos </b><small>(solo espada pistola)</small></li>';
             if (equipMelee.find((row) => row['id'] === 113) && equipMelee.find((row) => row['id'] === 114))
-                infoEquipMelee.innerHTML += '<li><b>Axes</b></li>';
+                infoEquipMelee.innerHTML += '<li><b>Hachas</b></li>';
             else if (equipMelee.find((row) => row['id'] === 113))
-                infoEquipMelee.innerHTML += '<li><b>1H Axes</b></li>';
+                infoEquipMelee.innerHTML += '<li><b>Hachas de 1 mano</b></li>';
             else if (equipMelee.find((row) => row['id'] === 114))
-                infoEquipMelee.innerHTML += '<li><b>2H Axes</b></li>';
+                infoEquipMelee.innerHTML += '<li><b>Hachas de 2 manos</b></li>';
             if (equipMelee.find((row) => row['id'] === 140) && equipMelee.find((row) => row['id'] === 141))
-                infoEquipMelee.innerHTML += '<li><b>Spears</b></li>';
+                infoEquipMelee.innerHTML += '<li><b>Lanzas</b></li>';
             else if (equipMelee.find((row) => row['id'] === 140))
-                infoEquipMelee.innerHTML += '<li><b>1H Spears</b></li>';
+                infoEquipMelee.innerHTML += '<li><b>Lanzas de 1 mano</b></li>';
             else if (equipMelee.find((row) => row['id'] === 141))
-                infoEquipMelee.innerHTML += '<li><b>2H Spears</b></li>';
+                infoEquipMelee.innerHTML += '<li><b>Lanzas de 2 manos</b></li>';
             if (equipMelee.find((row) => row['id'] === 168) && equipMelee.find((row) => row['id'] === 169))
-                infoEquipMelee.innerHTML += '<li><b>Hammers</b></li>';
+                infoEquipMelee.innerHTML += '<li><b>Martillos</b></li>';
             else if (equipMelee.find((row) => row['id'] === 168))
-                infoEquipMelee.innerHTML += '<li><b>1H Hammers</b></li>';
+                infoEquipMelee.innerHTML += '<li><b>Martillos de 1 mano</b></li>';
             else if (equipMelee.find((row) => row['id'] === 169))
-                infoEquipMelee.innerHTML += '<li><b>2H Hammers</b></li>';
+                infoEquipMelee.innerHTML += '<li><b>Martillos de 2 manos</b></li>';
             if (equipMelee.find((row) => row['id'] === 194))
-                infoEquipMelee.innerHTML += '<li><b>1H Katana</b></li>';
+                infoEquipMelee.innerHTML += '<li><b>Katanas de 1 mano</b></li>';
             if (equipMelee.find((row) => row['id'] === 221))
-                infoEquipMelee.innerHTML += '<li><b>2H Katana</b></li>';
+                infoEquipMelee.innerHTML += '<li><b>Katanas de 2 manos</b></li>';
             if (equipMelee.find((row) => row['id'] === 248))
-                infoEquipMelee.innerHTML += '<li><b>Cudgels</b></li>';
+                infoEquipMelee.innerHTML += '<li><b>Garrotes</b></li>';
             else if (equipMelee.find((row) => row['id'] === 251))
-                infoEquipMelee.innerHTML += '<li><b>Cudgels </b><small>(quarterstaff only)</small></li>';
+                infoEquipMelee.innerHTML += '<li><b>Garrotes </b><small>(solo bastones)</small></li>';
             if (equipMelee.find((row) => row['id'] === 273))
-                infoEquipMelee.innerHTML += '<li><b>Whips</b></li>';
+                infoEquipMelee.innerHTML += '<li><b>Látigos</b></li>';
             if (equipMelee.find((row) => row['id'] === 283))
-                infoEquipMelee.innerHTML += '<li><b>Spellbooks</b></li>';
+                infoEquipMelee.innerHTML += '<li><b>Libros de hechizos</b></li>';
             if (equipMelee.find((row) => row['id'] === 293))
-                infoEquipMelee.innerHTML += '<li><b>Instruments</b></li>';
+                infoEquipMelee.innerHTML += '<li><b>Instrumentos</b></li>';
         } else infoEquipMelee.innerHTML = '<li>—</li>';
 
         if (equipRanged.length > 0) {
             infoEquipRanged.innerHTML = '';
             if (equipRanged.find((row) => row['id'] === 303) && equipRanged.find((row) => row['id'] === 591))
-                infoEquipRanged.innerHTML += '<li><b>Sidearms</b></li>';
+                infoEquipRanged.innerHTML += '<li><b>Armas secundarias</b></li>';
             else if (equipRanged.find((row) => row['id'] === 303))
-                infoEquipRanged.innerHTML += '<li><b>Sidearms </b><small>(blowguns only)</small></li>';
+                infoEquipRanged.innerHTML += '<li><b>Armas secundarias </b><small>(solo cerbatanas)</small></li>';
             else if (equipRanged.find((row) => row['id'] === 591))
-                infoEquipRanged.innerHTML += '<li><b>Sidearms </b><small>(thrown only)</small></li>';
+                infoEquipRanged.innerHTML += '<li><b>Armas secundarias </b><small>(solo arrojadizas)</small></li>';
             if (equipRanged.find((row) => row['id'] === 391 || equipRanged.find((row) => row['id'] === 392))) {
                 infoEquipRanged.innerHTML += '<li><b>' + equipRanged[0].name + '</b></li>';}
             if (equipRanged.find((row) => row['id'] === 314) && equipRanged.find((row) => row['id'] === 313))
-                infoEquipRanged.innerHTML += '<li><b>Bows</b></li>';
+                infoEquipRanged.innerHTML += '<li><b>Arcos</b></li>';
             else if (equipRanged.find((row) => row['id'] === 314))
-                infoEquipRanged.innerHTML += '<li><b>1H Bows</b></li>';
+                infoEquipRanged.innerHTML += '<li><b>Arcos de 1 mano</b></li>';
             else if (equipRanged.find((row) => row['id'] === 313))
-                infoEquipRanged.innerHTML += '<li><b>2H Bows</b></li>';
+                infoEquipRanged.innerHTML += '<li><b>Arcos de 2 manos</b></li>';
             if (equipRanged.find((row) => row['id'] === 341) && equipRanged.find((row) => row['id'] === 340))
-                infoEquipRanged.innerHTML += '<li><b>Crossbows</b></li>';
+                infoEquipRanged.innerHTML += '<li><b>Ballestas</b></li>';
             else if (equipRanged.find((row) => row['id'] === 341))
-                infoEquipRanged.innerHTML += '<li><b>1H Crossbows</b></li>';
+                infoEquipRanged.innerHTML += '<li><b>Ballestas de 1 mano</b></li>';
             else if (equipRanged.find((row) => row['id'] === 340))
-                infoEquipRanged.innerHTML += '<li><b>2H Crossbows</b></li>';
+                infoEquipRanged.innerHTML += '<li><b>Ballestas de 2 manos</b></li>';
             if (equipRanged.find((row) => row['id'] === 367) && equipRanged.find((row) => row['id'] === 369))
-                infoEquipRanged.innerHTML += '<li><b>Fusils</b></li>';
+                infoEquipRanged.innerHTML += '<li><b>Fusiles</b></li>';
             else if (equipRanged.find((row) => row['id'] === 367))
-                infoEquipRanged.innerHTML += '<li><b>1H Fusils</b></li>';
+                infoEquipRanged.innerHTML += '<li><b>Fusiles de 1 mano</b></li>';
             else if (equipRanged.find((row) => row['id'] === 369))
-                infoEquipRanged.innerHTML += '<li><b>2H Fusils</b></li>';
+                infoEquipRanged.innerHTML += '<li><b>Fusiles de 2 manos</b></li>';
             if (equipRanged.find((row) => row['id'] === 607)) {
                 infoEquipRanged.innerHTML += '<li><b>' + equipRanged.find((row) => row['id'] === 607).name + '</b></li>';}
         } else infoEquipRanged.innerHTML = '<li>—</li>';
@@ -306,48 +306,48 @@ document.addEventListener('DOMContentLoaded', function() {
         if (equipShield.length > 0) {
             infoEquipShield.innerHTML = '';
             if (equipShield.find((row) => row['id'] === 398))
-                infoEquipShield.innerHTML += '<li><b>Heavy Shield</b></li>';
+                infoEquipShield.innerHTML += '<li><b>Escudo pesado</b></li>';
             else if (equipShield.find((row) => row['id'] === 411))
                 infoEquipShield.innerHTML += '<li><b>' + equipShield.find((row) => row['id'] === 411).name + '</b></li>';
             if (equipShield.find((row) => row['id'] === 397))
-                infoEquipShield.innerHTML += '<li><b>Light Shield</b></li>';
+                infoEquipShield.innerHTML += '<li><b>Escudo ligero</b></li>';
             if (equipShield.find((row) => row['id'] === 412))
                 infoEquipShield.innerHTML += '<li><b>' + equipShield.find((row) => row['id'] === 412).name + '</b></li>';
             if (equipShield.find((row) => row['id'] === 416))
-                infoEquipShield.innerHTML += '<li><b>Focus Item</b></li>';
+                infoEquipShield.innerHTML += '<li><b>Objeto de enfoque</b></li>';
         } else infoEquipShield.innerHTML = '<li>—</li>';
 
         if (equipArmor.length > 0) {
             infoEquipArmor.innerHTML = '';
             if (equipArmor.find((row) => row['id'] === 445))
-                infoEquipArmor.innerHTML += '<li><b>Heavy Armor</b></li>';
+                infoEquipArmor.innerHTML += '<li><b>Armadura pesada</b></li>';
             if (equipArmor.find((row) => row['id'] === 444))
-                infoEquipArmor.innerHTML += '<li><b>Light Armor</b></li>';
+                infoEquipArmor.innerHTML += '<li><b>Armadura ligera</b></li>';
             if (equipArmor.find((row) => row['id'] === 487))
-                infoEquipArmor.innerHTML += '<li><b>Cloth Armor</b></li>';
+                infoEquipArmor.innerHTML += '<li><b>Armadura de tela</b></li>';
             if (equipArmor.find((row) => row['id'] === 463))
-                infoEquipArmor.innerHTML += '<li><b>Mage Armor</b></li>';
+                infoEquipArmor.innerHTML += '<li><b>Armadura de mago</b></li>';
         } else infoEquipArmor.innerHTML = '<li>—</li>';
 
         if (equipAccessory.length > 0) {
             infoEquipAccessory.innerHTML = '';
             if (item.id === 43)
-                infoEquipAccessory.innerHTML += '<li><b>Circlets</b></li>';
+                infoEquipAccessory.innerHTML += '<li><b>Diademas</b></li>';
             else {
                 if (equipAccessory.find((row) => row['id'] === 428))
-                    infoEquipAccessory.innerHTML += '<li><b>Heavy Gear</b></li>';
+                    infoEquipAccessory.innerHTML += '<li><b>Equipo pesado</b></li>';
                 else if (equipAccessory.find((row) => row['id'] === 500))
                     infoEquipAccessory.innerHTML += '<li><b>' + equipAccessory.find((row) => row['id'] === 500).name + '</b></li>';
                 if (equipAccessory.find((row) => row['id'] === 430))
-                    infoEquipAccessory.innerHTML += '<li><b>Light Gear</b></li>';
+                    infoEquipAccessory.innerHTML += '<li><b>Equipo ligero</b></li>';
                 if (equipAccessory.find((row) => row['id'] === 427))
-                    infoEquipAccessory.innerHTML += '<li><b>Cloth Gear</b></li>';
+                    infoEquipAccessory.innerHTML += '<li><b>Equipo de tela</b></li>';
                 if (equipAccessory.find((row) => row['id'] === 429))
-                    infoEquipAccessory.innerHTML += '<li><b>Mage Gear</b></li>';
+                    infoEquipAccessory.innerHTML += '<li><b>Equipo de mago</b></li>';
                 if (equipAccessory.find((row) => row['id'] === 502))
-                    infoEquipAccessory.innerHTML += '<li><b>Healer Gear</b></li>';
+                    infoEquipAccessory.innerHTML += '<li><b>Equipo de sanador</b></li>';
                 if (equipAccessory.find((row) => row['id'] === 435))
-                    infoEquipAccessory.innerHTML += '<li><b>Sniper Gear</b></li>';
+                    infoEquipAccessory.innerHTML += '<li><b>Equipo de francotirador</b></li>';
             }
         } else infoEquipAccessory.innerHTML = '<li>—</li>';
 
@@ -385,9 +385,9 @@ document.addEventListener('DOMContentLoaded', function() {
         let skillList = skills.filter((rows) => rows['ss' + item.sklset] < 255 && rows['learnable'] && !rows['npconly']);
         infoRestriction.innerHTML = '';
         if ( equipMelee.length > 0 && !skillList.find((row) => row['id'] === 37) )
-            infoRestriction.innerHTML += '<li class="red">Cannot use Light elemental equipment</li>';
+            infoRestriction.innerHTML += '<li class="red">No puede usar equipo del elemento LUZ</li>';
         if ( equipMelee.length > 0 && !skillList.find((row) => row['id'] === 38) )
-            infoRestriction.innerHTML += '<li class="red">Cannot use Dark elemental equipment</li>';
+            infoRestriction.innerHTML += '<li class="red">No puede usar equipo del elemento OSCURIDAD</li>';
 
         infoSkills.innerHTML = '';
         skillList.forEach((el, i) => {
@@ -396,7 +396,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 skillName = '<span class="orange"><b>' + el.name + ( item.id === 40 && el['ss' + item.sklset] === 0 ? '  (Berda/Obda)' : '') + '</b></span>';
             let listedSkill = document.createElement('li');
                 listedSkill.innerHTML = '<img src="' + skillType[el.typ].icon + '">';
-                listedSkill.innerHTML += skillName + '<b>' + ( el['ss' + item.sklset] > 0 ? '<small>Lv.&nbsp</small>' + el['ss' + item.sklset] : '<span class="blue">&#9711;</span>' ) + '</b>';
+                listedSkill.innerHTML += skillName + '<b>' + ( el['ss' + item.sklset] > 0 ? '<small>Niv.&nbsp</small>' + el['ss' + item.sklset] : '<span class="blue">&#9711;</span>' ) + '</b>';
                 infoSkills.append(listedSkill);
             if ( skillList[i + 1] && skillList[i + 1].typ !== el.typ ) {
                 let spacer = document.createElement('li');
