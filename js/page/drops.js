@@ -48,7 +48,9 @@ document.addEventListener('DOMContentLoaded', function() {
 
         const translateArea = (areaName) => {
             if (!areaName || areaName === 'a') return '—';
-            const known = dropLabels.areas && dropLabels.areas[areaName];
+            areaName = areaName.replace(/\s+(?:random|story) battles?(?: \(.*\))?$/i, '')
+                                 .replace(/\s+heavenly general battle(?: \(.*\))?$/i, '');
+            const known = dropLabels.areas && (dropLabels.areas[areaName] || dropLabels.areas[areaName.replace(/^The /, '')]);
             if (known) return known;
             const floorMatch = /^Floor (\d+)(.*)$/i.exec(areaName);
             if (floorMatch) {
