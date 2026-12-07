@@ -125,9 +125,9 @@ function getEffectText (ability, effectSet) {
         else {
             effectText += 'Restaurar ';
             if ( ability[formula] === 9 || ability[formula] === 14 )
-                effectText += 'por ' + ability[power] + '% of Max';
+                effectText += 'por ' + ability[power] + '% del máximo';
             else if (ability[formula] === 10)
-                effectText += 'por ' + ability[power] + '% of Current';
+                effectText += 'por ' + ability[power] + '% del valor actual';
             else if (ability[formula] === 0)
                 effectText += 'por la cantidad del efecto principal';
             else if (ability[formula] === 1)
@@ -151,15 +151,15 @@ function getEffectText (ability, effectSet) {
         if (ability[formula] === 5)
             effectText += 'por ' + ability[power] + ' - ' + ability[power] * 1.5;
         else if ( ability[formula] === 17 || ability[formula] === 18 )
-            effectText += 'por ' + ability[power] + '% of Current';
+            effectText += 'por ' + ability[power] + '% del valor actual';
         else if (ability[formula] === 16)
-            effectText += 'for 100% of Max';
+            effectText += 'por el 100 % del máximo';
         else if (ability[power] > 0)
             effectText += 'por ' + ability[power];
     } else if (ability[effect1] === 5) {
         effectText += 'Cargar PM ';
         if (ability[formula] === 21 )
-            effectText += 'por ' + ability[power] + '% of Max';
+            effectText += 'por ' + ability[power] + '% del máximo';
         else if (ability[formula] === 0)
             effectText += 'por la cantidad del efecto principal';
         else if (ability[formula] === 1)
@@ -180,9 +180,9 @@ function getEffectText (ability, effectSet) {
         }
         effectText += ' a PT ';
         if (ability[formula] === 23)
-            effectText += 'por ' + ability[power] + '% of Current';
+            effectText += 'por ' + ability[power] + '% del valor actual';
         else if (ability[formula] === 16)
-            effectText += 'for 100% of Max';
+            effectText += 'por el 100 % del máximo';
         else if (ability[formula] === 5)
             effectText += ability[power] + ' - ' + ability[power] * 1.5;
         else
@@ -194,7 +194,7 @@ function getEffectText (ability, effectSet) {
         if (ability[formula] === 10)
             effectText += 'por ' + ability[power] + '% de los PS actuales';
         if (ability[formula] === 23)
-            effectText += 'por ' + ability[power] + '% of Current TP';
+            effectText += 'por ' + ability[power] + '% de los PT actuales';
         else if (ability[formula] === 0)
             effectText += 'por la cantidad del efecto principal';
         else if (ability[formula] === 1)
@@ -209,9 +209,9 @@ function getEffectText (ability, effectSet) {
     } else if (ability[effect1] === 18) {
         let duration = '';
         if (ability[formula] === 6)
-            duration = ' for ' + ability[power] + ' turnos';
+            duration = ' durante ' + ability[power] + ' turnos';
         else if (ability[formula] === 8)
-            duration = ' for ' + ability[power] * 10 + ' TE';
+            duration = ' durante ' + ability[power] * 10 + ' TE';
         effectText += '<span data-tooltip="status-18-' + ability[effect2] + '">'
             + statusEffects[18][ability[effect2]].name + '</span>' + duration;
     } else if (ability[effect1] === 19) {
