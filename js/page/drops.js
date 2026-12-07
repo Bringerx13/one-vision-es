@@ -137,12 +137,17 @@ document.addEventListener('DOMContentLoaded', function() {
 
                             if (area.includes('Hanging Gardens') || area.includes('Heart of the Gardens')) {
                                 act += 'hg';
-                                location.area = (/#\d+ - (.+)/).exec(area)?.[1] || area;
+                                location.area = (/#\d+[a-z]? - (.+)/i).exec(area)?.[1] || area;
                             } else if (area.startsWith('CODA')) {
-                                location.area = (/ - (.+)/).exec(area)?.[1] || area;
+                                let codaArea = (/ - (.+)/).exec(area)?.[1] || area;
+                                location.area = (/^Pirate's Graveyard #\d+ - (.+)/i).exec(codaArea)?.[1] || codaArea;
                             } else if (area.includes('main campaign')) {
                                 location.area = 'a';
-                            } else location.area = (/ - (.+)/).exec(area)?.[1] || area;
+                            } else {
+                                location.area = (/#\d+[a-z]? - (.+)/i).exec(area)?.[1]
+                                    || (/ - (.+)/).exec(area)?.[1]
+                                    || area;
+                            }
 
                             if (location.area.includes('(rank')) {
                                 location.rank = (/\(rank(\d)/).exec(location.area)[1];
