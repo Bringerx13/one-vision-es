@@ -1361,7 +1361,7 @@
     },
     {
         "id": 1347,
-        "name": "Palace Guide 1st Ed",
+        "name": "Guía del Palacio 1.ª ed.",
         "typ": 32,
         "alch": 0,
         "effect": 338,
@@ -1377,7 +1377,7 @@
     },
     {
         "id": 1351,
-        "name": "Palace Guide 2nd Ed",
+        "name": "Guía del Palacio, 2.ª ed.",
         "typ": 32,
         "alch": 0,
         "effect": 338,
@@ -1393,7 +1393,7 @@
     },
     {
         "id": 1392,
-        "name": "Palace Guide 3rd Ed",
+        "name": "Guía del Palacio de los Muertos, 3.ª ed.",
         "typ": 32,
         "alch": 0,
         "effect": 338,
