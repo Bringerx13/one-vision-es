@@ -222,7 +222,9 @@
         "Kunoichi (1h katana)": "Kunoichi (katana de 1 mano)",
         "Templar Fusilier": "Mosquetero templario",
         "Skeleton Female Terror Knight (axe)": "Caballera Tétrica esqueleto (hacha)",
-        "Human Female Necromancer": "Nigromante humana"
+        "Human Female Necromancer": "Nigromante humana",
+        "Outlaw": "Forajido",
+        "Lans Tartare": "Lans Tartare"
     },
     "areas": {
         "Twixt Heaven and Earth": "Entre el cielo y la tierra",
