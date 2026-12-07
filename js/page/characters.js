@@ -199,13 +199,13 @@ document.addEventListener('DOMContentLoaded', function() {
             infoRecruited.innerHTML = '';
             if (recruitChapters.length === 1) {
                 if (String(item.chapter).search('C') >= 0)
-                    infoRecruited.innerHTML = '<li>CODA Chapter ' + item.chapter.replace(/[^\d]/, '') + '</li>';
+                    infoRecruited.innerHTML = '<li>CODA, capítulo ' + item.chapter.replace(/[^\d]/, '') + '</li>';
                  else
-                    infoRecruited.innerHTML = '<li>Chapter ' + item.chapter + '</li>';
+                    infoRecruited.innerHTML = '<li>Capítulo ' + item.chapter + '</li>';
             } else if (item.chapter !== '0') {
-                if (recruitChapters[0] !== '0') infoRecruited.innerHTML += '<li>Chapter ' + recruitChapters[0] + ' Law</li>';
-                if (recruitChapters[1] !== '0' && recruitChapters[1] !== '2') infoRecruited.innerHTML += '<li>Chapter ' + recruitChapters[1] + ' Neutral</li>';
-                if (recruitChapters[2] !== '0') infoRecruited.innerHTML += '<li>Chapter ' + recruitChapters[2] + ' Chaos</li>';
+                if (recruitChapters[0] !== '0') infoRecruited.innerHTML += '<li>Capítulo ' + recruitChapters[0] + ' Law</li>';
+                if (recruitChapters[1] !== '0' && recruitChapters[1] !== '2') infoRecruited.innerHTML += '<li>Capítulo ' + recruitChapters[1] + ' Neutral</li>';
+                if (recruitChapters[2] !== '0') infoRecruited.innerHTML += '<li>Capítulo ' + recruitChapters[2] + ' Chaos</li>';
             } else {
                 infoRecruited.innerHTML = '<li>—</li>';
             }
@@ -254,13 +254,13 @@ document.addEventListener('DOMContentLoaded', function() {
                 variationType = 'monster';
 
             if ( variationType === 'human') {
-                infoStatsBottomVariantLabels[1].innerText = 'Warrior';
-                infoStatsBottomVariantLabels[2].innerText = 'Rogue';
-                infoStatsBottomVariantLabels[3].innerText = 'Mage';
+                infoStatsBottomVariantLabels[1].innerText = 'Guerrero';
+                infoStatsBottomVariantLabels[2].innerText = 'Pícaro';
+                infoStatsBottomVariantLabels[3].innerText = 'Mago';
             } else {
-                infoStatsBottomVariantLabels[1].innerText = 'Offense';
-                infoStatsBottomVariantLabels[2].innerText = 'Defense';
-                infoStatsBottomVariantLabels[3].innerText = 'Speed';
+                infoStatsBottomVariantLabels[1].innerText = 'Ofensiva';
+                infoStatsBottomVariantLabels[2].innerText = 'Defensa';
+                infoStatsBottomVariantLabels[3].innerText = 'Velocidad';
             }
 
             let statList1 = [
@@ -408,18 +408,18 @@ document.addEventListener('DOMContentLoaded', function() {
             let recruitmentChapters = item.recruit.split(" | ");
             recruitmentChapters.forEach( (el) => {
                 let chapter = el.split(' ')[0];
-                let chapterText = 'Chapter ';
+                let chapterText = 'Capítulo ';
                 if (chapter.slice(0,1) === 'C')
                     chapterText = 'CODA ' + chapterText;
                 chapterText += chapter.replace(/[^0-9]/gm, '');
 
                 let chapterPath = '';
                 if (chapter.match(/\dL/gm))
-                    chapterPath += '<span class="blue"> Law</span>';
+                    chapterPath += '<span class="blue"> Legal</span>';
                 if (chapter.match(/\d.*N/gm))
                     chapterPath += (chapterPath !== '' ? '/' : ' ' ) + '<span class="green">Neutral</span>';
                 if (chapter.match(/\d.*C/gm))
-                    chapterPath += (chapterPath !== '' ? '/' : ' ' ) + '<span class="red">Chaos</span>';
+                    chapterPath += (chapterPath !== '' ? '/' : ' ' ) + '<span class="red">Caos</span>';
                 chapterText += chapterPath;
 
                     let actions = el.replace(chapter + ' ','').split(' & ');
