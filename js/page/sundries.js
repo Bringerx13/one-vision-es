@@ -266,13 +266,13 @@ document.addEventListener('DOMContentLoaded', function() {
             if ( ability.rescost > 0 && item.typ !== 32 ) {
                 cost = ability.rescost;
                 if ( ability.res === 1 )
-                    cost += '<b class="blue">HP</b>';
+                    cost += '<b class="blue">PS</b>';
                 else if ( ability.res === 2 )
-                    cost += '<b class="pink">MP</b>';
+                    cost += '<b class="pink">PM</b>';
                 else if ( ability.res === 3 )
-                    cost += '<b class="orange">TP</b>';
+                    cost += '<b class="orange">PT</b>';
                 else if ( ability.res === 4 )
-                    cost += '+<b class="orange">TP</b>';
+                    cost += '+<b class="orange">PT</b>';
             }
             infoEffect.querySelector('.cost b').innerHTML = cost;
             infoEffect.querySelector('.rtcost b').innerText = ability.rtcost;
