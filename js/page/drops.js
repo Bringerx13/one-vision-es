@@ -377,7 +377,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 target.classList.add('target');
                 let sourceIcon = document.createElement('i');
                 sourceIcon.className = drop.source === 'd' ? 'drop' : 'steal';
-                sourceIcon.textContent = drop.rank ? drop.rank : '';
+                sourceIcon.textContent = drop.rank ? drop.rank : '\u00a0';
                 target.appendChild(sourceIcon);
                 target.appendChild(document.createTextNode(translateTarget(drop.target)));
                 if (drop.level) {
