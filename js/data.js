@@ -716,61 +716,61 @@ const statusEffects = {
         'name': 'infligir',
         '0': {
             'name': 'Incapacitado',
-            'effect': 'Incapacitated units will lose 1 heart when their timer reaches zero'
+            'effect': 'Las unidades incapacitadas pierden 1 corazón cuando su temporizador llega a cero.'
         },
         '1': {
             'name': 'Fallecido',
-            'effect': 'Deceased units have lost all 3 hearts and cannot be used anymore'
+            'effect': 'Las unidades fallecidas han perdido sus 3 corazones y ya no pueden utilizarse.'
         },
         '2': {
             'name': 'Inmovilizado',
-            'effect': 'Stilled undead will revive when their death counter reaches zero'
+            'effect': 'Los no muertos inmovilizados revivirán cuando su contador de muerte llegue a cero.'
         },
         '3': {
             'name': 'Al borde de la muerte',
-            'effect': 'The unit is on critically low HP'
+            'effect': 'La unidad tiene los PS en un nivel crítico.'
         },
         '4': {
             'name': 'Sueño',
-            'effect': 'Sleeping units cannot move or act on their turn<p><small><i>Taking damage will remove Sleep</i></small></p>'
+            'effect': 'Las unidades dormidas no pueden moverse ni actuar durante su turno.<p><small><i>Recibir daño elimina el sueño.</i></small></p>'
         },
         '5': {
             'name': 'Encanto',
-            'effect': 'The unit will act as if it belongs to the enemy team<p><small><i>Taking damage will remove Charm</i></small></p>'
+            'effect': 'La unidad actuará como si perteneciera al equipo enemigo.<p><small><i>Recibir daño elimina el encanto.</i></small></p>'
         },
         '6': {
             'name': 'Embrujo',
-            'effect': 'The unit will act as if it belongs to the enemy team and lose a small amount of loyalty each turn<p><small><i>Unlike Charm, Bewitch is not removed by taking damage</i></small></p>'
+            'effect': 'La unidad actuará como si perteneciera al equipo enemigo y perderá una pequeña cantidad de lealtad en cada turno.<p><small><i>A diferencia del encanto, el embrujo no desaparece al recibir daño.</i></small></p>'
         },
         '7': {
             'name': 'Despilfarro',
-            'effect': 'Player cannot control the unit and loses some Goth each turn'
+            'effect': 'El jugador no puede controlar la unidad y pierde cierta cantidad de goth en cada turno.'
         },
         '8': {
             'name': 'Paranoia',
-            'effect': 'Player cannot control the unit, it will run from allies and refuse aid<br>Increases Attack and Projectile Spell Evasion by ' + Math.abs(accuracyScaling[1].defender.prnoia) + '%<br>Reduces Spell Evasion by ' + Math.abs(accuracyScaling[21].defender.prnoia) + '%'
+            'effect': 'El jugador no puede controlar la unidad; huirá de sus aliados y rechazará la ayuda.<br>Aumenta la evasión de ataques y de hechizos de proyectil en ' + Math.abs(accuracyScaling[1].defender.prnoia) + '%<br>Reduce la evasión mágica en ' + Math.abs(accuracyScaling[21].defender.prnoia) + '%'
         },
         '9': {
             'name': 'Aturdimiento',
-            'effect': 'Performing any action except active skills will fail 50% of the time<br>Reduces Attack and Projectile Spell Evasion by ' + Math.abs(accuracyScaling[1].defender.stn) + '%<p><small><i>Disables Counterhit, Mind\'s Eye and Preempt</i></small></p>'
+            'effect': 'Las acciones que no sean habilidades activas fallan el 50 % de las veces.<br>Reduce la evasión de ataques y de hechizos de proyectil en ' + Math.abs(accuracyScaling[1].defender.stn) + '%<p><small><i>Disables Counterhit, Mind\'s Eye and Preempt</i></small></p>'
         },
         '10': {
             'name': 'Silencio',
-            'effect': 'Silenced units are unable to cast spells<p><small><i>Abilities from Magic, Necromancy and Art of War command sets count as spells</i></small></p><p><small><i>Spells on items can still be used</i></small></p>'
+            'effect': 'Las unidades silenciadas no pueden lanzar hechizos.<p><small><i>Las habilidades de los conjuntos de comandos Magia, Nigromancia y Arte de Guerra cuentan como hechizos.</i></small></p><p><small><i>Los hechizos de los objetos siguen pudiendo utilizarse.</i></small></p>'
         },
         '11': {
             'name': 'Petrificación',
-            'effect': 'Petrified units cannot move or act on their turn<br>Increases Attack and Spell Resistance by ' + Math.abs(damageScaling[1].defender.ptrfy) + '%',
-            'sharedEffect': 'Increases Attack and Spell Resistance by ' + Math.abs(damageScaling[1].defender.ptrfy) + '%',
+            'effect': 'Las unidades petrificadas no pueden moverse ni actuar durante su turno.<br>Aumenta la resistencia a ataques y hechizos en ' + Math.abs(damageScaling[1].defender.ptrfy) + '%',
+            'sharedEffect': 'Aumenta la resistencia a ataques y hechizos en ' + Math.abs(damageScaling[1].defender.ptrfy) + '%',
             'bonus': 'ptrfy'
         },
         '12': {
             'name': 'Ligadura',
-            'effect': 'Movement is disabled</br><p><small><i>Bound units can still be knocked back or moved through other means</i></small></p>'
+            'effect': 'El movimiento está deshabilitado.</br><p><small><i>Las unidades inmovilizadas aún pueden sufrir empuje o desplazarse por otros medios.</i></small></p>'
         },
         '13': {
             'name': 'Atado',
-            'effect': 'Performing actions is disabled (except active skills)<p><small><i>Overwrites Bind</i></small></p>'
+            'effect': 'No se pueden realizar acciones, salvo habilidades activas.<p><small><i>Sobrescribe Inmóvil.</i></small></p>'
         },
         '14': {
             'name': 'PARO',
@@ -778,27 +778,27 @@ const statusEffects = {
         },
         '15': {
             'name': 'Veneno',
-            'effect': 'Deals a fixed amount of damage every 50 RT ticks</br><p><small><i>Poisoned units are immune to Sleep and taking poison damage will remove Charm</i></small></p>'
+            'effect': 'Inflige una cantidad fija de daño cada 50 unidades de TE.</br><p><small><i>Las unidades envenenadas son inmunes al sueño y recibir daño de veneno elimina el encanto.</i></small></p>'
         },
         '16': {
             'name': 'Veneno',
-            'effect': 'Deals a fixed amount of damage every 50 RT ticks</br><p><small><i>Poisoned units are immune to Sleep and taking poison damage will remove Charm</i></small></p>'
+            'effect': 'Inflige una cantidad fija de daño cada 50 unidades de TE.</br><p><small><i>Las unidades envenenadas son inmunes al sueño y recibir daño de veneno elimina el encanto.</i></small></p>'
         },
         '17': {
             'name': 'Cojera',
-            'effect': 'Movement is reduced by 1'
+            'effect': 'El movimiento se reduce en 1.'
         },
         '18': {
             'name': 'Pesado',
-            'effect': 'Lowers up/down Jump value to 1 and disables Flying</br>Reduces Attack and Projectile Spell Evasion by ' + Math.abs(accuracyScaling[1].defender.ldn) + '%'
+            'effect': 'Reduce a 1 los valores de salto ascendente y descendente y desactiva el vuelo.</br>Reduce la evasión de ataques y de hechizos de proyectil en ' + Math.abs(accuracyScaling[1].defender.ldn) + '%'
         },
         '19': {
             'name': 'Marchitar',
-            'effect': 'Reduces Max HP by 20%'
+            'effect': 'Reduce los PS máximos en un 20 %.'
         },
         '20': {
             'name': 'Confusión',
-            'effect': 'Reduces Max MP by 20%'
+            'effect': 'Reduce los PM máximos en un 20 %.'
         },
         '21': {
             'name': 'Maldición',
@@ -806,7 +806,7 @@ const statusEffects = {
         },
         '22': {
             'name': 'Aterrorizar',
-            'effect': 'Lowers Offense, Toughness, Power, Resilience, Attack and Defense by 15%'
+            'effect': 'Reduce la Ofensiva, la Dureza, la Potencia, la Robustez, el ATK y la DEF en un 15 %.'
         },
         '23': {
             'name': 'Acelerar',
@@ -821,39 +821,39 @@ const statusEffects = {
         },
         '26': {
             'name': 'Ágil',
-            'effect': 'The unit ignores height difference while moving'
+            'effect': 'La unidad ignora las diferencias de altura al moverse.'
         },
         '27': {
             'name': 'Caminar sobre el agua',
-            'effect': 'The unit can walk and stop on water with no penalty'
+            'effect': 'La unidad puede caminar y detenerse sobre el agua sin penalización.'
         },
         '28': {
             'name': '—'
         },
         '29': {
             'name': 'Caminar sobre lava',
-            'effect': 'The unit can walk and stop on lava with no penalty'
+            'effect': 'La unidad puede caminar y detenerse sobre la lava sin penalización.'
         },
         '30': {
             'name': 'Teletransporte',
-            'effect': 'The unit ignores height difference and physical obstacles while moving<p><small><i>It is still stopped by Rampart Aura</i></small></p>'
+            'effect': 'La unidad ignora las diferencias de altura y los obstáculos físicos al moverse.<p><small><i>El Aura de Baluarte aún puede detenerla.</i></small></p>'
         },
         '31': {
             'name': 'Levitación',
-            'effect': 'The unit ignores traps, can walk over water at no penalty, has their base jump set to 2&#8593;/4&#8595;, and counts as standing at +1 elevation'
+            'effect': 'La unidad ignora las trampas, puede caminar sobre el agua sin penalización, tiene un salto base de 2&#8593;/4&#8595; y cuenta como si estuviera a una elevación de +1.'
         },
         '32': {
             'name': 'Volar',
-            'effect': 'The unit ignores height difference and all obstacles while moving'
+            'effect': 'La unidad ignora las diferencias de altura y todos los obstáculos al moverse.'
         },
         '33': {
             'name': 'Renovación',
-            'effect': 'Restores a fixed amount of HP every 50 RT ticks'
+            'effect': 'Restaura una cantidad fija de PS cada 50 unidades de TE.'
         },
         '34': {
             'name': 'Aura de dolor',
-            'effect': 'Reduces damage resistance by ' + Math.abs(damageScaling[1].defender.pnra) + '% and reflects a part of damage received to the attacker',
-            'sharedEffect': 'Reduces damage resistance by ' + Math.abs(damageScaling[1].defender.pnra) + '%',
+            'effect': 'Reduce la resistencia al daño en ' + Math.abs(damageScaling[1].defender.pnra) + '% and reflects a part of damage received to the attacker',
+            'sharedEffect': 'Reduce la resistencia al daño en ' + Math.abs(damageScaling[1].defender.pnra) + '%',
             'bonus': 'pnra'
         },
         '35': {
@@ -866,249 +866,249 @@ const statusEffects = {
         },
         '37': {
             'name': 'Santificar',
-            'effect': 'Undead can not stop on tiles next to the unit'
+            'effect': 'Los no muertos no pueden detenerse en casillas adyacentes a la unidad.'
         },
         '38': {
             'name': 'Ariete',
-            'effect': 'The unit ignores Rampart Aura while moving'
+            'effect': 'La unidad ignora el Aura de Baluarte al moverse.'
         },
         '39': {
             'name': 'Fortalecer',
-            'effect': 'Increases Attack Damage Bonus by ' + Math.abs(damageScaling[1].attacker.strngthn) + '%',
+            'effect': 'Aumenta la bonificación de daño de los ataques en ' + Math.abs(damageScaling[1].attacker.strngthn) + '%',
             'group': 'damage',
             'bonus': 'strngthn'
         },
         '40': {
             'name': 'Debilitar',
-            'effect': 'Reduces Attack Damage Bonus by ' + Math.abs(damageScaling[1].attacker.wkn) + '%',
+            'effect': 'Reduce la bonificación de daño de los ataques en ' + Math.abs(damageScaling[1].attacker.wkn) + '%',
             'group': 'damage',
             'bonus': 'wkn'
         },
         '41': {
             'name': 'Hechicería',
-            'effect': 'Increases Spell Damage Bonus by ' + Math.abs(damageScaling[37].attacker.spllcrft) + '%',
+            'effect': 'Aumenta la bonificación de daño de los hechizos en ' + Math.abs(damageScaling[37].attacker.spllcrft) + '%',
             'group': 'damage',
             'bonus': 'spllcrft'
         },
         '42': {
             'name': 'Debilitar mente',
-            'effect': 'Reduces Spell Damage Bonus by ' + Math.abs(damageScaling[37].attacker.fblmnd) + '%',
+            'effect': 'Reduce la bonificación de daño de los hechizos en ' + Math.abs(damageScaling[37].attacker.fblmnd) + '%',
             'group': 'damage',
             'bonus': 'fblmnd'
         },
         '43': {
             'name': 'Curación',
-            'effect': 'Increases the Spell Healing amount by ' + Math.abs(healingScaling[1].attacker.healcr) + '%<p><small><i>Only works on healing that isn\'t a percentage or fixed amount</i></small></p>'
+            'effect': 'Aumenta la cantidad de curación de los hechizos en ' + Math.abs(healingScaling[1].attacker.healcr) + '%<p><small><i>Only works on healing that isn\'t a percentage or fixed amount</i></small></p>'
         },
         '44': {
             'name': 'Curación corrupta',
-            'effect': 'Reduces the Spell Healing amount by ' + Math.abs(healingScaling[1].attacker.spoilh) + '%<p><small><i>Only works on healing that isn\'t a percentage or fixed amount</i></small></p>'
+            'effect': 'Reduce la cantidad de curación de los hechizos en ' + Math.abs(healingScaling[1].attacker.spoilh) + '%<p><small><i>Only works on healing that isn\'t a percentage or fixed amount</i></small></p>'
         },
         '45': {
             'name': 'Fortificar',
-            'effect': 'Increases Attack Resistance by ' + Math.abs(damageScaling[1].defender.frtfy) + '%',
+            'effect': 'Aumenta la resistencia a los ataques en ' + Math.abs(damageScaling[1].defender.frtfy) + '%',
             'group': 'defense',
             'bonus': 'frtfy'
         },
         '46': {
             'name': 'Brecha',
-            'effect': 'Reduces Attack Resistance by ' + Math.abs(damageScaling[1].defender.brch) + '%',
+            'effect': 'Reduce la resistencia a los ataques en ' + Math.abs(damageScaling[1].defender.brch) + '%',
             'group': 'defense',
             'bonus': 'brch'
         },
         '47': {
             'name': 'Resistente',
-            'effect': 'Increases Spell Resistance by ' + Math.abs(damageScaling[37].defender.rslnt) + '%',
+            'effect': 'Aumenta la resistencia a los hechizos en ' + Math.abs(damageScaling[37].defender.rslnt) + '%',
             'group': 'defense',
             'bonus': 'rslnt'
         },
         '48': {
             'name': 'Ruptura',
-            'effect': 'Reduces Spell Resistance by ' + Math.abs(damageScaling[37].defender.rptr) + '%',
+            'effect': 'Reduce la resistencia a los hechizos en ' + Math.abs(damageScaling[37].defender.rptr) + '%',
             'group': 'defense',
             'bonus': 'rptr'
         },
         '49': {
             'name': 'Precisión',
-            'effect': 'Increases Accuracy by ' + Math.abs(accuracyScaling[1].attacker.prcsn) + '%'
+            'effect': 'Aumenta la precisión en ' + Math.abs(accuracyScaling[1].attacker.prcsn) + '%'
         },
         '50': {
             'name': 'Ceguera',
-            'effect': 'Reduces Accuracy by ' + Math.abs(accuracyScaling[1].attacker.blnd) + '%'
+            'effect': 'Reduce la precisión en ' + Math.abs(accuracyScaling[1].attacker.blnd) + '%'
         },
         '51': {
             'name': 'ELIMINADO',
-            'effect': 'Increases Ranged Accuracy by 50%'
+            'effect': 'Aumenta la precisión a distancia en un 50 %.'
         },
         '52': {
             'name': 'ELIMINADO',
-            'effect': 'Reduces Ranged Accuracy by 50%'
+            'effect': 'Reduce la precisión a distancia en un 50 %.'
         },
         '53': {
             'name': 'Golpe mágico',
-            'effect': 'Increases Spell Accuracy by ' + Math.abs(accuracyScaling[21].attacker.spllstrk) + '%'
+            'effect': 'Aumenta la precisión de los hechizos en ' + Math.abs(accuracyScaling[21].attacker.spllstrk) + '%'
         },
         '54': {
             'name': 'Evasión mágica',
-            'effect': 'Reduces Spell Accuracy by ' + Math.abs(accuracyScaling[21].attacker.spllslp) + '%'
+            'effect': 'Reduce la precisión de los hechizos en ' + Math.abs(accuracyScaling[21].attacker.spllslp) + '%'
         },
         '55': {
             'name': 'Esquivar',
-            'effect': 'Increases Evasion by ' + Math.abs(accuracyScaling[1].defender.ddg) + '%'
+            'effect': 'Aumenta la evasión en ' + Math.abs(accuracyScaling[1].defender.ddg) + '%'
         },
         '56': {
             'name': 'Tambalear',
-            'effect': 'Reduces Evasion by ' + Math.abs(accuracyScaling[1].defender.stggr) + '%'
+            'effect': 'Reduce la evasión en ' + Math.abs(accuracyScaling[1].defender.stggr) + '%'
         },
         '57': {
             'name': 'Protección',
-            'effect': 'Increases Spell Evasion by ' + Math.abs(accuracyScaling[21].defender.wrd) + '%'
+            'effect': 'Aumenta la evasión de hechizos en ' + Math.abs(accuracyScaling[21].defender.wrd) + '%'
         },
         '58': {
             'name': 'Aturdimiento',
-            'effect': 'Reduces Spell Evasion by ' + Math.abs(accuracyScaling[21].defender.dzd) + '%'
+            'effect': 'Reduce la evasión de hechizos en ' + Math.abs(accuracyScaling[21].defender.dzd) + '%'
         },
         '59': {
             'name': 'Imbuido de aire',
-            'effect': 'Adds 25% of Attack damage dealt as extra Air damage<p><small><i>This damage increases Augment rank, but is unaffected by any bonuses</i></small></p>'
+            'effect': 'Añade como daño de AIRE adicional un 25 % del daño infligido por el ataque.<p><small><i>Este daño aumenta el rango de Imbuir, pero no se ve afectado por ninguna bonificación.</i></small></p>'
         },
         '60': {
             'name': 'Imbuido de tierra',
-            'effect': 'Adds 25% of Attack damage dealt as extra Earth damage<p><small><i>This damage increases Augment rank, but is unaffected by any bonuses</i></small></p>'
+            'effect': 'Añade como daño de TIERRA adicional un 25 % del daño infligido por el ataque.<p><small><i>Este daño aumenta el rango de Imbuir, pero no se ve afectado por ninguna bonificación.</i></small></p>'
         },
         '61': {
             'name': 'Imbuido de rayo',
-            'effect': 'Adds 25% of Attack damage dealt as extra Lightning damage<p><small><i>This damage increases Augment rank, but is unaffected by any bonuses</i></small></p>'
+            'effect': 'Añade como daño de RAYO adicional un 25 % del daño infligido por el ataque.<p><small><i>Este daño aumenta el rango de Imbuir, pero no se ve afectado por ninguna bonificación.</i></small></p>'
         },
         '62': {
             'name': 'Imbuido de agua',
-            'effect': 'Adds 25% of Attack damage dealt as extra Water damage<p><small><i>This damage increases Augment rank, but is unaffected by any bonuses</i></small></p>'
+            'effect': 'Añade como daño de AGUA adicional un 25 % del daño infligido por el ataque.<p><small><i>Este daño aumenta el rango de Imbuir, pero no se ve afectado por ninguna bonificación.</i></small></p>'
         },
         '63': {
             'name': 'Imbuido de fuego',
-            'effect': 'Adds 25% of Attack damage dealt as extra Fire damage<p><small><i>This damage increases Augment rank, but is unaffected by any bonuses</i></small></p>'
+            'effect': 'Añade como daño de FUEGO adicional un 25 % del daño infligido por el ataque.<p><small><i>Este daño aumenta el rango de Imbuir, pero no se ve afectado por ninguna bonificación.</i></small></p>'
         },
         '64': {
             'name': 'Imbuido de hielo',
-            'effect': 'Adds 25% of Attack damage dealt as extra Ice damage<p><small><i>This damage increases Augment rank, but is unaffected by any bonuses</i></small></p>'
+            'effect': 'Añade como daño de HIELO adicional un 25 % del daño infligido por el ataque.<p><small><i>Este daño aumenta el rango de Imbuir, pero no se ve afectado por ninguna bonificación.</i></small></p>'
         },
         '65': {
             'name': 'Imbuido de luz',
-            'effect': 'Adds 25% of Attack damage dealt as extra Light damage<p><small><i>This damage increases Augment rank, but is unaffected by any bonuses</i></small></p>'
+            'effect': 'Añade como daño de LUZ adicional un 25 % del daño infligido por el ataque.<p><small><i>Este daño aumenta el rango de Imbuir, pero no se ve afectado por ninguna bonificación.</i></small></p>'
         },
         '66': {
             'name': 'Imbuido de oscuridad',
-            'effect': 'Adds 25% of Attack damage dealt as extra Dark damage<p><small><i>This damage increases Augment rank, but is unaffected by any bonuses</i></small></p>'
+            'effect': 'Añade como daño de OSCURIDAD adicional un 25 % del daño infligido por el ataque.<p><small><i>Este daño aumenta el rango de Imbuir, pero no se ve afectado por ninguna bonificación.</i></small></p>'
         },
         '67': {
             'name': 'Imbuido de silencio',
-            'effect': 'Attacks inflict Silence on hit'
+            'effect': 'Los ataques infligen Silencio al acertar.'
         },
         '68': {
             'name': 'Imbuido de aturdimiento',
-            'effect': 'Attacks inflict Stun on hit'
+            'effect': 'Los ataques infligen Aturdimiento al acertar.'
         },
         '69': {
             'name': 'Imbuido de veneno',
-            'effect': 'Attacks inflict Poison on hit'
+            'effect': 'Los ataques infligen Veneno al acertar.'
         },
         '70': {
             'name': 'Resistencia al aire',
-            'sharedName': 'Resist Element',
-            'effect': 'Increases Air Resistance by ' + Math.abs(damageScaling[1].defender.elres) + '%',
-            'sharedEffect': 'Increases Elemental resistance by ' + Math.abs(damageScaling[1].defender.elres) + '%',
+            'sharedName': 'Resistencia elemental',
+            'effect': 'Aumenta la resistencia al AIRE en ' + Math.abs(damageScaling[1].defender.elres) + '%',
+            'sharedEffect': 'Aumenta la resistencia elemental en ' + Math.abs(damageScaling[1].defender.elres) + '%',
             'group': 'resistance',
             'bonus': 'elres'
         },
         '71': {
             'name': 'Resistencia a la tierra',
-            'effect': 'Increases Earth Resistance by ' + Math.abs(damageScaling[1].defender.elres) + '%'
+            'effect': 'Aumenta la resistencia a la TIERRA en ' + Math.abs(damageScaling[1].defender.elres) + '%'
         },
         '72': {
             'name': 'Resistencia al rayo',
-            'effect': 'Increases Lightning Resistance by ' + Math.abs(damageScaling[1].defender.elres) + '%'
+            'effect': 'Aumenta la resistencia al RAYO en ' + Math.abs(damageScaling[1].defender.elres) + '%'
         },
         '73': {
             'name': 'Resistencia al agua',
-            'effect': 'Increases Water Resistance by ' + Math.abs(damageScaling[1].defender.elres) + '%'
+            'effect': 'Aumenta la resistencia al AGUA en ' + Math.abs(damageScaling[1].defender.elres) + '%'
         },
         '74': {
             'name': 'Resistencia al fuego',
-            'effect': 'Increases Fire Resistance by ' + Math.abs(damageScaling[1].defender.elres) + '%'
+            'effect': 'Aumenta la resistencia al FUEGO en ' + Math.abs(damageScaling[1].defender.elres) + '%'
         },
         '75': {
             'name': 'Resistencia al hielo',
-            'effect': 'Increases Ice Resistance by ' + Math.abs(damageScaling[1].defender.elres) + '%'
+            'effect': 'Aumenta la resistencia al HIELO en ' + Math.abs(damageScaling[1].defender.elres) + '%'
         },
         '76': {
             'name': 'Resistencia a la luz',
-            'effect': 'Increases Light Resistance by ' + Math.abs(damageScaling[1].defender.elres) + '%'
+            'effect': 'Aumenta la resistencia a la LUZ en ' + Math.abs(damageScaling[1].defender.elres) + '%'
         },
         '77': {
             'name': 'Resistencia a la oscuridad',
-            'effect': 'Increases Dark Resistance by ' + Math.abs(damageScaling[1].defender.elres) + '%'
+            'effect': 'Aumenta la resistencia a la OSCURIDAD en ' + Math.abs(damageScaling[1].defender.elres) + '%'
         },
         '78': {
             'name': 'Debilidad al aire',
-            'sharedName': 'Element-averse',
-            'effect': 'Reduces Air Resistance by ' + Math.abs(damageScaling[1].defender.elave) + '%',
-            'sharedEffect': 'Reduces Elemental resistance by ' + Math.abs(damageScaling[1].defender.elave) + '%',
+            'sharedName': 'Debilidad elemental',
+            'effect': 'Reduce la resistencia al AIRE en ' + Math.abs(damageScaling[1].defender.elave) + '%',
+            'sharedEffect': 'Reduce la resistencia elemental en ' + Math.abs(damageScaling[1].defender.elave) + '%',
             'group': 'resistance',
             'bonus': 'elave'
         },
         '79': {
             'name': 'Debilidad a la tierra',
-            'effect': 'Reduces Earth Resistance by ' + Math.abs(damageScaling[1].defender.elave) + '%'
+            'effect': 'Reduce la resistencia a la TIERRA en ' + Math.abs(damageScaling[1].defender.elave) + '%'
         },
         '80': {
             'name': 'Debilidad al rayo',
-            'effect': 'Reduces Lightning Resistance by ' + Math.abs(damageScaling[1].defender.elave) + '%'
+            'effect': 'Reduce la resistencia al RAYO en ' + Math.abs(damageScaling[1].defender.elave) + '%'
         },
         '81': {
             'name': 'Debilidad al agua',
-            'effect': 'Reduces Water Resistance by ' + Math.abs(damageScaling[1].defender.elave) + '%'
+            'effect': 'Reduce la resistencia al AGUA en ' + Math.abs(damageScaling[1].defender.elave) + '%'
         },
         '82': {
             'name': 'Debilidad al fuego',
-            'effect': 'Reduces Fire Resistance by ' + Math.abs(damageScaling[1].defender.elave) + '%'
+            'effect': 'Reduce la resistencia al FUEGO en ' + Math.abs(damageScaling[1].defender.elave) + '%'
         },
         '83': {
             'name': 'Debilidad al hielo',
-            'effect': 'Reduces Ice Resistance by ' + Math.abs(damageScaling[1].defender.elave) + '%'
+            'effect': 'Reduce la resistencia al HIELO en ' + Math.abs(damageScaling[1].defender.elave) + '%'
         },
         '84': {
             'name': 'Debilidad a la luz',
-            'effect': 'Reduces Light Resistance by ' + Math.abs(damageScaling[1].defender.elave) + '%'
+            'effect': 'Reduce la resistencia a la LUZ en ' + Math.abs(damageScaling[1].defender.elave) + '%'
         },
         '85': {
             'name': 'Debilidad a la oscuridad',
-            'effect': 'Reduces Dark Resistance by ' + Math.abs(damageScaling[1].defender.elave) + '%'
+            'effect': 'Reduce la resistencia a la OSCURIDAD en ' + Math.abs(damageScaling[1].defender.elave) + '%'
         }
     },
     '19': {
-        'name': 'remove'
+        'name': 'eliminar'
     },
     '20': {
-        'name': 'ready',
+        'name': 'preparar',
         '1': {
             'name': 'Golpe poderoso',
-            'effect': 'Next Melee attack is a guaranteed critical hit with 100% accuracy<p><small><i>This also guarantees the weapon on hit effect, if any</i></small></p>'
+            'effect': 'El próximo ataque cuerpo a cuerpo será un golpe crítico garantizado con un 100 % de precisión.<p><small><i>También garantiza el efecto del arma al acertar, si lo tiene.</i></small></p>'
         },
         '2': {
             'name': 'Golpe certero',
-            'effect': 'Next Melee attack hits with 100% accuracy<p><small><i>This also guarantees the weapon on hit effect, if any</i></small></p>'
+            'effect': 'El próximo ataque cuerpo a cuerpo acertará con un 100 % de precisión.<p><small><i>También garantiza el efecto del arma al acertar, si lo tiene.</i></small></p>'
         },
         '3': {
             'name': 'Golpe doble',
-            'effect': 'Next Melee attack hits twice<p><small><i>Both attacks cost RT</i></small></p>'
+            'effect': 'El próximo ataque cuerpo a cuerpo golpeará dos veces.<p><small><i>Ambos golpes consumen TE.</i></small></p>'
         },
         '4': {
             'name': 'Disparo tremendo',
-            'effect': 'Next Ranged attack is a guaranteed critical hit with 100% accuracy<p><small><i>This also guarantees the weapon on hit effect, if any</i></small></p><p><small><i>Does not work on Fusils</i></small></p>'
+            'effect': 'El próximo ataque a distancia será un golpe crítico garantizado con un 100 % de precisión.<p><small><i>También garantiza el efecto del arma al acertar, si lo tiene.</i></small></p><p><small><i>No funciona con fusiles.</i></small></p>'
         },
         '5': {
             'name': 'Disparo certero',
-            'effect': 'Next Ranged attack hits with 100% accuracy<p><small><i>This also guarantees the weapon on hit effect, if any</i></small></p><p><small><i>Does not work on Fusils</i></small></p>'
+            'effect': 'El próximo ataque a distancia acertará con un 100 % de precisión.<p><small><i>También garantiza el efecto del arma al acertar, si lo tiene.</i></small></p><p><small><i>No funciona con fusiles.</i></small></p>'
         },
         '6': {
             'name': 'Disparo doble',
@@ -1116,23 +1116,23 @@ const statusEffects = {
         },
         '7': {
             'name': 'Conservar TE',
-            'effect': 'Next Spell costs no RT'
+            'effect': 'El próximo hechizo no consumirá TE.'
         },
         '8': {
             'name': 'Prolongar',
-            'effect': 'Next Spell has 3 extra Range'
+            'effect': 'El próximo hechizo tendrá 3 casillas adicionales de alcance.'
         },
         '9': {
-            'name': "Mother's Blessing",
+            'name': 'Bendición maternal',
             'effect': 'Next Divine spell heals for twice the amount<p><small><i>If the spell doesn\'t heal, the effect is wasted</i></small></p><p><small><i>Percentage healing isn\'t affected</i></small></p>'
         },
         '10': {
             'name': 'Conservar PM',
-            'effect': 'Next Spell costs no MP'
+            'effect': 'El próximo hechizo no consumirá PM.'
         },
         '11': {
             'name': 'Falange antigua',
-            'effect': 'Damage taken is reduced by 90% until next turn<br>Disables Counterhit'
+            'effect': 'El daño recibido se reduce en un 90 % hasta el siguiente turno.<br>Desactiva Contraataque.'
         },
         '12': {
             'name': 'Fuerza guardiana',
@@ -1140,11 +1140,11 @@ const statusEffects = {
         },
         '13': {
             'name': 'Impacto aterrador',
-            'effect': 'Next Melee attack hits with 100% accuracy and inflicts Fear<p><small><i>This also guarantees the weapon on hit effect, if any</i></small></p>'
+            'effect': 'El próximo ataque cuerpo a cuerpo acertará con un 100 % de precisión e infligirá Miedo.<p><small><i>También garantiza el efecto del arma al acertar, si lo tiene.</i></small></p>'
         },
         '14': {
             'name': 'Frenesí',
-            'effect': 'Next Melee attack will hit all tiles in front and to the sides of the user<p><small><i>All units struck will Counterhit, if able</i></small></p>'
+            'effect': 'El próximo ataque cuerpo a cuerpo alcanzará todas las casillas delante y a los lados del usuario.<p><small><i>Todas las unidades alcanzadas contraatacarán si pueden.</i></small></p>'
         },
         '15': {
             'name': 'Adrenalina',
@@ -1152,139 +1152,139 @@ const statusEffects = {
         },
         '16': {
             'name': 'Escudo humano',
-            'effect': 'Allies within 2 tiles will absorb 50% of the damage taken by the user until next turn'
+            'effect': 'Los aliados situados a 2 casillas o menos absorberán el 50 % del daño recibido por el usuario hasta el siguiente turno.'
         },
         '17': {
             'name': 'Espíritu de la espada',
             'effect': 'Next Katana attack is delivered as if the weapon\'s ATK score is 25% higher'
         },
         '18': {
-            'name': "Mind's Eye",
-            'effect': 'User is guaranteed to evade all basic Melee attacks until next turn'
+            'name': 'Ojo de la mente',
+            'effect': 'El usuario esquivará con seguridad todos los ataques cuerpo a cuerpo básicos hasta el siguiente turno.'
         },
         '19': {
             'name': 'Anticipación',
-            'effect': 'User will intercept all basic Melee attacks with an attack of their own, if in range'
+            'effect': 'El usuario interceptará todos los ataques cuerpo a cuerpo básicos con un ataque propio, siempre que estén dentro de su alcance.'
         },
         '20': {
             'name': 'Matadragones',
-            'effect': 'Next attack will have 50% higher Offense and ATK against Dragons and hit with 100% accuracy<p><small><i>This also guarantees the weapon on hit effect, if any</i></small></p>',
-            'sharedName': '<Race> Slayer',
-            'sharedEffect': 'Next attack will have 50% higher Offense and ATK against target race'
+            'effect': 'El próximo ataque tendrá un 50 % más de Ofensiva y ATK contra dragones y acertará con un 100 % de precisión.<p><small><i>También garantiza el efecto del arma al acertar, si lo tiene.</i></small></p>',
+            'sharedName': 'Cazador de <Race>',
+            'sharedEffect': 'El próximo ataque tendrá un 50 % más de Ofensiva y ATK contra la raza objetivo.'
         },
         '21': {
             'name': 'Azote de dragones',
-            'effect': 'Next Melee attack will have 25% higher Offense and ATK against Dragons',
-            'sharedName': '<Race> Bane',
-            'sharedEffect': 'Next Melee attack will have 25% higher Offense and ATK against target race'
+            'effect': 'El próximo ataque cuerpo a cuerpo tendrá un 25 % más de Ofensiva y ATK contra dragones.',
+            'sharedName': 'Azote de <Race>',
+            'sharedEffect': 'El próximo ataque cuerpo a cuerpo tendrá un 25 % más de Ofensiva y ATK contra la raza objetivo.'
         },
         '22': {
             'name': 'Potenciar dragones',
-            'effect': 'Next attack by a Dragon will deal double damage',
-            'sharedName': 'Empower <Race>',
-            'sharedEffect': 'Next attack will deal double damage'
+            'effect': 'El próximo ataque de un dragón infligirá el doble de daño.',
+            'sharedName': 'Potenciar <Race>',
+            'sharedEffect': 'El próximo ataque infligirá el doble de daño.'
         },
         '23': {
             'name': 'Repeler dragones',
-            'effect': 'User is guaranteed to evade all attacks from Dragons until next turn<br>Disables Counterhit'
+            'effect': 'El usuario esquivará con seguridad todos los ataques de dragones hasta el siguiente turno.<br>Desactiva Contraataque.'
         },
         '24': {
             'name': 'Concentración',
-            'effect': 'Next Ninjutsu will hit with 100% accuracy'
+            'effect': 'El próximo ninjutsu acertará con un 100 % de precisión.'
         },
         '25': {
             'name': 'Postura de acero',
-            'effect': 'Toughness, Resilience and DEF are 50% higher until next turn'
+            'effect': 'La Dureza, la Robustez y la DEF aumentan un 50 % hasta el siguiente turno.'
         },
         '26': {
             'name': 'Ataque furtivo',
-            'effect': 'Next Melee attack will have 30% higher Offense and ATK if delivered from behind'
+            'effect': 'El próximo ataque cuerpo a cuerpo tendrá un 30 % más de Ofensiva y ATK si se ejecuta por detrás.'
         },
         '27': {
             'name': 'Tiro preciso',
-            'effect': 'Next Fusil attack is a guaranteed critical hit with 100% accuracy<p><small><i>This also guarantees the weapon on hit effect, if any</i></small></p>'
+            'effect': 'El próximo ataque con fusil será un golpe crítico garantizado con un 100 % de precisión.<p><small><i>También garantiza el efecto del arma al acertar, si lo tiene.</i></small></p>'
         },
         '28': {
             'name': 'Corrección de rumbo',
-            'effect': 'Next Fusil attack will ignore obstacles and hit with 100% accuracy<p><small><i>This also guarantees the weapon on hit effect, if any</i></small></p>'
+            'effect': 'El próximo ataque con fusil ignorará los obstáculos y acertará con un 100 % de precisión.<p><small><i>También garantiza el efecto del arma al acertar, si lo tiene.</i></small></p>'
         },
         '29': {
             'name': 'Matabestias',
-            'effect': 'Next attack will have 50% higher Offense and ATK against Beasts and hit with 100% accuracy<p><small><i>This also guarantees the weapon on hit effect, if any</i></small></p>'
+            'effect': 'El próximo ataque tendrá un 50 % más de Ofensiva y ATK contra bestias y acertará con un 100 % de precisión.<p><small><i>También garantiza el efecto del arma al acertar, si lo tiene.</i></small></p>'
         },
         '30': {
             'name': 'Azote de bestias',
-            'effect': 'Next Melee attack will have 25% higher Offense and ATK against Beasts'
+            'effect': 'El próximo ataque cuerpo a cuerpo tendrá un 25 % más de Ofensiva y ATK contra bestias.'
         },
         '31': {
             'name': 'Potenciar bestias',
-            'effect': 'Next attack by a Beast will deal double damage'
+            'effect': 'El próximo ataque de una bestia infligirá el doble de daño.'
         },
         '32': {
             'name': 'Repeler bestias',
-            'effect': 'User is guaranteed to evade all attacks from Beasts until next turn<br>Disables Counterhit'
+            'effect': 'El usuario esquivará con seguridad todos los ataques de bestias hasta el siguiente turno.<br>Desactiva Contraataque.'
         },
         '33': {
             'name': 'Azote de gólems',
-            'effect': 'Next Melee attack will have 25% higher Offense and ATK against Golems'
+            'effect': 'El próximo ataque cuerpo a cuerpo tendrá un 25 % más de Ofensiva y ATK contra gólems.'
         },
         '34': {
             'name': 'Potenciar gólems',
-            'effect': 'Next attack by a Golem will deal double damage'
+            'effect': 'El próximo ataque de un gólem infligirá el doble de daño.'
         },
         '35': {
             'name': 'Reflejo',
-            'effect': 'Next Spell cast on the user will be reflected back on the caster'
+            'effect': 'El próximo hechizo lanzado contra el usuario se reflejará y regresará al lanzador.'
         },
         '36': {
             'name': 'Azote del mal',
-            'effect': 'Next Melee attack will have 25% higher Offense and ATK against Umbra'
+            'effect': 'El próximo ataque cuerpo a cuerpo tendrá un 25 % más de Ofensiva y ATK contra umbras.'
         },
         '37': {
             'name': 'Provocación',
-            'effect': 'The user is more likely to be attacked by enemies until next turn<p><small><i>Supposedly</i></small></p>'
+            'effect': 'Los enemigos tendrán más probabilidades de atacar al usuario hasta el siguiente turno.<p><small><i>En teoría.</i></small></p>'
         },
         '38': {
             'name': 'Velo acuático',
-            'effect': 'Until the next attack, user is treated as standing in water'
+            'effect': 'Hasta el próximo ataque, se considerará que el usuario está sobre el agua.'
         },
         '39': {
             'name': 'Nudo gordiano',
             'effect': 'Damage taken is reduced by 90% until next turn and added to the user\'s TP reserves<br>Disables Counterhit',
-            'sharedEffect': 'Damage taken is reduced by 90% until next turn'
+            'sharedEffect': 'El daño recibido se reduce en un 90 % hasta el siguiente turno.'
         },
         '40': {
             'name': "Nature's Touch",
-            'effect': 'Next Spell will have a 1.5x bonus to damage dealt'
+            'effect': 'El próximo hechizo infligirá 1,5 veces más daño.'
         },
         '41': {
             'name': 'Voz resonante',
-            'effect': 'Next Song will have double Duration'
+            'effect': 'La próxima canción tendrá el doble de duración.'
         },
         '42': {
             'name': 'Voz atronadora',
-            'effect': 'Next Song will have 1 extra Area'
+            'effect': 'La próxima canción tendrá 1 casilla adicional de área.'
         },
         '43': {
             'name': 'Carrera',
-            'effect': 'Next Movement will have 3 extra Range'
+            'effect': 'El próximo movimiento tendrá 3 casillas adicionales de alcance.'
         },
         '44': {
             'name': 'Instinto',
-            'effect': 'Next Special skill will hit with 100% accuracy<p><small><i>This also guarantees the skill on hit effect, if any</i></small></p>'
+            'effect': 'La próxima habilidad especial acertará con un 100 % de precisión.<p><small><i>También garantiza el efecto de la habilidad al acertar, si lo tiene.</i></small></p>'
         },
         '45': {
             'name': 'Piel espinosa',
-            'effect': 'Damage taken is reduced by 80% until next turn and reflected to the attacker<br>Disables Counterhit',
-            'sharedEffect': 'Damage taken is reduced by 80% until next turn'
+            'effect': 'El daño recibido se reduce en un 80 % hasta el siguiente turno y se refleja al atacante.<br>Desactiva Contraataque.',
+            'sharedEffect': 'El daño recibido se reduce en un 80 % hasta el siguiente turno.'
         },
         '46': {
             'name': 'Finta',
-            'effect': 'Next Attack will have the same accuracy as if it was delivered from behind'
+            'effect': 'El próximo ataque tendrá la misma precisión que si se ejecutara por detrás.'
         },
         '47': {
             'name': 'Ampliar fuerza',
-            'effect': 'Rampart Aura will count as being 1 tier higher until next turn<p><small><i>This is the only way to have Rampart Aura V</i></small></p>'
+            'effect': 'El Aura de Baluarte contará como si tuviera un rango más hasta el siguiente turno.<p><small><i>Esta es la única forma de alcanzar el Aura de Baluarte V.</i></small></p>'
         },
         '48': {
             'name': 'Apóstata',
