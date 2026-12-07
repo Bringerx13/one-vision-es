@@ -35,53 +35,53 @@ function activateTooltips () {
             let formula = damageScaling[matches[0]];
             if (Object.values(formula.attacker).some(val => val !== 0) || Object.values(formula.defender).some(val => val !== 0)) {
                 tooltipContent =
-                    (formula.attacker.str !== 0 ? `<b>` + formula.attacker.str + `</b> x Strength<br>` : ``) +
-                    (formula.attacker.vit !== 0 ? `<b>` + formula.attacker.vit + `</b> x Vitality<br>` : ``) +
-                    (formula.attacker.dex !== 0 ? `<b>` + formula.attacker.dex + `</b> x Dexterity<br>` : ``) +
-                    (formula.attacker.int !== 0 ? `<b>` + formula.attacker.int + `</b> x Intelligence<br>` : ``) +
-                    (formula.attacker.mnd !== 0 ? `<b>` + formula.attacker.mnd + `</b> x Mind<br>` : ``) +
-                    (formula.attacker.res !== 0 ? `<b>` + formula.attacker.res + `</b> x Resistance<br>` : ``) +
+                    (formula.attacker.str !== 0 ? `<b>` + formula.attacker.str + `</b> × Fuerza<br>` : ``) +
+                    (formula.attacker.vit !== 0 ? `<b>` + formula.attacker.vit + `</b> × Vitalidad<br>` : ``) +
+                    (formula.attacker.dex !== 0 ? `<b>` + formula.attacker.dex + `</b> × Destreza<br>` : ``) +
+                    (formula.attacker.int !== 0 ? `<b>` + formula.attacker.int + `</b> × Inteligencia<br>` : ``) +
+                    (formula.attacker.mnd !== 0 ? `<b>` + formula.attacker.mnd + `</b> × Mente<br>` : ``) +
+                    (formula.attacker.res !== 0 ? `<b>` + formula.attacker.res + `</b> × Resistencia<br>` : ``) +
                     ((formula.attacker.wpatk !== 0 && (formula.attacker.wpatk === formula.attacker.aratk && formula.attacker.wpatk === formula.attacker.jwatk)) ?
-                        `<b>` + formula.attacker.wpatk + `</b> x Equipment ATK<br>` :
-                        (formula.attacker.wpatk !== 0 ? `<b>` + formula.attacker.wpatk + `</b> x Weapon ATK<br>` : ``) +
-                        (formula.attacker.shatk !== 0 ? `<b>` + formula.attacker.shatk + `</b> x Shield ATK<br>` : ``) +
-                        (formula.attacker.aratk !== 0 ? `<b>` + formula.attacker.aratk + `</b> x Armor ATK<br>` : ``) +
-                        (formula.attacker.jwatk !== 0 ? `<b>` + formula.attacker.jwatk + `</b> x Jewelry ATK<br>` : ``)) +
-                    (formula.attacker.clsatk !== 0 ? `<b>` + formula.attacker.clsatk + `</b> x Class ATK<br>` : ``) +
+                        `<b>` + formula.attacker.wpatk + `</b> × ATK de equipo<br>` :
+                        (formula.attacker.wpatk !== 0 ? `<b>` + formula.attacker.wpatk + `</b> × ATK de arma<br>` : ``) +
+                        (formula.attacker.shatk !== 0 ? `<b>` + formula.attacker.shatk + `</b> × ATK de escudo<br>` : ``) +
+                        (formula.attacker.aratk !== 0 ? `<b>` + formula.attacker.aratk + `</b> × ATK de armadura<br>` : ``) +
+                        (formula.attacker.jwatk !== 0 ? `<b>` + formula.attacker.jwatk + `</b> × ATK de joyería<br>` : ``)) +
+                    (formula.attacker.clsatk !== 0 ? `<b>` + formula.attacker.clsatk + `</b> × ATK de clase<br>` : ``) +
                     ((formula.attacker.wpdef !== 0 && (formula.attacker.wpdef === formula.attacker.ardef && formula.attacker.wpdef === formula.attacker.jwdef)) ?
-                        `<b>` + formula.attacker.wpdef + `</b> x Equipment DEF<br>` :
-                        (formula.attacker.wpdef !== 0 ? `<b>` + formula.attacker.wpdef + `</b> x Weapon DEF<br>` : ``) +
-                        (formula.attacker.shdef !== 0 ? `<b>` + formula.attacker.shdef + `</b> x Shield DEF<br>` : ``) +
-                        (formula.attacker.ardef !== 0 ? `<b>` + formula.attacker.ardef + `</b> x Armor DEF<br>` : ``) +
-                        (formula.attacker.jwdef !== 0 ? `<b>` + formula.attacker.jwdef + `</b> x Jewelry DEF<br>` : ``)) +
-                    (formula.attacker.clsdef !== 0 ? `<b>` + formula.attacker.clsdef + `</b> x Class DEF<br>` : ``) +
-                    ((formula.attacker.wskl !== 0 && !tooltipData.includes('-nwa-')) ? `<b>` + formula.attacker.wskl + `</b> x Weapon Skill Rank<br>` : ``) +
-                    (formula.attacker.aug !== 0 ? `<b>` + formula.attacker.aug + `</b> x Augment Skill Rank<br>` : ``) +
-                    (formula.attacker.rac !== 0 ? `<b>` + formula.attacker.rac + `</b> x Racial Skill Rank<br>` : ``) +
+                        `<b>` + formula.attacker.wpdef + `</b> × DEF de equipo<br>` :
+                        (formula.attacker.wpdef !== 0 ? `<b>` + formula.attacker.wpdef + `</b> × DEF de arma<br>` : ``) +
+                        (formula.attacker.shdef !== 0 ? `<b>` + formula.attacker.shdef + `</b> × DEF de escudo<br>` : ``) +
+                        (formula.attacker.ardef !== 0 ? `<b>` + formula.attacker.ardef + `</b> × DEF de armadura<br>` : ``) +
+                        (formula.attacker.jwdef !== 0 ? `<b>` + formula.attacker.jwdef + `</b> × DEF de joyería<br>` : ``)) +
+                    (formula.attacker.clsdef !== 0 ? `<b>` + formula.attacker.clsdef + `</b> × DEF de clase<br>` : ``) +
+                    ((formula.attacker.wskl !== 0 && !tooltipData.includes('-nwa-')) ? `<b>` + formula.attacker.wskl + `</b> × Rango de habilidad de arma<br>` : ``) +
+                    (formula.attacker.aug !== 0 ? `<b>` + formula.attacker.aug + `</b> × Rango de habilidad de mejora<br>` : ``) +
+                    (formula.attacker.rac !== 0 ? `<b>` + formula.attacker.rac + `</b> × Rango de habilidad racial<br>` : ``) +
                     `<div class="text-center"><b>VS</b></div>` +
-                    (formula.defender.str !== 0 ? `<b>` + formula.defender.str + `</b> x Strength<br>` : ``) +
-                    (formula.defender.vit !== 0 ? `<b>` + formula.defender.vit + `</b> x Vitality<br>` : ``) +
-                    (formula.defender.dex !== 0 ? `<b>` + formula.defender.dex + `</b> x Dexterity<br>` : ``) +
-                    (formula.defender.int !== 0 ? `<b>` + formula.defender.int + `</b> x Intelligence<br>` : ``) +
-                    (formula.defender.mnd !== 0 ? `<b>` + formula.defender.mnd + `</b> x Mind<br>` : ``) +
-                    (formula.defender.res !== 0 ? `<b>` + formula.defender.res + `</b> x Resistance<br>` : ``) +
+                    (formula.defender.str !== 0 ? `<b>` + formula.defender.str + `</b> × Fuerza<br>` : ``) +
+                    (formula.defender.vit !== 0 ? `<b>` + formula.defender.vit + `</b> × Vitalidad<br>` : ``) +
+                    (formula.defender.dex !== 0 ? `<b>` + formula.defender.dex + `</b> × Destreza<br>` : ``) +
+                    (formula.defender.int !== 0 ? `<b>` + formula.defender.int + `</b> × Inteligencia<br>` : ``) +
+                    (formula.defender.mnd !== 0 ? `<b>` + formula.defender.mnd + `</b> × Mente<br>` : ``) +
+                    (formula.defender.res !== 0 ? `<b>` + formula.defender.res + `</b> × Resistencia<br>` : ``) +
                     ((formula.defender.wpatk !== 0 && (formula.defender.wpatk === formula.defender.aratk && formula.defender.wpatk === formula.defender.jwatk)) ?
-                        `<b>` + formula.attacker.wpatk + `</b> x Equipment ATK<br>` :
-                        (formula.defender.wpatk !== 0 ? `<b>` + formula.defender.wpatk + `</b> x Weapon ATK<br>` : ``) +
-                        (formula.defender.shatk !== 0 ? `<b>` + formula.defender.shatk + `</b> x Shield ATK<br>` : ``) +
-                        (formula.defender.aratk !== 0 ? `<b>` + formula.defender.aratk + `</b> x Armor ATK<br>` : ``) +
-                        (formula.defender.jwatk !== 0 ? `<b>` + formula.defender.jwatk + `</b> x Jewelry ATK<br>` : ``)) +
-                    (formula.defender.clsatk !== 0 ? `<b>` + formula.defender.clsatk + `</b> x Class ATK<br>` : ``) +
+                        `<b>` + formula.attacker.wpatk + `</b> × ATK de equipo<br>` :
+                        (formula.defender.wpatk !== 0 ? `<b>` + formula.defender.wpatk + `</b> × ATK de arma<br>` : ``) +
+                        (formula.defender.shatk !== 0 ? `<b>` + formula.defender.shatk + `</b> × ATK de escudo<br>` : ``) +
+                        (formula.defender.aratk !== 0 ? `<b>` + formula.defender.aratk + `</b> × ATK de armadura<br>` : ``) +
+                        (formula.defender.jwatk !== 0 ? `<b>` + formula.defender.jwatk + `</b> × ATK de joyería<br>` : ``)) +
+                    (formula.defender.clsatk !== 0 ? `<b>` + formula.defender.clsatk + `</b> × ATK de clase<br>` : ``) +
                     ((formula.defender.wpdef !== 0 && (formula.defender.wpdef === formula.defender.ardef && formula.defender.wpdef === formula.defender.jwdef)) ?
-                        `<b>` + formula.defender.wpdef + `</b> x Equipment DEF<br>` :
-                        (formula.defender.wpdef !== 0 ? `<b>` + formula.defender.wpdef + `</b> x Weapon DEF<br>` : ``) +
-                        (formula.defender.shdef !== 0 ? `<b>` + formula.defender.shdef + `</b> x Shield DEF<br>` : ``) +
-                        (formula.defender.ardef !== 0 ? `<b>` + formula.defender.ardef + `</b> x Armor DEF<br>` : ``) +
-                        (formula.defender.jwdef !== 0 ? `<b>` + formula.defender.jwdef + `</b> x Jewelry DEF<br>` : ``)) +
-                    (formula.defender.clsdef !== 0 ? `<b>` + formula.defender.clsdef + `</b> x Class DEF<br>` : ``) +
-                    ((formula.defender.wskl !== 0 && !tooltipData.includes('-nwa-')) ? `<b>` + formula.defender.wskl + `</b> x Weapon Skill Rank<br>` : ``) +
-                    (formula.defender.aug !== 0 ? `<b>` + formula.defender.aug + `</b> x Augment Skill Rank<br>` : ``) +
-                    (formula.defender.rac !== 0 ? `<b>` + formula.defender.rac + `</b> x Racial Skill Rank<br>` : ``)
+                        `<b>` + formula.defender.wpdef + `</b> × DEF de equipo<br>` :
+                        (formula.defender.wpdef !== 0 ? `<b>` + formula.defender.wpdef + `</b> × DEF de arma<br>` : ``) +
+                        (formula.defender.shdef !== 0 ? `<b>` + formula.defender.shdef + `</b> × DEF de escudo<br>` : ``) +
+                        (formula.defender.ardef !== 0 ? `<b>` + formula.defender.ardef + `</b> × DEF de armadura<br>` : ``) +
+                        (formula.defender.jwdef !== 0 ? `<b>` + formula.defender.jwdef + `</b> × DEF de joyería<br>` : ``)) +
+                    (formula.defender.clsdef !== 0 ? `<b>` + formula.defender.clsdef + `</b> × DEF de clase<br>` : ``) +
+                    ((formula.defender.wskl !== 0 && !tooltipData.includes('-nwa-')) ? `<b>` + formula.defender.wskl + `</b> × Rango de habilidad de arma<br>` : ``) +
+                    (formula.defender.aug !== 0 ? `<b>` + formula.defender.aug + `</b> × Rango de habilidad de mejora<br>` : ``) +
+                    (formula.defender.rac !== 0 ? `<b>` + formula.defender.rac + `</b> × Rango de habilidad racial<br>` : ``)
                 ;
             }
         } else if (tooltipData.startsWith('scalingheal-')) {
@@ -90,11 +90,11 @@ function activateTooltips () {
             if (Object.values(formula.attacker).some(val => val !== 0) || Object.values(formula.defender).some(val => val !== 0)) {
                 console.log(formula);
                 tooltipContent =
-                    (formula.attacker.vit !== 0 ? `<b>` + formula.attacker.vit + `</b> x Vitality<br>` : ``) +
-                    (formula.attacker.mnd !== 0 ? `<b>` + formula.attacker.mnd + `</b> x Mind<br>` : ``) +
-                    (formula.attacker.res !== 0 ? `<b>` + formula.attacker.res + `</b> x Resistance<br>` : ``) +
-                    (formula.attacker.aug !== 0 ? `<b>` + formula.attacker.aug + `</b> x Augment Skill Rank<br>` : ``) +
-                    (formula.attacker.rac !== 0 ? `<b>` + formula.attacker.rac + `</b> x Racial Skill Rank<br>` : ``)
+                    (formula.attacker.vit !== 0 ? `<b>` + formula.attacker.vit + `</b> × Vitalidad<br>` : ``) +
+                    (formula.attacker.mnd !== 0 ? `<b>` + formula.attacker.mnd + `</b> × Mente<br>` : ``) +
+                    (formula.attacker.res !== 0 ? `<b>` + formula.attacker.res + `</b> × Resistencia<br>` : ``) +
+                    (formula.attacker.aug !== 0 ? `<b>` + formula.attacker.aug + `</b> × Rango de habilidad de mejora<br>` : ``) +
+                    (formula.attacker.rac !== 0 ? `<b>` + formula.attacker.rac + `</b> × Rango de habilidad racial<br>` : ``)
                 ;
             }
         } else if (tooltipData.startsWith('scalingacc-')) {
@@ -102,33 +102,33 @@ function activateTooltips () {
             let formula = accuracyScaling[matches[0]];
             if (Object.values(formula.defender).some(val => val !== 0) || Object.keys(formula.attacker).some(key => ['frnt','side','back'].includes(key) && formula.attacker[key] !== 0)) {
                 if (!Object.values(formula.defender).some(val => val !== 0)) {
-                    tooltipContent += '<b>100</b> % Chance';
+                    tooltipContent += '<b>100</b> % de probabilidad';
                 } else {
                     tooltipContent +=
-                        (formula.attacker.dex !== 0 ? `<b>` + formula.attacker.dex + `</b> x Dexterity<br>` : ``) +
-                        (formula.attacker.agi !== 0 ? `<b>` + formula.attacker.agi + `</b> x Agility<br>` : ``) +
-                        (formula.attacker.int !== 0 ? `<b>` + formula.attacker.int + `</b> x Intelligence<br>` : ``) +
-                        (formula.attacker.mnd !== 0 ? `<b>` + formula.attacker.mnd + `</b> x Mind<br>` : ``) +
-                        (formula.attacker.avd !== 0 ? `<b>` + formula.attacker.avd + `</b> x Avoidance<br>` : ``) +
-                        ((formula.attacker.wskl !== 0 && !tooltipData.includes('-nwa-')) ? `<b>` + formula.attacker.wskl + `</b> x Weapon Skill Rank<br>` : ``) +
+                        (formula.attacker.dex !== 0 ? `<b>` + formula.attacker.dex + `</b> × Destreza<br>` : ``) +
+                        (formula.attacker.agi !== 0 ? `<b>` + formula.attacker.agi + `</b> × Agilidad<br>` : ``) +
+                        (formula.attacker.int !== 0 ? `<b>` + formula.attacker.int + `</b> × Inteligencia<br>` : ``) +
+                        (formula.attacker.mnd !== 0 ? `<b>` + formula.attacker.mnd + `</b> × Mente<br>` : ``) +
+                        (formula.attacker.avd !== 0 ? `<b>` + formula.attacker.avd + `</b> × Evasión<br>` : ``) +
+                        ((formula.attacker.wskl !== 0 && !tooltipData.includes('-nwa-')) ? `<b>` + formula.attacker.wskl + `</b> × Rango de habilidad de arma<br>` : ``) +
                         `<div class="text-center"><b>VS</b></div>` +
-                        (formula.defender.dex !== 0 ? `<b>` + formula.defender.dex + `</b> x Dexterity<br>` : ``) +
-                        (formula.defender.agi !== 0 ? `<b>` + formula.defender.agi + `</b> x Agility<br>` : ``) +
-                        (formula.defender.int !== 0 ? `<b>` + formula.defender.int + `</b> x Intelligence<br>` : ``) +
-                        (formula.defender.mnd !== 0 ? `<b>` + formula.defender.mnd + `</b> x Mind<br>` : ``) +
-                        (formula.defender.avd !== 0 ? `<b>` + formula.defender.avd + `</b> x Avoidance<br>` : ``) +
-                        ((formula.defender.wskl !== 0 && !tooltipData.includes('-nwa-')) ? `<b>` + formula.defender.wskl + `</b> x Weapon Skill Rank<br>` : ``)
+                        (formula.defender.dex !== 0 ? `<b>` + formula.defender.dex + `</b> × Destreza<br>` : ``) +
+                        (formula.defender.agi !== 0 ? `<b>` + formula.defender.agi + `</b> × Agilidad<br>` : ``) +
+                        (formula.defender.int !== 0 ? `<b>` + formula.defender.int + `</b> × Inteligencia<br>` : ``) +
+                        (formula.defender.mnd !== 0 ? `<b>` + formula.defender.mnd + `</b> × Mente<br>` : ``) +
+                        (formula.defender.avd !== 0 ? `<b>` + formula.defender.avd + `</b> × Evasión<br>` : ``) +
+                        ((formula.defender.wskl !== 0 && !tooltipData.includes('-nwa-')) ? `<b>` + formula.defender.wskl + `</b> × Rango de habilidad de arma<br>` : ``)
                     ;
                 }
                 if (Object.keys(formula.attacker).some(key => ['frnt','side','back'].includes(key) && formula.attacker[key] !== 0)) {
                     tooltipContent +=
-                        `<p><b>Limited</b></p>` +
-                        `<span class="acc-facing">Front:</span> ` +
-                        (formula.attacker.frnt !== 0 ? (formula.attacker.frnt > 0 ? `<small class="blue">min</small> <b>` + formula.attacker.frnt + `</b> %` : `<small class="red">max</small> <b>` + (100 + formula.attacker.frnt) + `</b> %`) : '-') + `<br>` +
-                        `<span class="acc-facing">Side:</span> ` +
-                        (formula.attacker.side !== 0 ? (formula.attacker.side > 0 ? `<small class="blue">min</small> <b>` + formula.attacker.side + `</b> %` : `<small class="red">max</small> <b>` + (100 + formula.attacker.side) + `</b> %`) : '-') + `<br>` +
-                        `<span class="acc-facing">Back:</span> ` +
-                        (formula.attacker.back !== 0 ? (formula.attacker.back > 0 ? `<small class="blue">min</small> <b>` + formula.attacker.back + `</b> %` : `<small class="red">max</small> <b>` + (100 + formula.attacker.back) + `</b> %`) : '-') + `<br>`
+                        `<p><b>Limitado</b></p>` +
+                        `<span class="acc-facing">Frontal:</span> ` +
+                        (formula.attacker.frnt !== 0 ? (formula.attacker.frnt > 0 ? `<small class="blue">mín.</small> <b>` + formula.attacker.frnt + `</b> %` : `<small class="red">máx.</small> <b>` + (100 + formula.attacker.frnt) + `</b> %`) : '-') + `<br>` +
+                        `<span class="acc-facing">Lateral:</span> ` +
+                        (formula.attacker.side !== 0 ? (formula.attacker.side > 0 ? `<small class="blue">mín.</small> <b>` + formula.attacker.side + `</b> %` : `<small class="red">máx.</small> <b>` + (100 + formula.attacker.side) + `</b> %`) : '-') + `<br>` +
+                        `<span class="acc-facing">Trasera:</span> ` +
+                        (formula.attacker.back !== 0 ? (formula.attacker.back > 0 ? `<small class="blue">mín.</small> <b>` + formula.attacker.back + `</b> %` : `<small class="red">máx.</small> <b>` + (100 + formula.attacker.back) + `</b> %`) : '-') + `<br>`
                     ;
                 }
             }
