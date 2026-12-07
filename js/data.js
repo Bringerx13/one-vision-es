@@ -2193,10 +2193,10 @@ const storyPoints = {
 
 const baseStats = {
     '0': {
-        'name': 'HP'
+        'name': 'PS'
     },
     '1': {
-        'name': 'MP'
+        'name': 'PM'
     },
     '2': {
         'name': 'Fuerza'
