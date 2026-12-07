@@ -554,7 +554,7 @@ const itemSets = [
         'short': 'OG',
         'active': 0,
         'passive': 195,
-        'description': '<b>Effect:</b><br/><small><i>(wear at least 3 set items)</i></small><br/><p>El portador obtiene un multiplicador de 1,2x en <b>Ofensiva</b> y <b>Potencia</b>, así como un multiplicador de 1,5x en <b>Dureza</b> y <b>Robustez</b></p>',
+        'description': '<b>Efecto:</b><br/><small><i>(equipa al menos 3 piezas del conjunto)</i></small><br/><p>El portador obtiene un multiplicador de 1,2x en <b>Ofensiva</b> y <b>Potencia</b>, así como un multiplicador de 1,5x en <b>Dureza</b> y <b>Robustez</b></p>',
         'color': 'black'
     },
     {
@@ -563,7 +563,7 @@ const itemSets = [
         'short': 'SM',
         'active': 277,
         'passive': 0,
-        'description': '<b>Effect:</b><br/><small><i>(wear at least 3 set items)</i></small><br/><p>El portador puede usar la habilidad activa <b>Fechorías</b></p>',
+        'description': '<b>Efecto:</b><br/><small><i>(equipa al menos 3 piezas del conjunto)</i></small><br/><p>El portador puede usar la habilidad activa <b>Fechorías</b></p>',
         'color': 'purple'
     },
     {
@@ -572,7 +572,7 @@ const itemSets = [
         'short': 'SP',
         'active': 0,
         'passive': 200,
-        'description': '<b>Effect:</b><br/><small><i>(wear at least 3 set items)</i></small><br/><p>El portador obtiene un multiplicador de 1,3x en la <b>ofensiva a distancia</b></p>',
+        'description': '<b>Efecto:</b><br/><small><i>(equipa al menos 3 piezas del conjunto)</i></small><br/><p>El portador obtiene un multiplicador de 1,3x en la <b>ofensiva a distancia</b></p>',
         'color': 'green'
     },
     {
@@ -581,7 +581,7 @@ const itemSets = [
         'short': 'DS',
         'active': 312,
         'passive': 0,
-        'description': '<b>Effect:</b><br/><small><i>(wear at least 3 set items)</i></small><br/><p>El portador puede usar la habilidad activa <b>Matadragones</b></p>',
+        'description': '<b>Efecto:</b><br/><small><i>(equipa al menos 3 piezas del conjunto)</i></small><br/><p>El portador puede usar la habilidad activa <b>Matadragones</b></p>',
         'color': 'red'
     }
 ];
