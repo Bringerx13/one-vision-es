@@ -3,18 +3,29 @@ function listObtains (itemId) {
     let obtainElement = document.createElement('div');
     let obtain = obtains.find((row) => row['id'] === itemId);
     if (!obtain || !obtain.obtained) return '';
+
     let obtainWays = obtain.obtained.split(' | ').map((way) => way.trim()).filter(Boolean);
-    if (!obtainWays.length) return '';
-    let infoList = document.createElement('ul');
-    infoList.classList.add('obtained');
+    let lists = {};
     obtainWays.forEach((way) => {
+        let category = 'get';
+        if (/^Se puede comprar/i.test(way)) category = 'buy';
+        else if (/^Se fabrica/i.test(way)) category = 'craft';
+        else if (/^Se obtiene al derrotar/i.test(way)) category = 'drop';
+        else if (/^Se roba/i.test(way)) category = 'steal';
+        else if (/subastas/i.test(way)) category = 'auction';
+
+        if (!lists[category]) {
+            lists[category] = document.createElement('ul');
+            lists[category].classList.add(category);
+            obtainElement.appendChild(lists[category]);
+        }
         let entry = document.createElement('li');
         entry.textContent = way;
-        infoList.appendChild(entry);
+        lists[category].appendChild(entry);
     });
-    obtainElement.appendChild(infoList);
     return obtainElement.innerHTML;
 }
+
 function unmaskBits (integer) {
 
     let unmaskedBits = [0,0,0,0,0,0,0,0];
