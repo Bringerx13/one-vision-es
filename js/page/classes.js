@@ -371,7 +371,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     spellName = '<span class="red">' + el.name + '</span>';
                 let listedSpell = document.createElement('li');
                     listedSpell.innerHTML = '<img src="' + abilityType[el.typ].icon + '">';
-                    listedSpell.innerHTML += spellName + '<b><small>Lv.&nbsp</small>' + el['sset' + item.magset] + '</b>';
+                    listedSpell.innerHTML += spellName + '<b><small>Niv.&nbsp</small>' + el['sset' + item.magset] + '</b>';
                     infoSpells.append(listedSpell);
                 if ( spellList[i + 1] && spellList[i + 1].typ !== el.typ ) {
                     let spacer = document.createElement('li');
