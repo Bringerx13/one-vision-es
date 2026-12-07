@@ -321,8 +321,8 @@ document.addEventListener('DOMContentLoaded', function() {
 
             if (ability.eff11) {
                 let effect1 = getEffectText(ability, 1);
-                if (item.name.indexOf('Palace Guide') >= 0)
-                    infoEffect.querySelector('.effect-1 .effect b').innerHTML = 'Teleports the party to a different section of the Palace of the Dead';
+                if ([1347, 1351, 1392].includes(item.id))
+                    infoEffect.querySelector('.effect-1 .effect b').textContent = 'Teletransporta al grupo a otra sección del Palacio de los Muertos.';
                 else
                     infoEffect.querySelector('.effect-1 .effect b').innerHTML = effect1.effect;
                 infoEffect.querySelector('.effect-1 .restrict b').innerHTML = effect1.restrict;
