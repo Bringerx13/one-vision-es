@@ -1897,7 +1897,7 @@
     },
     {
         "id": 17,
-        "name": "Armas Auxiliares",
+        "name": "Armas Cortas",
         "typ": 1,
         "var": "w",
         "ability": 0,
