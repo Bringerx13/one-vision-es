@@ -2391,29 +2391,32 @@ ol li:before {
   min-width: 40px;
 }
 #sidePanel.classes-panel .panel .content .stats-extra .equipment table {
-  display: block;
+  display: table;
   width: 100%;
-  margin-top: 8px;
+  table-layout: fixed;
+  margin-top: 5px;
 }
 #sidePanel.classes-panel .panel .content .stats-extra .equipment table + table {
-  margin-top: 14px;
+  margin-top: 8px;
 }
 #sidePanel.classes-panel .panel .content .stats-extra .equipment table tr {
-  display: block;
+  display: table-row;
 }
 #sidePanel.classes-panel .panel .content .stats-extra .equipment table tr td {
-  display: block;
-  width: 100% !important;
-  padding: 0 !important;
+  display: table-cell;
   box-sizing: border-box;
+  padding-top: 0;
+  padding-bottom: 0;
+  vertical-align: top;
 }
 #sidePanel.classes-panel .panel .content .stats-extra .equipment table tr td:first-child {
-  margin-bottom: 5px;
-  white-space: normal;
+  width: 112px;
+  padding-right: 12px;
+  white-space: nowrap;
   font-weight: bold;
 }
 #sidePanel.classes-panel .panel .content .stats-extra .equipment table tr td:last-child {
-  padding-left: 14px !important;
+  padding-left: 10px;
 }
 #sidePanel.classes-panel .panel .content .stats-extra .equipment table tr td ul {
   margin: 0;
@@ -2421,8 +2424,8 @@ ol li:before {
 }
 #sidePanel.classes-panel .panel .content .stats-extra .equipment table tr td ul li {
   font-size: 0.875rem;
-  line-height: 1.45;
-  margin-bottom: 4px;
+  line-height: 1.4;
+  margin-bottom: 3px;
 }
 #sidePanel.classes-panel .panel .content .stats-extra > span {
   font-weight: bold;
