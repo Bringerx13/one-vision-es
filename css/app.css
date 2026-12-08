@@ -3989,3 +3989,13 @@ ol li:before {
   overflow-wrap: anywhere;
 }
 
+/* Alinear la tipografía del efecto con la etiqueta «Al impactar». */
+#sidePanel.weapons-panel .panel .content .stats-top .on-hit table td:last-child,
+#sidePanel.armor-panel .panel .content .stats-top .on-hit table td:last-child {
+  padding-top: 0;
+}
+#sidePanel.weapons-panel .panel .content .stats-top .on-hit table td:last-child small,
+#sidePanel.armor-panel .panel .content .stats-top .on-hit table td:last-child small {
+  font-size: inherit;
+  line-height: inherit;
+}
