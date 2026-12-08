@@ -2059,7 +2059,7 @@
     {
         "id": 187,
         "name": "Bai Ze",
-        "obtained": "Se obtiene al derrotar a reptiliano hoplita en San Bronsa - Torre de la Ley Eterna n.º 7",
+        "obtained": "Se obtiene al derrotar a hoplita reptiliano en San Bronsa - Torre de la Ley Eterna n.º 7",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -5799,7 +5799,7 @@
     {
         "id": 527,
         "name": "Botas Eléctricas",
-        "obtained": "Se fabrica con Enquiridión de las Grebas | Se obtiene al derrotar a reptiliano hoplita en el capítulo 3 batalla de la ruta legal n.º 12 - Monte Weobry, Juggernaut orco en el capítulo 3 batalla neutral n.º 5 - Monte Hedon, Juggernaut orco en el capítulo 3 batalla de la ruta caótica n.º 12 - Monte Weobry",
+        "obtained": "Se fabrica con Enquiridión de las Grebas | Se obtiene al derrotar a hoplita reptiliano en el capítulo 3 batalla de la ruta legal n.º 12 - Monte Weobry, Juggernaut orco en el capítulo 3 batalla de la ruta neutral n.º 5 - Monte Hedon, Juggernaut orco en el capítulo 3 batalla de la ruta caótica n.º 12 - Monte Weobry",
         "craftbk": 1589,
         "ing1": 1486,
         "ing2": 1507,
@@ -11266,7 +11266,7 @@
     {
         "id": 1363,
         "name": "Arcano Muerto Viviente",
-        "obtained": "Se puede comprar en la tienda del Palacio de los Muertos desde el inicio del capítulo 4 | Se obtiene al derrotar a Cassandra en el capítulo 3 batalla neutral n.º 5 - Monte Hedon, caballero tétrico esqueleto femenino en el capítulo 4, Bosque salvaje de Phorampa n.º 13 - Tierra del suplicante",
+        "obtained": "Se puede comprar en la tienda del Palacio de los Muertos desde el inicio del capítulo 4 | Se obtiene al derrotar a Cassandra en el capítulo 3 batalla de la ruta neutral n.º 5 - Monte Hedon, caballero tétrico esqueleto femenino en el capítulo 4, Bosque salvaje de Phorampa n.º 13 - Tierra del suplicante",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -11277,7 +11277,7 @@
     {
         "id": 1364,
         "name": "Arcano Destierro",
-        "obtained": "Se puede comprar en la tienda de Deneb o en la tienda del Palacio de los Muertos desde el inicio del capítulo 4 | Se obtiene al derrotar a Moldova en el capítulo 1 batalla n.º 5 - Krysaro, embaucador (katana de una mano) en capítulo 2, Bosque salvaje de Phorampa n.º 3 - Campos de la Sombra Caída",
+        "obtained": "Se puede comprar en la tienda de Deneb o en la tienda del Palacio de los Muertos desde el inicio del capítulo 4 | Se obtiene al derrotar a Moldova en el capítulo 1 batalla n.º 5 - Krysaro, embaucador (katana de una mano) en el capítulo 2, Bosque salvaje de Phorampa n.º 3 - Campos de la Sombra Caída",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -11288,7 +11288,7 @@
     {
         "id": 1365,
         "name": "Arcano Maldición",
-        "obtained": "Se puede comprar en la tienda de Deneb o en la tienda del Palacio de los Muertos desde el inicio del capítulo 4 | Se obtiene al derrotar a Mago fantasma en el capítulo 3 batalla neutral n.º 4 - Puerto de Asyton, nigromante humano en el capítulo 3 batalla de la ruta legal n.º 11 - Pasaje de Almorica, bruja humana en el capítulo 3, Bosque salvaje de Phorampa n.º 10 - Descansa en verdes praderas",
+        "obtained": "Se puede comprar en la tienda de Deneb o en la tienda del Palacio de los Muertos desde el inicio del capítulo 4 | Se obtiene al derrotar a Mago fantasma en el capítulo 3 batalla de la ruta neutral n.º 4 - Puerto de Asyton, nigromante humano en el capítulo 3 batalla de la ruta legal n.º 11 - Pasaje de Almorica, bruja humana en el capítulo 3, Bosque salvaje de Phorampa n.º 10 - Descansa en verdes praderas",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -11398,7 +11398,7 @@
     {
         "id": 1375,
         "name": "Arcano Atrofia Mental",
-        "obtained": "Se puede comprar en la tienda de Deneb o en la tienda del Palacio de los Muertos desde el inicio del capítulo 4 | Se obtiene al derrotar a Cressida en el capítulo 3 batalla neutral n.º 6 - Hagia Banhamuba, nigromante humano en el capítulo 2, Bosque salvaje de Phorampa n.º 7 - La Costa Salvaje",
+        "obtained": "Se puede comprar en la tienda de Deneb o en la tienda del Palacio de los Muertos desde el inicio del capítulo 4 | Se obtiene al derrotar a Cressida en el capítulo 3 batalla de la ruta neutral n.º 6 - Hagia Banhamuba, nigromante humano en el capítulo 2, Bosque salvaje de Phorampa n.º 7 - La Costa Salvaje",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -11959,7 +11959,7 @@
     {
         "id": 1426,
         "name": "Marca de Ninja",
-        "obtained": "Se puede comprar en cualquier tienda desde el inicio del capítulo 3 | Se obtiene al derrotar a ninja humano (puños) en capítulo 2, Bosque salvaje de Phorampa n.º 6 - Colinas Aullantes (nivel <15)",
+        "obtained": "Se puede comprar en cualquier tienda desde el inicio del capítulo 3 | Se obtiene al derrotar a ninja humano (puños) en el capítulo 2, Bosque salvaje de Phorampa n.º 6 - Colinas Aullantes (nivel <15)",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -11970,7 +11970,7 @@
     {
         "id": 1427,
         "name": "Marca de Pícaro",
-        "obtained": "Se puede comprar en cualquier tienda desde el inicio del capítulo 3 | Se obtiene al derrotar a hombre halcón pícaro (daga) en Llanuras de Golborza batalla aleatoria (nivel <13), hombre halcón pícaro (arma corta) en capítulo 2, Bosque salvaje de Phorampa n.º 2 - Arroyo del Deshielo (nivel <14)",
+        "obtained": "Se puede comprar en cualquier tienda desde el inicio del capítulo 3 | Se obtiene al derrotar a hombre halcón pícaro (daga) en Llanuras de Golborza batalla aleatoria (nivel <13), hombre halcón pícaro (arma corta) en el capítulo 2, Bosque salvaje de Phorampa n.º 2 - Arroyo del Deshielo (nivel <14)",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -11992,7 +11992,7 @@
     {
         "id": 1429,
         "name": "Marca de Domador",
-        "obtained": "Se puede comprar en cualquier tienda desde el inicio del capítulo 3 | Se obtiene al derrotar a hombre halcón domador de bestias (lanza) en capítulo 2, Bosque salvaje de Phorampa n.º 2 - Arroyo del Deshielo (nivel <14)",
+        "obtained": "Se puede comprar en cualquier tienda desde el inicio del capítulo 3 | Se obtiene al derrotar a hombre halcón domador de bestias (lanza) en el capítulo 2, Bosque salvaje de Phorampa n.º 2 - Arroyo del Deshielo (nivel <14)",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -12003,7 +12003,7 @@
     {
         "id": 1430,
         "name": "Marca de Brujo",
-        "obtained": "Se puede comprar en cualquier tienda desde el inicio del capítulo 3 | Se obtiene al derrotar a bruja fantasma (cachiporra) en capítulo 2, Bosque salvaje de Phorampa n.º 7 - La Costa Salvaje (nivel <15)",
+        "obtained": "Se puede comprar en cualquier tienda desde el inicio del capítulo 3 | Se obtiene al derrotar a bruja fantasma (cachiporra) en el capítulo 2, Bosque salvaje de Phorampa n.º 7 - La Costa Salvaje (nivel <15)",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
@@ -12289,7 +12289,7 @@
     {
         "id": 1456,
         "name": "Marca de Jinete del viento",
-        "obtained": "Se fabrica con Falsificación | Se obtiene al derrotar a hombres halcón en campaña principal, hombre halcón arquero en el capítulo 2, Bosque salvaje de Phorampa n.º 2 - Arroyo del Deshielo | Se puede robar a hombres halcón during campaña principal, hombre halcón arquero en el capítulo 2, Bosque salvaje de Phorampa n.º 2 - Arroyo del Deshielo",
+        "obtained": "Se fabrica con Falsificación | Se obtiene al derrotar a hombres halcón en campaña principal, hombre halcón arquero en el capítulo 2, Bosque salvaje de Phorampa n.º 2 - Arroyo del Deshielo | Se puede robar a hombres halcón durante la campaña principal, hombre halcón arquero en el capítulo 2, Bosque salvaje de Phorampa n.º 2 - Arroyo del Deshielo",
         "craftbk": 1597,
         "ing1": 1508,
         "ing2": 1510,
@@ -13708,7 +13708,7 @@
     {
         "id": 1585,
         "name": "Guía de escudos",
-        "obtained": "Se obtiene al derrotar a reptiliano hoplita en el Templo de Greuza n.º 6 - 4.ª Bajada",
+        "obtained": "Se obtiene al derrotar a hoplita reptiliano en el Templo de Greuza n.º 6 - 4.ª Bajada",
         "craftbk": 0,
         "ing1": 0,
         "ing2": 0,
