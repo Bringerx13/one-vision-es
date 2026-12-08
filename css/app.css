@@ -2413,7 +2413,7 @@ ol li:before {
   width: 112px;
   padding-right: 12px;
   white-space: nowrap;
-  font-weight: bold;
+  font-weight: normal;
 }
 #sidePanel.classes-panel .panel .content .stats-extra .equipment table tr td:last-child {
   padding-left: 10px;
