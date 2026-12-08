@@ -15617,7 +15617,7 @@
     },
     {
         "id": 301,
-        "name": "Nulify Poison",
+        "name": "Anular Veneno",
         "typ": 16,
         "var": 0,
         "rtcost": 10,
@@ -18789,7 +18789,7 @@
     },
     {
         "id": 360,
-        "name": "Trap of The Magician",
+        "name": "Trampa del Mago",
         "typ": 17,
         "var": 0,
         "rtcost": 0,
@@ -18850,7 +18850,7 @@
     },
     {
         "id": 361,
-        "name": "Trap of The High Priestess",
+        "name": "Trampa de la Sacerdotisa",
         "typ": 17,
         "var": 0,
         "rtcost": 0,
@@ -19277,7 +19277,7 @@
     },
     {
         "id": 368,
-        "name": "Trap of The Hermit",
+        "name": "Trampa del Ermitaño",
         "typ": 17,
         "var": 0,
         "rtcost": 0,
@@ -19338,7 +19338,7 @@
     },
     {
         "id": 369,
-        "name": "Trap of the Fortune Wheel",
+        "name": "Trampa de la Rueda de la Fortuna",
         "typ": 17,
         "var": 0,
         "rtcost": 0,
@@ -24279,7 +24279,7 @@
     },
     {
         "id": 469,
-        "name": "Final Fortissimo",
+        "name": "Fortísimo Final",
         "typ": 37,
         "var": 0,
         "rtcost": 30,
@@ -26902,7 +26902,7 @@
     },
     {
         "id": 520,
-        "name": "Lament Of The Dead",
+        "name": "Lamento de los Muertos",
         "typ": 19,
         "var": 0,
         "rtcost": 15,
@@ -28366,7 +28366,7 @@
     },
     {
         "id": 515,
-        "name": "Potenciar Dragon",
+        "name": "Potenciar Dragón",
         "typ": 19,
         "var": 0,
         "rtcost": 15,
@@ -28427,7 +28427,7 @@
     },
     {
         "id": 622,
-        "name": "Corazon de Dragon",
+        "name": "Corazón de Dragón",
         "typ": 19,
         "var": 0,
         "rtcost": 20,
@@ -28610,7 +28610,7 @@
     },
     {
         "id": 514,
-        "name": "Potenciar Golem",
+        "name": "Potenciar Gólem",
         "typ": 19,
         "var": 0,
         "rtcost": 15,
@@ -32636,7 +32636,7 @@
     },
     {
         "id": 286,
-        "name": "Bind Ice",
+        "name": "Atadura de Hielo",
         "typ": 19,
         "var": 0,
         "rtcost": 15,
@@ -34100,7 +34100,7 @@
     },
     {
         "id": 539,
-        "name": "Controlar Golem",
+        "name": "Controlar Gólem",
         "typ": 19,
         "var": 0,
         "rtcost": 10,
@@ -34283,7 +34283,7 @@
     },
     {
         "id": 653,
-        "name": "Day Of Reckoning",
+        "name": "Día del Juicio",
         "typ": 18,
         "var": 0,
         "rtcost": 20,
