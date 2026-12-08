@@ -3901,7 +3901,7 @@ ol li:before {
 }
 #sidePanel.weapons-panel .on-hit table td:first-child,
 #sidePanel.armor-panel .on-hit table td:first-child {
-  width: 92px;
+  width: 100px;
   white-space: nowrap;
 }
 #sidePanel.weapons-panel .stats-extra ul li > span,
