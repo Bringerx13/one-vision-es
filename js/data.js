@@ -1567,86 +1567,86 @@ const abilityType = {
         'name': '—'
     },
     '22': {
-        'name': 'Técnica final de puño',
+        'name': 'Arte Suprema de puño',
         'icon': 'img/icons/equip-claw.png'
     },
     '23': {
-        'name': 'Técnica final de daga',
+        'name': 'Arte Suprema de daga',
         'icon': 'img/icons/equip-dagger.png'
     },
     '24': {
-        'name': 'Técnica final de espada de 1 mano',
+        'name': 'Arte Suprema de espada de 1 mano',
         'icon': 'img/icons/equip-sword1h.png'
     },
     '25': {
-        'name': 'Técnica final de espada de 2 manos',
+        'name': 'Arte Suprema de espada de 2 manos',
         'icon': 'img/icons/equip-sword2h.png'
     },
     '26': {
-        'name': 'Técnica final de hacha',
+        'name': 'Arte Suprema de hacha',
         'icon': 'img/icons/equip-axe1h.png'
     },
     '27': {
-        'name': 'Técnica final'
+        'name': 'Arte Suprema'
     },
     '28': {
-        'name': 'Técnica final de lanza',
+        'name': 'Arte Suprema de lanza',
         'icon': 'img/icons/equip-spear2h.png'
     },
     '29': {
-        'name': 'Técnica final de martillo',
+        'name': 'Arte Suprema de martillo',
         'icon': 'img/icons/equip-hammer2h.png'
     },
     '30': {
-        'name': 'Técnica final'
+        'name': 'Arte Suprema'
     },
     '31': {
-        'name': 'Técnica final de katana de 1 mano',
+        'name': 'Arte Suprema de katana de 1 mano',
         'icon': 'img/icons/equip-katana1h.png'
     },
     '32': {
-        'name': 'Técnica final de katana de 2 manos',
+        'name': 'Arte Suprema de katana de 2 manos',
         'icon': 'img/icons/equip-katana2h.png'
     },
     '33': {
-        'name': 'Técnica final de maza',
+        'name': 'Arte Suprema de maza',
         'icon': 'img/icons/equip-cudgel2h.png'
     },
     '34': {
-        'name': 'Técnica final'
+        'name': 'Arte Suprema'
     },
     '35': {
-        'name': 'Técnica final de látigo',
+        'name': 'Arte Suprema de látigo',
         'icon': 'img/icons/equip-whip.png'
     },
     '36': {
-        'name': 'Técnica final de grimorio',
+        'name': 'Arte Suprema de grimorio',
         'icon': 'img/icons/equip-spellbook.png'
     },
     '37': {
-        'name': 'Técnica final de instrumento',
+        'name': 'Arte Suprema de instrumento',
         'icon': 'img/icons/equip-instrument.png'
     },
     '38': {
-        'name': 'Técnica final'
+        'name': 'Arte Suprema'
     },
     '39': {
-        'name': 'Técnica final'
+        'name': 'Arte Suprema'
     },
     '40': {
-        'name': 'Técnica final de arma corta',
+        'name': 'Arte Suprema de arma corta',
         'icon': 'img/icons/equip-sidearm.png'
     },
     '41': {
-        'name': 'Técnica final de arco',
+        'name': 'Arte Suprema de arco',
         'icon': 'img/icons/equip-bow2h.png'
     },
     '42': {
-        'name': 'Técnica final de ballesta',
+        'name': 'Arte Suprema de ballesta',
         'icon': 'img/icons/equip-crossbow2h.png'
     },
     '43': {
-        'name': 'Técnica final de fusil',
+        'name': 'Arte Suprema de fusil',
         'icon': 'img/icons/equip-fusil2h.png'
     }
 };
