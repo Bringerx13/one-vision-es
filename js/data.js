@@ -765,16 +765,16 @@ const statusEffects = {
             'bonus': 'ptrfy'
         },
         '12': {
-            'name': 'Ligadura',
-            'effect': 'El movimiento está deshabilitado.</br><p><small><i>Las unidades inmovilizadas aún pueden sufrir empuje o desplazarse por otros medios.</i></small></p>'
+            'name': 'Inmovilización',
+            'effect': 'La unidad no puede moverse.<br><p><small><i>Aun así, puede ser empujada o desplazada por otros medios.</i></small></p>'
         },
         '13': {
             'name': 'Atado',
-            'effect': 'No se pueden realizar acciones, salvo habilidades activas.<p><small><i>Sobrescribe Inmóvil.</i></small></p>'
+            'effect': 'La unidad no puede realizar acciones, salvo habilidades activas.<p><small><i>Sobrescribe Inmovilización.</i></small></p>'
         },
         '14': {
             'name': 'PARO',
-            'effect': 'El contador de TE de la unidad se detiene e impide que llegue su turno.<p><small><i>Sobrescribe Inmóvil y Atado.</i></small></p><p><small><i>La unidad aún puede reaccionar con Contraataque, Ojo de la mente y Anticipación.</i></small></p>'
+            'effect': 'El contador de TE de la unidad se detiene e impide que llegue su turno.<p><small><i>Sobrescribe Inmovilización y Atado.</i></small></p><p><small><i>La unidad aún puede reaccionar con Contraataque, Ojo de la mente y Anticipación.</i></small></p>'
         },
         '15': {
             'name': 'Veneno',
