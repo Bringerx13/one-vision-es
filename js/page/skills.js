@@ -1,7 +1,7 @@
 
 document.addEventListener('DOMContentLoaded', function() {
 
-    const tableItemsJson = 'data/skills.json?v=20261208-translation-3',
+    const tableItemsJson = 'data/skills.json?v=20261208-shortarms',
         jobsJson = 'data/jobs.json',
         abilitiesJson = 'data/abilities.json?v=20261208-translation-3',
         magicJson = 'data/magic.json',
