@@ -976,7 +976,7 @@
     },
     {
         "id": 39,
-        "name": "Berda the Younger",
+        "name": "Berda el Joven",
         "typ": "D",
         "race": 2,
         "hp": 108,
@@ -1001,7 +1001,7 @@
     },
     {
         "id": 40,
-        "name": "Obda the Younger",
+        "name": "Obda el Joven",
         "typ": "D",
         "race": 2,
         "hp": 116,
@@ -1026,7 +1026,7 @@
     },
     {
         "id": 162,
-        "name": "Human Male",
+        "name": "Humano masculino",
         "typ": "G",
         "race": 1,
         "hp": 64,
@@ -1051,7 +1051,7 @@
     },
     {
         "id": 166,
-        "name": "Human Female",
+        "name": "Humano femenino",
         "typ": "G",
         "race": 1,
         "hp": 58,
@@ -1076,7 +1076,7 @@
     },
     {
         "id": 170,
-        "name": "Hawkman",
+        "name": "Hombre halcón",
         "typ": "G",
         "race": 1,
         "hp": 50,
@@ -1101,7 +1101,7 @@
     },
     {
         "id": 174,
-        "name": "Lizardman",
+        "name": "Reptiliano",
         "typ": "G",
         "race": 3,
         "hp": 76,
@@ -1151,7 +1151,7 @@
     },
     {
         "id": 182,
-        "name": "Orc",
+        "name": "Orco",
         "typ": "G",
         "race": 6,
         "hp": 68,
@@ -1176,7 +1176,7 @@
     },
     {
         "id": 186,
-        "name": "Skeleton Male",
+        "name": "Esqueleto masculino",
         "typ": "G",
         "race": 8,
         "hp": 48,
@@ -1201,7 +1201,7 @@
     },
     {
         "id": 190,
-        "name": "Skeleton Female",
+        "name": "Esqueleto femenino",
         "typ": "G",
         "race": 8,
         "hp": 42,
@@ -1226,7 +1226,7 @@
     },
     {
         "id": 194,
-        "name": "Ghost Male",
+        "name": "Fantasma masculino",
         "typ": "G",
         "race": 8,
         "hp": 28,
@@ -1251,7 +1251,7 @@
     },
     {
         "id": 198,
-        "name": "Ghost Female",
+        "name": "Fantasma femenino",
         "typ": "G",
         "race": 8,
         "hp": 22,
@@ -1276,7 +1276,7 @@
     },
     {
         "id": 202,
-        "name": "Faerie",
+        "name": "Hada",
         "typ": "G",
         "race": 7,
         "hp": 40,
@@ -1326,7 +1326,7 @@
     },
     {
         "id": 210,
-        "name": "Pumpkinhead",
+        "name": "Cabeza de calabaza",
         "typ": "G",
         "race": 9,
         "hp": 78,
@@ -1351,7 +1351,7 @@
     },
     {
         "id": 214,
-        "name": "Dragon",
+        "name": "Dragón",
         "typ": "G",
         "race": 4,
         "hp": 144,
@@ -1376,7 +1376,7 @@
     },
     {
         "id": 218,
-        "name": "Hydra",
+        "name": "Hidra",
         "typ": "G",
         "race": 4,
         "hp": 152,
@@ -1401,7 +1401,7 @@
     },
     {
         "id": 222,
-        "name": "Gryphon",
+        "name": "Grifo",
         "typ": "G",
         "race": 2,
         "hp": 100,
@@ -1426,7 +1426,7 @@
     },
     {
         "id": 226,
-        "name": "Cockatrice",
+        "name": "Cocatriz",
         "typ": "G",
         "race": 2,
         "hp": 88,
@@ -1451,7 +1451,7 @@
     },
     {
         "id": 230,
-        "name": "Octopus",
+        "name": "Pulpo",
         "typ": "G",
         "race": 2,
         "hp": 136,
@@ -1476,7 +1476,7 @@
     },
     {
         "id": 234,
-        "name": "Cyclops",
+        "name": "Cíclope",
         "typ": "G",
         "race": 2,
         "hp": 104,
@@ -1501,7 +1501,7 @@
     },
     {
         "id": 238,
-        "name": "Golem",
+        "name": "Gólem",
         "typ": "G",
         "race": 9,
         "hp": 176,
