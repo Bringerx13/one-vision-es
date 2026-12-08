@@ -5,11 +5,11 @@ document.addEventListener('DOMContentLoaded', function() {
         jobsJson = 'data/jobs.json',
         abilitiesJson = 'data/abilities.json',
         magicJson = 'data/magic.json',
-        obtainsJson = 'data/obtains.json',
+        obtainsJson = 'data/obtains.json?v=20261208-translation-2',
         weaponsJson = 'data/weapons.json',
         armorJson = 'data/armor.json',
         sundriesJson = 'data/sundries.json',
-        templatesJson = 'data/templates.json';
+        templatesJson = 'data/templates.json?v=20261208-translation-2';
     let skills = [],
         jobs = [],
         abilities = [],
