@@ -2393,12 +2393,22 @@ ol li:before {
 #sidePanel.classes-panel .panel .content .stats-extra .equipment table {
   margin-top: 5px;
 }
+#sidePanel.classes-panel .panel .content .stats-extra .equipment table + table {
+  margin-top: 10px;
+}
 #sidePanel.classes-panel .panel .content .stats-extra .equipment table tr td ul li {
   font-size: 0.875rem;
+  line-height: 1.35;
+  margin-bottom: 2px;
 }
 #sidePanel.classes-panel .panel .content .stats-extra .equipment table tr td:first-child {
-  width: 70px;
+  width: 125px;
+  padding-right: 10px;
   vertical-align: top;
+  white-space: nowrap;
+}
+#sidePanel.classes-panel .panel .content .stats-extra .equipment table tr td:last-child {
+  padding-left: 8px;
 }
 #sidePanel.classes-panel .panel .content .stats-extra > span {
   font-weight: bold;
