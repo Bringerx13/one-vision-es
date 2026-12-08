@@ -2,7 +2,7 @@
 document.addEventListener('DOMContentLoaded', function() {
 
     const magicJson = 'data/magic.json',
-        templatesJson = 'data/templates.json';
+        templatesJson = 'data/templates.json?v=20261208-translation-2';
 
     const templateTweaker = document.getElementById('templateTweaker'),
         tempTweakerTemplate = document.getElementById('tempTweakerTemplate'),
