@@ -3947,3 +3947,45 @@ ol li:before {
   white-space: normal;
   overflow-wrap: anywhere;
 }
+
+/* Corrección definitiva: reservar una columna propia para «Al impactar». */
+/* Igualamos la especificidad de las reglas originales del panel. */
+#sidePanel.weapons-panel .panel .content .stats-top .on-hit table {
+  display: block;
+  width: 100%;
+  table-layout: auto;
+}
+#sidePanel.weapons-panel .panel .content .stats-top .on-hit table tr,
+#sidePanel.armor-panel .panel .content .stats-top .on-hit table tr {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  column-gap: 12px;
+  align-items: start;
+  width: 100%;
+}
+#sidePanel.weapons-panel .panel .content .stats-top .on-hit table td:first-child,
+#sidePanel.armor-panel .panel .content .stats-top .on-hit table td:first-child {
+  display: block;
+  width: auto;
+  min-width: max-content;
+  padding: 0;
+  white-space: nowrap;
+  vertical-align: top;
+}
+#sidePanel.weapons-panel .panel .content .stats-top .on-hit table td:last-child,
+#sidePanel.armor-panel .panel .content .stats-top .on-hit table td:last-child {
+  display: block;
+  width: auto;
+  min-width: 0;
+  padding: 0;
+  vertical-align: top;
+}
+#sidePanel.weapons-panel .panel .content .stats-top .on-hit table td:last-child small,
+#sidePanel.armor-panel .panel .content .stats-top .on-hit table td:last-child small,
+#sidePanel.weapons-panel .panel .content .stats-top .on-hit table td:last-child b,
+#sidePanel.armor-panel .panel .content .stats-top .on-hit table td:last-child b {
+  display: block;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
