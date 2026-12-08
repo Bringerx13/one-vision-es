@@ -19,192 +19,110 @@
         </div>
         <div class="ov-content">
             <div>
-                <p>Si utilizas el emulador PPSSPP, o cualquier otro emulador que pueda ejecutar una carpeta con los archivos del juego como si fuera una ISO, sigue el primer método. Es más sencillo, rápido y solo requiere programas de uso general, por lo que puedes hacerlo prácticamente en cualquier dispositivo compatible con el emulador.</p>
-                <p>Para usar una PSP original o un emulador que solo pueda ejecutar juegos desde una imagen ISO, sigue el segundo método.</p>
+                <h3>Antes de empezar</h3>
+                <p>Esta guía explica cómo aplicar <b>nuestro parche de traducción al español de Tactics Ogre: Let Us Cling Together — One Vision</b>. El parche combina la traducción y el contenido de One Vision en una ISO lista para jugar; no necesitas descargar ni instalar el mod One Vision por separado ni realizar una instalación de datos.</p>
+                <p>Necesitas una copia propia de <b>Tactics Ogre: Let Us Cling Together para PSP, edición USA (ULUS10565)</b>, y el parche XDelta correspondiente. La descarga pública contiene el parche, no la imagen ISO del juego.</p>
+                <p><b>Descarga:</b> <a href="https://github.com/Bringerx13/Tactics-Ogre-One-Vision-ESP/releases/latest" target="_blank" rel="noopener noreferrer"><b>última versión del parche en GitHub Releases</b></a>. En la sección «Assets», descarga el archivo comprimido de la versión que quieras instalar y extrae el archivo <b>.xdelta</b>.</p>
+                <p><b>Comprueba la ISO de origen:</b> debe tener exactamente este SHA-1: <code>C215CB68B5D9163DC6A3CD4A75B7FC75E21BB2D3</code>. No apliques el parche a una ISO de otra región, modificada o que ya tenga One Vision instalado.</p>
             </div>
+
             <ul class="ov-accordion">
                 <li>
-                    <button class="accordion-title">Método para PPSSPP</button>
+                    <button class="accordion-title">Aplicar el parche en PC (Windows)</button>
                     <div class="accordion-content">
                         <div>
-                            Software necesario:
-                            <ul>
+                            <p>Necesitas <a href="https://github.com/marco-calautti/DeltaPatcher/releases" target="_blank" rel="noopener noreferrer"><b>Delta Patcher</b></a> y el archivo <b>.xdelta</b> extraído del paquete que descargaste.</p>
+                            <ol style="margin-top:20px;">
                                 <li>
-                                    Un gestor de archivos para copiar los archivos extraídos. Esta guía utiliza Solid Explorer en Android.
+                                    <p>Comprueba que tu ISO original es la edición USA (ULUS10565) y que su SHA-1 coincide con el indicado arriba. En Windows puedes calcularlo con PowerShell usando este comando:</p>
+                                    <pre><code>Get-FileHash -Path "RUTA\A\Tactics Ogre - Let Us Cling Together.iso" -Algorithm SHA1</code></pre>
                                 </li>
                                 <li>
-                                    Cualquier programa de compresión que pueda extraer <b>.iso</b> y <b>.7z</b> archivos<br>
-                                    La guía utiliza el descompresor 7Z en Android, pero puedes usar el que prefieras. PeaZip, por ejemplo, funciona bien en Windows, Linux y Mac.
-                                </li>
-                            </ul>
-                            <ol style="margin-top:30px;">
-                                <li>
-                                    <div class="ov-gallery">
-                                        <img src="img/installation/ppsspp_01.jpg">
-                                    </div>
-                                    <p>Empieza colocando la ISO del juego y el archivo comprimido del mod en una misma carpeta. No es obligatorio, pero resulta más cómodo.</p>
+                                    <p>Abre <b>Delta Patcher</b> y selecciona los siguientes archivos:</p>
+                                    <ul>
+                                        <li><b>Original file:</b> tu ISO USA original, sin modificaciones.</li>
+                                        <li><b>XDelta patch:</b> el archivo <b>.xdelta</b> extraído del paquete.</li>
+                                        <li><b>Output file:</b> el nombre y la ubicación de la nueva ISO, por ejemplo <code>Tactics_Ogre_One_Vision_ESP.iso</code>.</li>
+                                    </ul>
                                 </li>
                                 <li>
-                                    <div class="ov-gallery">
-                                        <img src="img/installation/ppsspp_02.jpg">
-                                        <img src="img/installation/ppsspp_03.jpg">
-                                    </div>
-                                    <p>Pulsa la ISO del juego, selecciona «Attempt Extract» y después «Extract here».</p>
-                                    <p class="blue"><small><i>Si estás actualizando desde una versión anterior del mod, puedes omitir este paso y utilizar la carpeta de archivos del juego que ya tienes.</i></small></p>
+                                    <p>Aplica el parche y espera a que Delta Patcher indique que el proceso ha terminado correctamente.</p>
                                 </li>
                                 <li>
-                                    <div class="ov-gallery">
-                                        <img src="img/installation/ppsspp_04.jpg">
-                                    </div>
-                                    <p>Haz lo mismo con el archivo del mod. Al terminar, tendrás dos carpetas: una con los archivos del juego y otra con los archivos del mod.</p>
-                                </li>
-                                <li>
-                                    <div class="ov-gallery">
-                                        <img src="img/installation/ppsspp_05.jpg">
-                                    </div>
-                                    <p>Cierra la aplicación de compresión 7Z, abre el gestor de archivos y vuelve a la carpeta anterior.</p>
-                                </li>
-                                <li>
-                                    <div class="ov-gallery">
-                                        <img src="img/installation/ppsspp_06.jpg">
-                                    </div>
-                                    <p>Abre la carpeta del mod y mantén pulsada la carpeta «PSP_GAME» hasta que aparezca el menú de acciones en la parte inferior. Pulsa el icono de copiar.</p>
-                                </li>
-                                <li>
-                                    <div class="ov-gallery">
-                                        <img src="img/installation/ppsspp_07.jpg">
-                                    </div>
-                                    <p>Vuelve a la carpeta anterior y abre la carpeta que contiene los archivos del juego. Allí verás otra carpeta «PSP_GAME». Pulsa «Pegar».</p>
-                                </li>
-                                <li>
-                                    <div class="ov-gallery">
-                                        <img src="img/installation/ppsspp_08.jpg">
-                                        <img src="img/installation/ppsspp_09.jpg">
-                                    </div>
-                                    <p>Cuando se te pregunte si quieres combinar las carpetas, marca «Recordar» y después pulsa «Combinar».</p>
-                                    <p>A continuación, se te preguntará si quieres sobrescribir los archivos. Marca «Recordar» y después pulsa «Nuevo».</p>
-                                </li>
-                                <li>
-                                    <div class="ov-gallery">
-                                        <img src="img/installation/ppsspp_10.jpg">
-                                    </div>
-                                    <p>Vuelve atrás, abre de nuevo la carpeta del mod y entra en la carpeta de instalación de datos correspondiente a tu versión del juego.</p>
-                                    <p>Si no sabes qué versión tienes, carga la ISO en PPSSPP y mantén pulsado el icono del juego en la lista hasta que aparezca la pantalla de información. Debería mostrar «ULUS10565» si tienes la versión de EE. UU. o «ULES01500» si tienes la versión europea.</p>
-                                    <p class="blue"><small><i>Si estás actualizando desde una versión anterior del mod, no necesitas volver a aplicar la corrección de instalación de datos. Puedes omitir este paso y los dos siguientes.</i></small></p>
-                                </li>
-                                <li>
-                                    <div class="ov-gallery">
-                                        <img src="img/installation/ppsspp_11.jpg">
-                                        <img src="img/installation/ppsspp_12.jpg">
-                                    </div>
-                                    <p>Dentro encontrarás otra carpeta «PSP_GAME». Manténla pulsada, cópiala, vuelve a la carpeta del juego y pégala allí.</p>
-                                </li>
-                                <li>
-                                    <div class="ov-gallery">
-                                        <img src="img/installation/ppsspp_13.jpg">
-                                        <img src="img/installation/ppsspp_14.jpg">
-                                    </div>
-                                    <p>Combina las carpetas y sobrescribe los archivos.</p>
-                                </li>
-                                <li>
-                                    <div class="ov-gallery">
-                                        <img src="img/installation/ppsspp_15.jpg">
-                                    </div>
-                                    <p>Para que sea más fácil añadir el juego a PPSSPP, ahora puedes eliminar todo excepto la carpeta que contiene los archivos del juego.</p>
-                                </li>
-                                <li>
-                                    <div class="ov-gallery">
-                                        <img src="img/installation/ppsspp_16.jpg">
-                                    </div>
-                                    <p>Abre PPSSPP, entra en la pestaña «Juegos» y pulsa «Examinar».</p>
-                                </li>
-                                <li>
-                                    <div class="ov-gallery">
-                                        <img src="img/installation/ppsspp_17.jpg">
-                                        <img src="img/installation/ppsspp_18.jpg">
-                                    </div>
-                                    <p>Navega hasta la carpeta que contiene los archivos del juego, pulsa «Usar esta carpeta» y concede a PPSSPP acceso a ella.</p>
-                                </li>
-                                <li>
-                                    <div class="ov-gallery">
-                                        <img src="img/installation/ppsspp_19.jpg">
-                                    </div>
-                                    <p>Eso es todo. Ya puedes iniciar el juego.</p>
-                                    <p>Para disfrutar de la mejor experiencia, también se recomienda utilizar el <a href="https://forums.ppsspp.org/showthread.php?tid=26100" target="_blank"><b>paquete de texturas HD de la interfaz</b></a> de Sirbagsalot.</p>
+                                    <p>Abre la ISO resultante en <a href="https://www.ppsspp.org/download/" target="_blank" rel="noopener noreferrer"><b>PPSSPP</b></a>. También puedes utilizarla en una PSP original compatible con la carga de imágenes ISO.</p>
                                 </li>
                             </ol>
+                            <p class="blue"><small><i>Conserva intacta la ISO original. El parche genera una copia nueva y no debería sobrescribir tu archivo de origen.</i></small></p>
                         </div>
                     </div>
                 </li>
             </ul>
+
             <ul class="ov-accordion">
                 <li>
-                    <button class="accordion-title">Método para ISO</button>
+                    <button class="accordion-title">Aplicar el parche en Android</button>
                     <div class="accordion-content">
-                        <div>Software necesario:
-                            <ul>
+                        <div>
+                            <p>Necesitas <a href="https://play.google.com/store/apps/details?id=org.emunix.unipatcher&hl=es_DO" target="_blank" rel="noopener noreferrer"><b>UniPatcher</b></a>, de Boris Timofeev, y un gestor de archivos o descompresor para extraer el archivo <b>.xdelta</b> del paquete descargado.</p>
+                            <ol style="margin-top:20px;">
                                 <li>
-                                    Necesitas <a href="https://www.romhacking.net/utilities/1218/" target="_blank"><b>UMDGen</b></a> para este método. Es un programa para Windows, aunque algunas personas han conseguido ejecutarlo en Linux o Mac mediante Wine. No lo he probado personalmente.<br>
-                                    Como alternativa, puedes utilizar un editor de ISO. Por experiencia propia, UltraISO funciona bien, pero es de pago, así que no lo recomiendo si solo lo necesitas para este proceso.
+                                    <p>Descarga el parche desde <a href="https://github.com/Bringerx13/Tactics-Ogre-One-Vision-ESP/releases/latest" target="_blank" rel="noopener noreferrer"><b>GitHub Releases</b></a> y extrae el archivo <b>.xdelta</b> del comprimido.</p>
                                 </li>
                                 <li>
-                                    También necesitas un programa capaz de descomprimir archivos 7z. Seguramente ya tengas uno.
-                                </li>
-                            </ul>
-                            <ol style="margin-top:30px;">
-                                <li>
-                                    <div class="ov-gallery">
-                                        <img src="img/installation/iso_01.jpg">
-                                    </div>
-                                    <p>Primero, extrae el mod en una carpeta independiente.</p>
+                                    <p>Asegúrate de que la ISO que vas a utilizar es la edición USA (ULUS10565) y corresponde al SHA-1 <code>C215CB68B5D9163DC6A3CD4A75B7FC75E21BB2D3</code>.</p>
                                 </li>
                                 <li>
-                                    <div class="ov-gallery">
-                                        <img src="img/installation/iso_02.jpg">
-                                    </div>
-                                    <p>Inicia UMDGen y abre la imagen ISO.</p>
-                                    <p class="blue"><small><i>Puedes utilizar una ISO que ya tengas con una versión anterior del mod; no es necesario conseguir una imagen nueva.</i></small></p>
-                                    <p class="red"><small><i>Si UMDGen no se inicia, abre el menú Inicio, haz clic derecho en «Mi PC» y selecciona «Propiedades». Entra en «Configuración avanzada del sistema», abre la pestaña «Opciones avanzadas» y pulsa «Configuración» en el apartado «Rendimiento». Después, entra en «Prevención de ejecución de datos» (debes seleccionar «Activar DEP para todos los programas») y pulsa «Agregar» para buscar UMDGen. Cuando termines, puedes restaurar la configuración anterior.</i></small></p>
+                                    <p>Instala y abre <b>UniPatcher</b> desde Google Play.</p>
                                 </li>
                                 <li>
-                                    <div class="ov-gallery">
-                                        <img src="img/installation/iso_03.jpg">
-                                    </div>
-                                    <p>Cuando se abra la imagen, comprueba que estás en la raíz y que puedes ver la carpeta «PSP_GAME» a la derecha.</p>
+                                    <p>En UniPatcher, selecciona estos archivos:</p>
+                                    <ul>
+                                        <li><b>Archivo ROM:</b> tu ISO USA original, sin modificaciones.</li>
+                                        <li><b>Archivo de parche:</b> el archivo <b>.xdelta</b> que extrajiste.</li>
+                                        <li><b>Archivo de salida:</b> elige dónde guardar la ISO traducida y asígnale un nombre distinto, por ejemplo <code>Tactics_Ogre_One_Vision_ESP.iso</code>.</li>
+                                    </ul>
                                 </li>
                                 <li>
-                                    <div class="ov-gallery">
-                                        <img src="img/installation/iso_04.jpg">
-                                        <img src="img/installation/iso_05.jpg">
-                                    </div>
-                                    <p>Abre la carpeta del mod y arrastra la carpeta «PSP_GAME» hasta la ventana de UMDGen.</p>
-                                    <p>Se te preguntará si quieres sobrescribir los archivos existentes. Pulsa «Sí a todo».</p>
+                                    <p>Pulsa el botón rojo para iniciar el parcheado y espera a que UniPatcher confirme que ha terminado.</p>
                                 </li>
                                 <li>
-                                    <div class="ov-gallery">
-                                        <img src="img/installation/iso_06.jpg">
-                                    </div>
-                                    <p>Ahora abre la carpeta de instalación de datos correspondiente a tu versión del juego.</p>
-                                    <p>Si no sabes qué versión tienes, puedes comprobarlo en UMDGen. Selecciona la pestaña «UMD Properties» y verás el código bajo «Disc name». Después, vuelve a la pestaña «Explorer».</p>
-                                    <p class="blue"><small><i>Si estás actualizando desde una versión anterior del mod, no necesitas volver a aplicar la corrección de instalación de datos. Puedes omitir este paso y el siguiente.</i></small></p>
-                                </li>
-                                <li>
-                                    <div class="ov-gallery">
-                                        <img src="img/installation/iso_07.jpg">
-                                        <img src="img/installation/iso_08.jpg">
-                                    </div>
-                                    <p>Dentro de la carpeta de instalación de datos encontrarás otra carpeta «PSP_GAME». Arrástrala hasta la ventana de UMDGen.</p>
-                                    <p>Dentro de la carpeta de instalación de datos encontrarás otra carpeta «PSP_GAME». Arrástrala hasta la ventana de UMDGen y pulsa «Sí a todo» cuando te pregunte si quieres sobrescribir los archivos.</p>
-                                </li>
-                                <li>
-                                    <div class="ov-gallery">
-                                        <img src="img/installation/iso_09.jpg">
-                                        <img src="img/installation/iso_10.jpg">
-                                    </div>
-                                    <p>Haz clic en «File -> Save as -> Uncompressed (*.iso)».<br>Después, elige dónde guardar la nueva imagen ISO y asígnale un nombre fácil de reconocer, preferiblemente con la versión del mod.</p>
-                                    <p>Ahora puedes utilizar la imagen ISO en cualquier emulador o en una PSP original compatible con la carga de imágenes.</p>
+                                    <p>Abre la ISO resultante en <a href="https://www.ppsspp.org/download/" target="_blank" rel="noopener noreferrer"><b>PPSSPP</b></a>.</p>
                                 </li>
                             </ol>
+                            <p class="blue"><small><i>Conserva intacta la ISO original y asegúrate de tener espacio libre suficiente para guardar también la ISO traducida.</i></small></p>
+                        </div>
+                    </div>
+                </li>
+            </ul>
+
+            <ul class="ov-accordion">
+                <li>
+                    <button class="accordion-title">Pack de texturas HD para PPSSPP (opcional)</button>
+                    <div class="accordion-content">
+                        <div>
+                            <p>Para mejorar la interfaz del juego puedes instalar el <b>Tactics Ogre LUCT HD UI v0.9.9</b>, creado por Sirbagsalot. Es un paquete independiente y opcional; no es necesario para jugar con la traducción.</p>
+                            <ul>
+                                <li><b>PC / versión estándar PNG:</b> <a href="https://www.mediafire.com/file/xl9q1t063v9m7g3/Tactics_Ogre_HD_UI_v0.9.9.rar/file" target="_blank" rel="noopener noreferrer">descargar HD UI Pack v0.9.9 (PNG)</a>.</li>
+                                <li><b>Android / versión KTX2:</b> <a href="https://www.mediafire.com/file/tc6ze5zruhv5vm2/Tactics_Ogre_HD_UI_v0.9.9_-_KTX2_Version.rar/file" target="_blank" rel="noopener noreferrer">descargar HD UI Pack v0.9.9 (KTX2)</a>.</li>
+                            </ul>
+                            <ol style="margin-top:20px;">
+                                <li>
+                                    <p>Descarga y extrae el paquete correspondiente a tu dispositivo.</p>
+                                </li>
+                                <li>
+                                    <p>Copia la carpeta <code>ULUS10565</code> del paquete dentro de <code>PSP/TEXTURES/</code> de PPSSPP. La ruta final debe ser <code>PSP/TEXTURES/ULUS10565/</code>.</p>
+                                </li>
+                                <li>
+                                    <p>Para la versión estándar PNG, coloca el archivo <code>textures.ini</code> adaptado que se ofrece en <a href="https://github.com/Bringerx13/Tactics-Ogre-One-Vision-ESP/releases/latest" target="_blank" rel="noopener noreferrer"><b>GitHub Releases</b></a> directamente dentro de <code>PSP/TEXTURES/ULUS10565/</code>, junto a las carpetas de imágenes. Si ya existe otro archivo con ese nombre, reemplázalo.</p>
+                                </li>
+                                <li>
+                                    <p>En PPSSPP, activa <b>Ajustes → Herramientas → Herramientas de desarrollador → Reemplazar texturas</b>. Según la versión del emulador, esta opción también puede aparecer en <b>Ajustes → Gráficos</b>.</p>
+                                </li>
+                                <li>
+                                    <p>Comprueba que <b>Guardar texturas nuevas</b> esté desactivado y configura <b>Screen Scaling Filter</b> en <b>Linear</b>.</p>
+                                </li>
+                            </ol>
+                            <p class="blue"><small><i>El archivo <code>textures.ini</code> adaptado es para la versión estándar PNG. La versión KTX2 para móviles utiliza rutas diferentes: no combines el archivo de configuración PNG con el paquete KTX2.</i></small></p>
                         </div>
                     </div>
                 </li>
