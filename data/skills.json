@@ -6242,7 +6242,7 @@
     },
     {
         "id": 196,
-        "name": "Field Achemy I",
+        "name": "Alquimia de campo I",
         "typ": 1,
         "var": 0,
         "ability": 0,
@@ -6321,7 +6321,7 @@
     },
     {
         "id": 197,
-        "name": "Field Achemy II",
+        "name": "Alquimia de campo II",
         "typ": 1,
         "var": 0,
         "ability": 0,
@@ -8849,7 +8849,7 @@
     },
     {
         "id": 240,
-        "name": "Lament Of The Dead",
+        "name": "Lamento de los Muertos",
         "typ": 2,
         "var": 0,
         "ability": 520,
@@ -10745,7 +10745,7 @@
     },
     {
         "id": 235,
-        "name": "Potenciar Dragon",
+        "name": "Potenciar Dragón",
         "typ": 2,
         "var": 0,
         "ability": 515,
@@ -10903,7 +10903,7 @@
     },
     {
         "id": 342,
-        "name": "Corazon de Dragon",
+        "name": "Corazón de Dragón",
         "typ": 2,
         "var": 0,
         "ability": 622,
@@ -11377,7 +11377,7 @@
     },
     {
         "id": 234,
-        "name": "Potenciar Golem",
+        "name": "Potenciar Gólem",
         "typ": 2,
         "var": 0,
         "ability": 514,
@@ -16275,7 +16275,7 @@
     },
     {
         "id": 73,
-        "name": "Instill Lightning",
+        "name": "Imbuir Rayo",
         "typ": 2,
         "var": "ie",
         "ability": 283,
@@ -16433,7 +16433,7 @@
     },
     {
         "id": 75,
-        "name": "Instill Fire",
+        "name": "Imbuir Fuego",
         "typ": 2,
         "var": "ie",
         "ability": 285,
@@ -16512,7 +16512,7 @@
     },
     {
         "id": 76,
-        "name": "Instill Ice",
+        "name": "Imbuir Hielo",
         "typ": 2,
         "var": "ie",
         "ability": 286,
@@ -16670,7 +16670,7 @@
     },
     {
         "id": 78,
-        "name": "Instill Dark",
+        "name": "Imbuir Oscuridad",
         "typ": 2,
         "var": "ie",
         "ability": 288,
@@ -19435,7 +19435,7 @@
     },
     {
         "id": 259,
-        "name": "Controlar Golem",
+        "name": "Controlar Gólem",
         "typ": 2,
         "var": 0,
         "ability": 539,
@@ -19830,7 +19830,7 @@
     },
     {
         "id": 373,
-        "name": "Day Of Reckoning",
+        "name": "Día del Juicio",
         "typ": 4,
         "var": 0,
         "ability": 653,
