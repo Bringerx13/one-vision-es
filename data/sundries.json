@@ -193,7 +193,7 @@
     },
     {
         "id": 1034,
-        "name": "Gerum Powder",
+        "name": "Polvo de Gerum",
         "typ": 32,
         "alch": 0,
         "effect": 299,
@@ -497,7 +497,7 @@
     },
     {
         "id": 1064,
-        "name": "Dynast King's Mead",
+        "name": "Hidromiel del Rey Dinasta",
         "typ": 32,
         "alch": 0,
         "effect": 329,
@@ -1025,7 +1025,7 @@
     },
     {
         "id": 1114,
-        "name": "Temperance",
+        "name": "Templanza",
         "typ": 32,
         "alch": 0,
         "effect": 334,
@@ -6257,7 +6257,7 @@
     },
     {
         "id": 1433,
-        "name": "Juggernaut's Mark",
+        "name": "Marca de Coloso",
         "typ": 35,
         "alch": 0,
         "effect": 0,
@@ -8225,7 +8225,7 @@
     },
     {
         "id": 1556,
-        "name": "2H Sword Enchiridion",
+        "name": "Manual de espada de 2 manos",
         "typ": 37,
         "alch": 0,
         "effect": 0,
@@ -8337,7 +8337,7 @@
     },
     {
         "id": 1563,
-        "name": "2H Katana Enchiridion",
+        "name": "Manual de katana de 2 manos",
         "typ": 37,
         "alch": 0,
         "effect": 0,
