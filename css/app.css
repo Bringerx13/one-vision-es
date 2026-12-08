@@ -3908,3 +3908,42 @@ ol li:before {
 #sidePanel.armor-panel .stats-extra ul li > span {
   margin-right: 6px;
 }
+
+
+/* Evita que el efecto de «Al impactar» invada su etiqueta. */
+#sidePanel.weapons-panel .on-hit table,
+#sidePanel.armor-panel .on-hit table {
+  display: block;
+  width: 100%;
+  table-layout: auto;
+}
+#sidePanel.weapons-panel .on-hit table tr,
+#sidePanel.armor-panel .on-hit table tr {
+  display: flex;
+  align-items: flex-start;
+  width: 100%;
+}
+#sidePanel.weapons-panel .on-hit table td:first-child,
+#sidePanel.armor-panel .on-hit table td:first-child {
+  display: block;
+  flex: 0 0 auto;
+  width: auto;
+  white-space: nowrap;
+  padding-right: 8px;
+}
+#sidePanel.weapons-panel .on-hit table td:last-child,
+#sidePanel.armor-panel .on-hit table td:last-child {
+  display: block;
+  flex: 1 1 0;
+  width: auto;
+  min-width: 0;
+}
+#sidePanel.weapons-panel .on-hit table td:last-child small,
+#sidePanel.armor-panel .on-hit table td:last-child small {
+  display: block;
+}
+#sidePanel.weapons-panel .on-hit table td:last-child b,
+#sidePanel.armor-panel .on-hit table td:last-child b {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
