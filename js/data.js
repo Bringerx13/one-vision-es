@@ -397,7 +397,7 @@ const itemTypes = {
         'icon2': 'img/icons/equip-instrument.png'
     },
     '177': {
-        'name': 'Armas secundarias',
+        'name': 'Armas Cortas',
         'icon1': 'img/icons/equip-sidearm.png',
         'icon2': 'img/icons/equip-throwing.png'
     },
@@ -1634,7 +1634,7 @@ const abilityType = {
         'name': 'Técnica final'
     },
     '40': {
-        'name': 'Técnica final de arma secundaria',
+        'name': 'Técnica final de arma corta',
         'icon': 'img/icons/equip-sidearm.png'
     },
     '41': {
