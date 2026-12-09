@@ -97,7 +97,7 @@
     },
     {
         "id": 1028,
-        "name": "Infusión de Polvo Estelar",
+        "name": "Infusión Estelar",
         "typ": 32,
         "alch": 0,
         "effect": 293,
@@ -465,7 +465,7 @@
     },
     {
         "id": 1052,
-        "name": "Polvo de Lagarto Negro",
+        "name": "Polvo de Varano",
         "typ": 32,
         "alch": 0,
         "effect": 326,
@@ -1553,7 +1553,7 @@
     },
     {
         "id": 1135,
-        "name": "Cera de Rana Perlada",
+        "name": "Cera de Rana Perla",
         "typ": 32,
         "alch": 0,
         "effect": 0,
@@ -6833,7 +6833,7 @@
     },
     {
         "id": 1463,
-        "name": "Mineral de Baja Calidad",
+        "name": "Mineral Inferior",
         "typ": 36,
         "alch": 0,
         "effect": 0,
@@ -8113,7 +8113,7 @@
     },
     {
         "id": 1549,
-        "name": "Combate cuerpo a cuerpo I",
+        "name": "Cuerpo a cuerpo I",
         "typ": 37,
         "alch": 0,
         "effect": 0,
@@ -8129,7 +8129,7 @@
     },
     {
         "id": 1550,
-        "name": "Combate cuerpo a cuerpo II",
+        "name": "Cuerpo a cuerpo II",
         "typ": 37,
         "alch": 0,
         "effect": 0,
@@ -8145,7 +8145,7 @@
     },
     {
         "id": 1551,
-        "name": "El puño",
+        "name": "El Puño",
         "typ": 37,
         "alch": 0,
         "effect": 0,
@@ -8161,7 +8161,7 @@
     },
     {
         "id": 1552,
-        "name": "Guía de armas de puño",
+        "name": "Guía de Puños",
         "typ": 37,
         "alch": 0,
         "effect": 0,
@@ -8177,7 +8177,7 @@
     },
     {
         "id": 1553,
-        "name": "La hoja",
+        "name": "La Hoja",
         "typ": 37,
         "alch": 0,
         "effect": 0,
@@ -8193,7 +8193,7 @@
     },
     {
         "id": 1554,
-        "name": "Guía de dagas",
+        "name": "Guía de Dagas",
         "typ": 37,
         "alch": 0,
         "effect": 0,
@@ -8209,7 +8209,7 @@
     },
     {
         "id": 1555,
-        "name": "Guía de espadas",
+        "name": "Guía de Espadas",
         "typ": 37,
         "alch": 0,
         "effect": 0,
@@ -8225,7 +8225,7 @@
     },
     {
         "id": 1556,
-        "name": "Manual de espada de 2 manos",
+        "name": "Guía de Espadas 2M",
         "typ": 37,
         "alch": 0,
         "effect": 0,
@@ -8241,7 +8241,7 @@
     },
     {
         "id": 1557,
-        "name": "Hachas, lanzas y martillos",
+        "name": "Hachas, Lanzas y Martillos",
         "typ": 37,
         "alch": 0,
         "effect": 0,
@@ -8257,7 +8257,7 @@
     },
     {
         "id": 1558,
-        "name": "Guía de hachas",
+        "name": "Guía de Hachas",
         "typ": 37,
         "alch": 0,
         "effect": 0,
@@ -8273,7 +8273,7 @@
     },
     {
         "id": 1559,
-        "name": "Guía de lanzas",
+        "name": "Guía de Lanzas",
         "typ": 37,
         "alch": 0,
         "effect": 0,
@@ -8289,7 +8289,7 @@
     },
     {
         "id": 1560,
-        "name": "Guía de martillos",
+        "name": "Guía de Martillos",
         "typ": 37,
         "alch": 0,
         "effect": 0,
@@ -8305,7 +8305,7 @@
     },
     {
         "id": 1561,
-        "name": "La katana",
+        "name": "La Katana",
         "typ": 37,
         "alch": 0,
         "effect": 0,
@@ -8321,7 +8321,7 @@
     },
     {
         "id": 1562,
-        "name": "Guía de katanas",
+        "name": "Guía de Katanas",
         "typ": 37,
         "alch": 0,
         "effect": 0,
@@ -8337,7 +8337,7 @@
     },
     {
         "id": 1563,
-        "name": "Manual de katana de 2 manos",
+        "name": "Guía de Katanas 2M",
         "typ": 37,
         "alch": 0,
         "effect": 0,
@@ -8353,7 +8353,7 @@
     },
     {
         "id": 1564,
-        "name": "Armas exóticas",
+        "name": "Las Exóticas",
         "typ": 37,
         "alch": 0,
         "effect": 0,
@@ -8369,7 +8369,7 @@
     },
     {
         "id": 1565,
-        "name": "Guía de herramientas mágicas",
+        "name": "Guía Mágica",
         "typ": 37,
         "alch": 0,
         "effect": 0,
@@ -8385,7 +8385,7 @@
     },
     {
         "id": 1566,
-        "name": "Guía de látigos",
+        "name": "Guía de Látigos",
         "typ": 37,
         "alch": 0,
         "effect": 0,
@@ -8401,7 +8401,7 @@
     },
     {
         "id": 1569,
-        "name": "Guía de instrumentos",
+        "name": "Guía de Instrumentos",
         "typ": 37,
         "alch": 0,
         "effect": 0,
@@ -8417,7 +8417,7 @@
     },
     {
         "id": 1570,
-        "name": "Combate a distancia I",
+        "name": "A distancia I",
         "typ": 37,
         "alch": 0,
         "effect": 0,
@@ -8433,7 +8433,7 @@
     },
     {
         "id": 1571,
-        "name": "Combate a distancia II",
+        "name": "A distancia II",
         "typ": 37,
         "alch": 0,
         "effect": 0,
@@ -8449,7 +8449,7 @@
     },
     {
         "id": 1572,
-        "name": "Los caminos de lo salvaje",
+        "name": "Caminos de lo Salvaje",
         "typ": 37,
         "alch": 0,
         "effect": 0,
@@ -8465,7 +8465,7 @@
     },
     {
         "id": 1573,
-        "name": "El arco",
+        "name": "El Arco",
         "typ": 37,
         "alch": 0,
         "effect": 0,
@@ -8481,7 +8481,7 @@
     },
     {
         "id": 1574,
-        "name": "Guía de arcos",
+        "name": "Guía de Arcos",
         "typ": 37,
         "alch": 0,
         "effect": 0,
@@ -8497,7 +8497,7 @@
     },
     {
         "id": 1575,
-        "name": "La ballesta",
+        "name": "La Ballesta",
         "typ": 37,
         "alch": 0,
         "effect": 0,
@@ -8513,7 +8513,7 @@
     },
     {
         "id": 1576,
-        "name": "Guía de ballestas",
+        "name": "Guía de Ballestas",
         "typ": 37,
         "alch": 0,
         "effect": 0,
@@ -8529,7 +8529,7 @@
     },
     {
         "id": 1577,
-        "name": "El fusil",
+        "name": "El Fusil",
         "typ": 37,
         "alch": 0,
         "effect": 0,
@@ -8545,7 +8545,7 @@
     },
     {
         "id": 1578,
-        "name": "Guía de fusiles",
+        "name": "Guía de Fusiles",
         "typ": 37,
         "alch": 0,
         "effect": 0,
@@ -8561,7 +8561,7 @@
     },
     {
         "id": 1579,
-        "name": "Armas arrojadizas",
+        "name": "Armas Arrojadizas",
         "typ": 37,
         "alch": 0,
         "effect": 0,
@@ -8577,7 +8577,7 @@
     },
     {
         "id": 1583,
-        "name": "Fabricación de armaduras",
+        "name": "Armería",
         "typ": 37,
         "alch": 0,
         "effect": 0,
@@ -8593,7 +8593,7 @@
     },
     {
         "id": 1584,
-        "name": "Fabricación de escudos",
+        "name": "Escudería",
         "typ": 37,
         "alch": 0,
         "effect": 0,
@@ -8609,7 +8609,7 @@
     },
     {
         "id": 1585,
-        "name": "Guía de escudos",
+        "name": "Guía de Escudos",
         "typ": 37,
         "alch": 0,
         "effect": 0,
@@ -8625,7 +8625,7 @@
     },
     {
         "id": 1586,
-        "name": "Guía de cascos",
+        "name": "Guía de Cascos",
         "typ": 37,
         "alch": 0,
         "effect": 0,
@@ -8641,7 +8641,7 @@
     },
     {
         "id": 1587,
-        "name": "Guía de armaduras de torso",
+        "name": "Guía de Torsos",
         "typ": 37,
         "alch": 0,
         "effect": 0,
@@ -8657,7 +8657,7 @@
     },
     {
         "id": 1588,
-        "name": "Guía de guardabrazos",
+        "name": "Guía de Brazales",
         "typ": 37,
         "alch": 0,
         "effect": 0,
@@ -8673,7 +8673,7 @@
     },
     {
         "id": 1589,
-        "name": "Guía de grebas",
+        "name": "Guía de Grebas",
         "typ": 37,
         "alch": 0,
         "effect": 0,
@@ -8721,7 +8721,7 @@
     },
     {
         "id": 1592,
-        "name": "Guía de joyería",
+        "name": "Guía de Joyería",
         "typ": 37,
         "alch": 0,
         "effect": 0,
@@ -8737,7 +8737,7 @@
     },
     {
         "id": 1593,
-        "name": "Códice de minerales",
+        "name": "Códice de Minerales",
         "typ": 37,
         "alch": 0,
         "effect": 0,
@@ -8753,7 +8753,7 @@
     },
     {
         "id": 1594,
-        "name": "Códice de gemas",
+        "name": "Códice de Gemas",
         "typ": 37,
         "alch": 0,
         "effect": 0,
@@ -8769,7 +8769,7 @@
     },
     {
         "id": 1595,
-        "name": "Códice de la vida",
+        "name": "Códice de la Vida",
         "typ": 37,
         "alch": 0,
         "effect": 0,
@@ -8801,7 +8801,7 @@
     },
     {
         "id": 1597,
-        "name": "Falsificación",
+        "name": "Forja",
         "typ": 37,
         "alch": 0,
         "effect": 0,
