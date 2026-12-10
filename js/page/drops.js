@@ -5,7 +5,7 @@ document.addEventListener('DOMContentLoaded', function() {
         dropLabelsJson = 'data/drop_labels.json',
         weaponsJson = 'data/weapons.json',
         armorJson = 'data/armor.json',
-        sundriesJson = 'data/sundries.json';
+        sundriesJson = 'data/sundries.json?v=20261209-csv098';
 
     Promise.all([fetchJSON(obtainsJson), fetchJSON(dropLabelsJson)]).then(([items, dropLabels]) => {
         items = items.filter((rows) => (rows['obtained_en'] && (/Dropped by|Stolen from/).test(rows['obtained_en'])));
