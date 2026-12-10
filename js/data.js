@@ -1634,7 +1634,7 @@ const abilityType = {
         'name': 'Arte Suprema'
     },
     '40': {
-        'name': 'Arte Suprema de armas cortas',
+        'name': 'Arte Suprema de Armas Cortas',
         'icon': 'img/icons/equip-sidearm.png'
     },
     '41': {
