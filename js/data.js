@@ -1767,7 +1767,7 @@ const skillGroup = {
 
 const skillPassives = {
     'var-w': {
-        'text': 'Adds <b>' + damageScaling[1].attacker.wskl + ' de Ofensiva</b> y <b>' + accuracyScaling[1].attacker.wskl +'% de probabilidad de impacto</b> por <b>rango</b> a los ataques y técnicas finales de <b>[insert1]</b>'
+        'text': 'Añade <b>' + damageScaling[1].attacker.wskl + ' de Ofensiva</b> y <b>' + accuracyScaling[1].attacker.wskl +'% de probabilidad de impacto</b> por <b>rango</b> a los ataques y técnicas finales de <b>[insert1]</b>'
     },
     '1': {
         'insert1': 'Puño'
