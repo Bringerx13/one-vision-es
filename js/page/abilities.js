@@ -278,7 +278,7 @@ document.addEventListener('DOMContentLoaded', function() {
         if (item.eff11) {
             let effect1 = getEffectText(item, 1);
             if (item.name.indexOf('Palace Guide') >= 0)
-                infoEffect.querySelector('.effect-1 .effect b').innerHTML = 'Teleports the party to a different section of the Palace of the Dead';
+                infoEffect.querySelector('.effect-1 .effect b').innerHTML = 'Teletransporta al grupo a otra sección del Palacio de los Muertos';
             else
                 infoEffect.querySelector('.effect-1 .effect b').innerHTML = effect1.effect;
             infoEffect.querySelector('.effect-1 .restrict b').innerHTML = effect1.restrict;
@@ -347,7 +347,7 @@ document.addEventListener('DOMContentLoaded', function() {
             if (arcana)
                 arcanaEl.innerHTML = '<b data-tooltip="obtain-' + arcana.id + '">' + arcana.name + '</b>';
             else
-                arcanaEl.innerHTML = '<b><span class="red">NPC Only</span></b>';
+                arcanaEl.innerHTML = '<b><span class="red">Solo PNJ</span></b>';
 
             infoArcana.querySelector('ul').innerHTML = '';
             infoArcana.querySelector('ul').appendChild(arcanaEl);
@@ -386,7 +386,7 @@ document.addEventListener('DOMContentLoaded', function() {
             });
             if ( item.npconly ) {
                 let skill = document.createElement('li');
-                skill.innerHTML = '<b class="red"><small>NPC Only</small></b>';
+                skill.innerHTML = '<b class="red"><small>Solo PNJ</small></b>';
                 infoSkills.querySelector('ul').appendChild(skill);
             }
             infoSkills.classList.remove('hidden');
@@ -437,7 +437,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 if (item.typ <= 12) {
                     infoClass.closest('.class').classList.add('magic');
                     let spellLevel = spell['sset' + el.magset];
-                    infoClass.innerHTML += '<li><span' + ((el.typ === 'U' || el.typ === 'S') ? ' class="bold orange"' : '') + '>' + el.name + '</span><b><small>Lv.&nbsp</small>' + spellLevel + '</b></li>';
+                    infoClass.innerHTML += '<li><span' + ((el.typ === 'U' || el.typ === 'S') ? ' class="bold orange"' : '') + '>' + el.name + '</span><b><small>Nv.&nbsp</small>' + spellLevel + '</b></li>';
                 } else {
                     infoClass.closest('.class').classList.remove('magic');
                     if ( el.id === 40 && infoUsablesSkill[0]['ss' + el.sklset] === 0 )
@@ -450,7 +450,7 @@ document.addEventListener('DOMContentLoaded', function() {
             });
             infoClass.closest('.class').classList.remove('hidden');
         } else if ( [17,18,19].includes(item.typ) && item.npconly ) {
-            infoClass.innerHTML = '<li>Special</li>';
+            infoClass.innerHTML = '<li>Especial</li>';
             infoClass.closest('.class').classList.remove('hidden');
         } else infoClass.closest('.class').classList.add('hidden');
 
