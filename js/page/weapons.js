@@ -238,7 +238,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     infoOnhit.innerHTML += ' durante ' + item.onhitamt * 10 + ' unidades de TE';break;
                 case 9:
                 case 14:
-                    infoOnhit.innerHTML += ' del máximo';
+                    infoOnhit.innerHTML += ' del ' + item.onhitamt + '% del máximo';
             }
         } else infoOnhit.innerHTML = '—';
 
