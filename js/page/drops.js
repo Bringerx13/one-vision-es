@@ -69,6 +69,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 [/^Golyat - Quayside$/i, 'Golyat - Muelle'],
                 [/^Golyat - Sailor's Way$/i, 'Golyat - Camino del Marinero'],
                 [/^Golyat during ambush$/i, 'Golyat durante la emboscada'],
+                [/^Chapter 4 after completing the Six Temples quest$/i, 'Capítulo 4, tras completar la misión de los Seis Templos'],
                 [/^1st Descent$/i, '1.er descenso'], [/^2nd Descent$/i, '2.º descenso'],
                 [/^3rd Descent$/i, '3.er descenso'], [/^4th Descent$/i, '4.º descenso']
             ];
@@ -357,7 +358,7 @@ document.addEventListener('DOMContentLoaded', function() {
                         battle.innerText = 'final';
                         if (drop.battle > 200) battle.innerText += drop.battle - 200;
                     } else if (drop.battle / 100 >= 3 && drop.battle / 100 < 4) {
-                        battle.innerText = 'end';
+                        battle.innerText = 'fin';
                         if (drop.battle > 300) battle.innerText += drop.battle - 300;
                     } else if (drop.battle / 100 >= 4 && drop.battle / 100 < 5) {
                         battle.innerText = 'opc.';
