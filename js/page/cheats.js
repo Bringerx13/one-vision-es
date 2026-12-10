@@ -1280,7 +1280,7 @@ document.addEventListener('DOMContentLoaded', function() {
         },
         {
             'id': 17,
-            'name': 'Dragón',
+            'name': 'Dragoon',
             'large': true,
             'race': 4,
             'gender': 0,
