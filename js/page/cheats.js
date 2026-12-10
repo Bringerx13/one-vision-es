@@ -245,7 +245,7 @@ document.addEventListener('DOMContentLoaded', function() {
         characterTemplates.forEach( (item) => {
             let option = document.createElement('option');
                 option.value = item.id;
-                option.textContent = item.name;
+                option.textContent = translateTemplateOptionName(item.name);
             tempTweakerTemplate.append(option);
         });
         racialTypes.forEach( (item) => {
@@ -4777,7 +4777,7 @@ document.addEventListener('DOMContentLoaded', function() {
         },
         {
             'id': 10,
-            'name': 'Dragoon'
+            'name': 'Dragón'
         },
         {
             'id': 11,
