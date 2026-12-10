@@ -1,11 +1,11 @@
 
 document.addEventListener('DOMContentLoaded', function() {
 
-    const tableItemsJson = 'data/armor.json',
+    const tableItemsJson = 'data/armor.json?v=20261210-nomadas-bracers',
         skillsJson = 'data/skills.json?v=20261209-csv098',
         abilitiesJson = 'data/abilities.json',
         jobsJson = 'data/jobs.json?v=20261209-csv098',
-        obtainsJson = 'data/obtains.json',
+        obtainsJson = 'data/obtains.json?v=20261210-nomadas-bracers',
         weaponsJson = 'data/weapons.json';
     let items = [],
         skills = [],
