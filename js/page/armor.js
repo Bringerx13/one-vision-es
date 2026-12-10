@@ -177,7 +177,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
         item.skillbonamt >= 8 ? sidePanel.classList.add('uni') : sidePanel.classList.remove('uni');
         infoTitle.textContent = item.name;
-        infoLevel.textContent = 'Lv ' + item.lvlreq;
+        infoLevel.textContent = 'Nv. ' + item.lvlreq;
         infoType.textContent = itemTypes[item.typ]['name'];
         infoTypeIcon.src = item.cat ? itemTypes[item.typ]['icon' + item.cat] : itemTypes[item.typ]['icon'];
         if (item.skillbonamt >= 8) infoTypeIcon.classList.add('uni'); else infoTypeIcon.classList.remove('uni');
@@ -257,16 +257,16 @@ document.addEventListener('DOMContentLoaded', function() {
                 case 0:
                     break;
                 case 3:
-                    infoOnhit.innerHTML += ' for ' + item.onhitamt + ' points';break;
+                    infoOnhit.innerHTML += ' por ' + item.onhitamt + ' puntos';break;
                 case 4:
-                    infoOnhit.innerHTML += ' for ' + item.onhitamt + (item.onhit === 12 ? ' ticks' : ' points');break;
+                    infoOnhit.innerHTML += (item.onhit === 12 ? ' durante ' + item.onhitamt + ' pulsos' : ' por ' + item.onhitamt + ' puntos');break;
                 case 6:
-                    infoOnhit.innerHTML += ' for ' + item.onhitamt + ' Turns';break;
+                    infoOnhit.innerHTML += ' durante ' + item.onhitamt + ' turnos';break;
                 case 8:
-                    infoOnhit.innerHTML += ' for ' + item.onhitamt * 10 + ' RT ticks';break;
+                    infoOnhit.innerHTML += ' durante ' + item.onhitamt * 10 + ' unidades de TE';break;
                 case 9:
                 case 14:
-                    infoOnhit.innerHTML += ' for ' + item.onhitamt + '% of Max';
+                    infoOnhit.innerHTML += ' del máximo';
             }
         } else infoOnhit.innerHTML = '—';
 
@@ -324,11 +324,11 @@ document.addEventListener('DOMContentLoaded', function() {
         } else infoSet.classList.add('hidden');
         infoRestriction.innerHTML = '';
         if ( item.mlnly > 0 )
-            infoRestriction.innerHTML += '<li class="red">Only usable by male units</li>';
+            infoRestriction.innerHTML += '<li class="red">Solo pueden usarlo las unidades masculinas</li>';
         if ( item.fmlnly > 0 )
-            infoRestriction.innerHTML += '<li class="red">Only usable by female units</li>';
+            infoRestriction.innerHTML += '<li class="red">Solo pueden usarlo las unidades femeninas</li>';
         if ( item.id === 535 )
-            infoRestriction.innerHTML += '<li class="red">Only usable by Catiua</li>';
+            infoRestriction.innerHTML += '<li class="red">Solo puede usarlo Catiua</li>';
 
         if (obtains.find((row) => row['id'] === item.id).obtained !== 0) {
             infoObtain.querySelector('.accordion-content').innerHTML = listObtains(item.id);
@@ -341,7 +341,7 @@ document.addEventListener('DOMContentLoaded', function() {
         }
         let infoClassList = jobs.filter((rows) => inSets.includes(rows['eqset']));
         if ( infoClassList.length === 0 )
-            infoClass.innerHTML = '<li>None</li>';
+            infoClass.innerHTML = '<li>Ninguna</li>';
         else if ( infoClassList.length < jobs.length ) {
             infoClass.innerHTML = '';
             infoClassList.forEach( (el, i) => {
@@ -349,7 +349,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 if ( infoClassList[i + 1] && infoClassList[i + 1].typ !== infoClassList[i].typ )
                     infoClass.innerHTML += '<li class="spacer"></li>';
             });
-        } else infoClass.innerHTML = '<li>All</li>';
+        } else infoClass.innerHTML = '<li>Todas las clases</li>';
 
         if (item.notes) {
             infoNotes.querySelector('b').textContent = item.notes;
