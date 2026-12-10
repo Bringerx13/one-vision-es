@@ -39,10 +39,10 @@ document.addEventListener('DOMContentLoaded', function() {
 
         listOptions('.select-template-var',
             [
-                {'id': 0, 'name': 'Default'},
-                {'id': 1, 'name': 'Warrior'},
-                {'id': 2, 'name': 'Rogue'},
-                {'id': 3, 'name': 'Mage'},
+                {'id': 0, 'name': 'Predeterminado'},
+                {'id': 1, 'name': 'Guerrero'},
+                {'id': 2, 'name': 'Pícaro'},
+                {'id': 3, 'name': 'Mago'},
             ],
             [
                 {'calculator': 'attackDamage', 'attacker': 1, 'defender': 2}
@@ -423,7 +423,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 }
 
                 entity.tableData.push({
-                    'label': [entity.role].toString() === 'attacker' ? 'Total Offense:' : 'Total Toughness:',
+                    'label': [entity.role].toString() === 'attacker' ? 'Ofensiva total:' : 'Dureza total:',
                     'total': entity.tableData.reduce((accumulator, item) => {return (item.total ? (accumulator + item.total) : (accumulator * item.multi));}, 0)
                 });
             }
@@ -486,7 +486,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 });
 
                 entity.tableData.push({
-                    'label': [entity.role].toString() === 'attacker' ? 'Total Bonus:' : 'Total Resistance:',
+                    'label': [entity.role].toString() === 'attacker' ? 'Bonificación total:' : 'Resistencia total:',
                     'total': entity.tableData.reduce((accumulator, item) => {return (item.total ? (accumulator + item.total) : (accumulator * item.multi));}, 0)
                 });
             }
@@ -565,20 +565,20 @@ document.addEventListener('DOMContentLoaded', function() {
                 }
 
                 entity.tableData.push({
-                    'label': [entity.role].toString() === 'attacker' ? 'Total Attack:' : 'Total Defense:',
+                    'label': [entity.role].toString() === 'attacker' ? 'Ataque total:' : 'Defensa total:',
                     'total': entity.tableData.reduce((accumulator, item) => {return (item.total ? (accumulator + item.total) : (accumulator * item.multi));}, 0)
                 });
             }
             if (step === 'attackDamage-4') {
                 if (entity.status.find((item) => item.id === 101)) {
                     attacker.tableData.push({
-                        'label': 'Critical Hit',
+                        'label': 'Golpe crítico',
                         'multi': 1.5
                     });
                 }
                 if (entity.status.find((item) => item.id === 102) && attacker.equipment.mainHand.ele && defender.skills.aug) {
                     attacker.tableData.push({
-                        'label': 'Instill ' + elements[attacker.equipment.mainHand.ele].name,
+                        'label': 'Imbuir ' + elements[attacker.equipment.mainHand.ele].name,
                         'multi': (100 - 4 * defender.skills.aug) / 100
                     });
                 }
@@ -605,7 +605,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
                 if (entity.role === 'defender') {
                     attacker.tableData.push({
-                        'label': 'Total Multiplier:',
+                        'label': 'Multiplicador total:',
                         'multi': attacker.tableData.reduce((accumulator, item) => {return (accumulator * item.multi);}, 1)
                     });
                 }
@@ -616,8 +616,8 @@ document.addEventListener('DOMContentLoaded', function() {
     function checkSelections(attacker, defender, calculator, input) {
         [attacker, defender].forEach( (entity) => {
             if (input && input.classList.contains('select-template') && input.closest('.' + entity.role)) {
-                let labels = ['Default','Warrior','Rogue','Mage'];
-                if ([2, 4, 9].includes(entity.template.race) && ![210, 234].includes(entity.template.id)) labels = ['Default','Offense','Defense','Speed']
+                let labels = ['Predeterminado','Guerrero','Pícaro','Mago'];
+                if ([2, 4, 9].includes(entity.template.race) && ![210, 234].includes(entity.template.id)) labels = ['Predeterminado','Ofensiva','Defensa','Velocidad']
                 calculator.querySelectorAll('.' + entity.role + ' .select-template-var option').forEach( (element, index) => {
                     element.innerText = labels[index];
                 });
