@@ -1767,7 +1767,7 @@ const skillGroup = {
 
 const skillPassives = {
     'var-w': {
-        'text': 'Adds <b>' + damageScaling[1].attacker.wskl + ' Offense</b> and <b>' + accuracyScaling[1].attacker.wskl +'% Hit Chance</b> per <b>Rank</b> to <b>[insert1]</b> Attacks and Finishers'
+        'text': 'Adds <b>' + damageScaling[1].attacker.wskl + ' de Ofensiva</b> y <b>' + accuracyScaling[1].attacker.wskl +'% de probabilidad de impacto</b> por <b>rango</b> a los ataques y técnicas finales de <b>[insert1]</b>'
     },
     '1': {
         'insert1': 'Puño'
@@ -1821,7 +1821,7 @@ const skillPassives = {
         'insert1': 'Fusil'
     },
     'var-mr': {
-        'text': 'Adds <b>' + damageScaling[1].attacker.rac + ' Offense</b> per <b>Rank</b> to any hits delivered against <b>[insert1]</b> units'
+        'text': 'Adds <b>' + damageScaling[1].attacker.rac + ' de Ofensiva</b> por <b>rango</b> a los impactos contra las unidades de <b>[insert1]</b>'
     },
     '22': {
         'insert1': 'Humano'
@@ -1851,7 +1851,7 @@ const skillPassives = {
         'insert1': 'Gólem'
     },
     'var-ma': {
-        'text': 'Adds <b>' + damageScaling[1].attacker.aug + ' Offense/Power</b> per <b>Rank</b> to any <b>[insert1]</b> Element hits | Adds <b>' + damageScaling[1].defender.aug + ' Toughness/Resilience</b> per <b>Rank</b> against any incoming <b>[insert2]</b> Element hits'
+        'text': 'Adds <b>' + damageScaling[1].attacker.aug + ' de Ofensiva/Potencia</b> por <b>rango</b> a los impactos del elemento <b>[insert1]</b> | Añade <b>' + damageScaling[1].defender.aug + ' de Dureza/Robustez</b> por <b>rango</b> contra los impactos recibidos del elemento <b>[insert2]</b>'
     },
     '31': {
         'insert1': 'Aire',
@@ -1886,16 +1886,16 @@ const skillPassives = {
         'insert2': 'Luz'
     },
     '39': {
-        'text': 'Adds a separate chance of <b>5%</b>(?) per <b>Rank</b> to <b>Parry</b> a <b>Melee</b> Basic Attack, if Avoiding it fails'
+        'text': 'Añade una probabilidad adicional del <b>5%</b>(?) por <b>rango</b> de realizar una <b>Parada</b> contra un ataque básico <b>cuerpo a cuerpo</b> si la evasión falla.'
     },
     '40': {
-        'text': 'Adds a separate chance of <b>5%</b>(?) per <b>Rank</b> to <b>Parry</b> a <b>Ranged</b> Basic Attack, if Avoiding it fails'
+        'text': 'Añade una probabilidad adicional del <b>5%</b>(?) por <b>rango</b> de realizar una <b>Parada</b> contra un ataque básico <b>a distancia</b> si la evasión falla.'
     },
     '41': {
-        'text': 'Reduces the target\'s <b>Parry</b> chance by <b>4%</b>(?) per <b>Rank</b>'
+        'text': 'Reduce la probabilidad de <b>Parada</b> del objetivo en un <b>4%</b>(?) por <b>rango</b>.'
     },
     'var-ie': {
-        'text': 'If <b>Augment [insert1]</b> is also equipped, this skill will reduce the <b>Final Damage</b> of any incoming <b>[insert2]</b> Element hits by <b>4%</b> per <b>Augment Rank</b>'
+        'text': 'Si también está equipado <b>Potenciar [insert1]</b>, esta habilidad reduce un <b>4%</b> por <b>rango de Potenciar</b> el <b>daño final</b> de los impactos recibidos del elemento <b>[insert2]</b>.'
     },
     '71': {
         'insert1': 'Aire',
@@ -1926,29 +1926,29 @@ const skillPassives = {
         'insert2': 'Oscuridad'
     },
     '78': {
-        'insert1': 'Darkness',
+        'insert1': 'Oscuridad',
         'insert2': 'Luz'
     },
     'var-ar': {
-        'text': 'Stops the <b>Enemy</b> unit movement in an area of [insert1]'
+        'text': 'Detiene el movimiento de las unidades <b>enemigas</b> en un área de [insert1].'
     },
     '80': {
-        'insert1': '<b>1</b> tile to the front, side and rear'
+        'insert1': '<b>1</b> casilla al frente, a los lados y por detrás'
     },
     '81': {
-        'insert1': '<b>1</b> tile to the front or rear and <b>2</b> to the side'
+        'insert1': '<b>1</b> casilla al frente o por detrás y <b>2</b> a los lados'
     },
     '82': {
-        'insert1': '<b>1</b> tile to the front, front-left, front-right or rear and <b>3</b> to the side'
+        'insert1': '<b>1</b> casilla al frente, en diagonal delantera o por detrás y <b>3</b> a los lados'
     },
     '83': {
-        'insert1': '<b>2</b> tiles to the front or rear, <b>1</b> tiles to the front-left or front-right and <b>3</b> to the side'
+        'insert1': '<b>2</b> casillas al frente o por detrás, <b>1</b> en diagonal delantera y <b>3</b> a los lados'
     },
     '84': {
-        'insert1': '<b>3</b> tiles to the front or rear, <b>2</b> tiles to the front-left or front-right and <b>4</b> to the side'
+        'insert1': '<b>3</b> casillas al frente o por detrás, <b>2</b> en diagonal delantera y <b>4</b> a los lados'
     },
     'group-4': {
-        'text': 'Counters a <b>Melee</b> Basic Attack if the attacker is within range, dealing <b>[insert1]%</b> of normal damage'
+        'text': 'Contraataca un ataque básico <b>cuerpo a cuerpo</b> si el atacante está dentro del alcance e inflige el <b>[insert1]%</b> del daño normal.'
     },
     '87': {
         'insert1': '50'
@@ -1960,7 +1960,7 @@ const skillPassives = {
         'insert1': '100'
     },
     'group-5': {
-        'text': 'Grants a <b>[insert1]%</b> chance to knock the target back with a Basic Attack.'
+        'text': 'Otorga un <b>[insert1]%</b> de probabilidad de empujar al objetivo con un ataque básico.'
     },
     '92': {
         'insert1': '50'
@@ -1972,25 +1972,25 @@ const skillPassives = {
         'insert1': '100'
     },
     '96': {
-        'text': 'Adds <b>25%</b> to <b>Attack Damage Bonus</b>'
+        'text': 'Aumenta un <b>25%</b> la <b>bonificación de daño de ataque</b>.'
     },
     '102': {
-        'text': 'Adds <b>50%</b> to <b>Attack Damage Resistance</b>'
+        'text': 'Aumenta un <b>50%</b> la <b>resistencia al daño de ataque</b>.'
     },
     '111': {
-        'text': 'Adds <b>25%</b> to <b>Spell Damage Resistance</b>'
+        'text': 'Aumenta un <b>25%</b> la <b>resistencia al daño de hechizos</b>.'
     },
     '112': {
-        'text': 'Adds <b>50%</b> to <b>Spell Damage Resistance</b>'
+        'text': 'Aumenta un <b>50%</b> la <b>resistencia al daño de hechizos</b>.'
     },
     '117': {
-        'text': 'Adds <b>50%</b> to <b>Melee Attack Hit Chance</b>'
+        'text': 'Aumenta un <b>50%</b> la <b>probabilidad de impacto de los ataques cuerpo a cuerpo</b>.'
     },
     '141': {
-        'text': 'Adds <b>25%</b> to <b>Status Spell Evasion</b>'
+        'text': 'Aumenta un <b>25%</b> la <b>evasión frente a hechizos de estado</b>.'
     },
     'group-18': {
-        'text': 'Increases the rate of natural <b class="pink">MP</b> restoration by <b>[insert1]%</b>'
+        'text': 'Aumenta un <b>[insert1]%</b> la regeneración natural de <b class="pink">PM</b>.'
     },
     '156': {
         'insert1': '25'
@@ -2005,7 +2005,7 @@ const skillPassives = {
         'insert1': '100'
     },
     'group-19': {
-        'text': 'Reduces the amount of spent <b class="pink">MP</b> by <b>[insert1]%</b>'
+        'text': 'Reduce un <b>[insert1]%</b> el consumo de <b class="pink">PM</b>.'
     },
     '162': {
         'insert1': '10'
@@ -2017,52 +2017,52 @@ const skillPassives = {
         'insert1': '20'
     },
     'group-34': {
-        'text': 'Grants immunity to [insert1]'
+        'text': 'Otorga inmunidad a [insert1].'
     },
     '166': {
-        'insert1': '<b>Petrify</b>'
+        'insert1': '<b>Petrificación</b>'
     },
     '167': {
-        'insert1': '<b>Stun</b>'
+        'insert1': '<b>Aturdimiento</b>'
     },
     '168': {
-        'insert1': '<b>Sleep</b>'
+        'insert1': '<b>Sueño</b>'
     },
     '169': {
-        'insert1': '<b>Charm</b> and <b>Bewitch</b>'
+        'insert1': '<b>Encanto</b> y <b>Embrujo</b>'
     },
     '170': {
-        'insert1': '<b>Spendthrift</b> and <b>Paranoia</b>'
+        'insert1': '<b>Despilfarro</b> y <b>Paranoia</b>'
     },
     '172': {
-        'insert1': '<b>Silence</b>'
+        'insert1': '<b>Silencio</b>'
     },
     '173': {
-        'insert1': '<b>Slow</b>'
+        'insert1': '<b>Ralentizar</b>'
     },
     '174': {
-        'insert1': '<b>Bind</b>, <b>Shackle</b> and <b>Stop</b>'
+        'insert1': '<b>Inmovilización</b>, <b>Atado</b> y <b>PARO</b>'
     },
     '175': {
-        'insert1': '<b>Leaden</b>'
+        'insert1': '<b>Pesado</b>'
     },
     '176': {
-        'insert1': '<b>Frighten</b>'
+        'insert1': '<b>Aterrorizar</b>'
     },
     '177': {
-        'insert1': '<b>Poison</b>'
+        'insert1': '<b>Veneno</b>'
     },
     '178': {
-        'insert1': '<b>Wither</b> and <b>Curse</b>'
+        'insert1': '<b>Marchitar</b> y <b>Maldición</b>'
     },
     '179': {
-        'insert1': '<b>Most Status Effects</b>'
+        'insert1': '<b>La mayoría de los estados alterados</b>'
     },
     '181': {
-        'text': 'Increases the <b>Movement Range</b> by <b>1</b>'
+        'text': 'Aumenta en <b>1</b> el <b>alcance de movimiento</b>.'
     },
     'group-21': {
-        'text': 'Increases the Up/Down <b>Jump Range</b> by <b>[insert1]</b>'
+        'text': 'Aumenta en <b>[insert1]</b> el <b>alcance de salto</b> ascendente y descendente.'
     },
     '183': {
         'insert1': '1'
@@ -2071,7 +2071,7 @@ const skillPassives = {
         'insert1': '2'
     },
     'group-22': {
-        'text': 'Allows moving through <b>Water</b> tiles at a movement cost of <b>[insert1]</b>'
+        'text': 'Permite moverse por casillas de <b>Agua</b> con un coste de movimiento de <b>[insert1]</b>.'
     },
     '185': {
         'insert1': '2'
@@ -2080,43 +2080,43 @@ const skillPassives = {
         'insert1': '1'
     },
     'var-as': {
-        'text': 'Prevents <b>Undead</b> units from entering the area of [insert1]'
+        'text': 'Impide que las unidades <b>no muertas</b> entren en el área de [insert1].'
     },
     '188': {
         'insert1': '<b>1</b> tile to the front, side and rear'
     },
     '189': {
-        'insert1': '<b>2</b> tiles to the front, side or rear and <b>1</b> tile diagonally'
+        'insert1': '<b>2</b> casillas al frente, a los lados o por detrás y <b>1</b> en diagonal'
     },
     '190': {
-        'text': 'The unit is ignored by enemies unless it\'s the last one standing'
+        'text': 'Los enemigos ignorarán a esta unidad mientras no sea la última que quede en pie.'
     },
     '191': {
-        'text': 'Grants immunity to <b>Knockback</b>'
+        'text': 'Otorga inmunidad al <b>Empuje</b>.'
     },
     '192': {
-        'text': 'Enables the <b>Double Attack</b> command when two <b>Melee</b> weapons are equipped'
+        'text': 'Permite usar el comando <b>Ataque doble</b> al equipar dos armas <b>cuerpo a cuerpo</b>.'
     },
     '193': {
-        'text': 'Shows the <b>Trajectory</b> of <b>Ranged Attacks</b>'
+        'text': 'Muestra la <b>trayectoria</b> de los <b>ataques a distancia</b>.'
     },
     '194': {
-        'text': 'Grants immunity to <b>Rampart Aura</b> | Reduces the <b>Movement Range</b> by <b class="red">1</b>'
+        'text': 'Otorga inmunidad al <b>Aura de Baluarte</b> | Reduce en <b class="red">1</b> el <b>alcance de movimiento</b>.'
     },
     '195': {
-        'text': 'Greatly increases the unit\'s <b>Offense</b>, <b>Power</b>, <b>Toughness</b> and <b>Resilience</b>'
+        'text': 'Aumenta considerablemente la <b>Ofensiva</b>, la <b>Potencia</b>, la <b>Dureza</b> y la <b>Robustez</b> de la unidad.'
     },
     '196': {
-        'text': 'Allows the use of advanced consumable items'
+        'text': 'Permite utilizar objetos consumibles avanzados.'
     },
     '197': {
-        'text': 'Allows the use of all consumable items'
+        'text': 'Permite utilizar todos los objetos consumibles.'
     },
     '200': {
-        'text': 'Greatly increases the unit\'s <b>Ranged Attack</b>'
+        'text': 'Aumenta considerablemente el <b>ataque a distancia</b> de la unidad.'
     },
     'group-25': {
-        'text': 'Increases the unit\'s <b>Max</b> <b class="orange">TP</b> by <b>[insert1]</b>'
+        'text': 'Aumenta en <b>[insert1]</b> los <b class="orange">PT</b> <b>máximos</b> de la unidad.'
     },
     '202': {
         'insert1': '50'
@@ -2125,10 +2125,10 @@ const skillPassives = {
         'insert1': '100'
     },
     '207': {
-        'text': 'Improves the <b>Buried Treasure</b> found'
+        'text': 'Mejora la calidad de los <b>tesoros enterrados</b> que se encuentran.'
     },
     'group-27': {
-        'text': 'Increases the rate of natural <b class="orange">TP</b> restoration by <b>[insert1]%</b>'
+        'text': 'Aumenta un <b>[insert1]%</b> la regeneración natural de <b class="orange">PT</b>.'
     },
     '209': {
         'insert1': '10'
@@ -2137,13 +2137,13 @@ const skillPassives = {
         'insert1': '40'
     },
     '213': {
-        'text': 'Reflects <b>20%</b> of <b>Attack</b> Damage taken back to the attacker'
+        'text': 'Devuelve al atacante el <b>20%</b> del <b>daño de ataque</b> recibido.'
     },
     '216': {
-        'text': 'Reflects <b>20%</b> of <b>Spell</b> Damage taken back to the caster'
+        'text': 'Devuelve al lanzador el <b>20%</b> del <b>daño de hechizo</b> recibido.'
     },
     '219': {
-        'text': 'Absorbs <b>40%</b> of the <b class="pink">MP</b> Cost when hit by a <b>Damage Spell</b>'
+        'text': 'Absorbe el <b>40%</b> del coste de <b class="pink">PM</b> de los <b>hechizos dañinos</b> recibidos.'
     }
 };
 
