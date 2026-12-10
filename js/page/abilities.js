@@ -2,13 +2,13 @@
 document.addEventListener('DOMContentLoaded', function() {
 
     const tableItemsJson = 'data/abilities.json?v=20261208-translation-3',
-        jobsJson = 'data/jobs.json',
+        jobsJson = 'data/jobs.json?v=20261209-csv098',
         skillsJson = 'data/skills.json?v=20261208-shortarms',
         magicJson = 'data/magic.json',
         obtainsJson = 'data/obtains.json',
         weaponsJson = 'data/weapons.json',
         armorJson = 'data/armor.json',
-        sundriesJson = 'data/sundries.json';
+        sundriesJson = 'data/sundries.json?v=20261209-csv098';
     let items = [],
         jobs = [],
         skills = [],
