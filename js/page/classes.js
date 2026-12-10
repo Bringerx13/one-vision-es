@@ -1,13 +1,13 @@
 
 document.addEventListener('DOMContentLoaded', function() {
 
-    const tableItemsJson = 'data/jobs.json',
+    const tableItemsJson = 'data/jobs.json?v=20261209-csv098',
         skillsJson = 'data/skills.json?v=20261208-shortarms',
         magicJson = 'data/magic.json',
         templatesJson = 'data/templates.json?v=20261208-translation-2',
         weaponsJson = 'data/weapons.json',
         armorJson = 'data/armor.json',
-        sundriesJson = 'data/sundries.json',
+        sundriesJson = 'data/sundries.json?v=20261209-csv098',
         auctionJson = 'data/auction.json',
         obtainsJson = 'data/obtains.json?v=20261208-translation-2';
     let items = [],
