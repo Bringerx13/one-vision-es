@@ -60,20 +60,20 @@ document.addEventListener('DOMContentLoaded', function() {
             let raceType = '';
             switch (item.typ) {
                 case 'G':
-                    raceType += 'Generic ';
+                    raceType += 'Genérico ';
                     if (([1,3,5,6,7,8].includes(item.race) || item.id === 210))
-                        raceType += 'Humanoid';
+                        raceType += 'Humanoide';
                     else if (([2,4,9].includes(item.race)))
-                        raceType += 'Monster';
+                        raceType += 'Monstruo';
                     break;
                 case 'D':
                     raceType += 'Notable';
                     break;
                 case 'S':
-                    raceType += 'Special';
+                    raceType += 'Especial';
                     break;
                 case 'U':
-                    raceType += 'Unique';
+                    raceType += 'Único';
             }
             if ( raceType !== currentType ) {
                 let tr = document.createElement('tr');
