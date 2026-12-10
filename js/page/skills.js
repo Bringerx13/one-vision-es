@@ -223,7 +223,7 @@ document.addEventListener('DOMContentLoaded', function() {
             if (ability.eff11) {
                 let effect1 = getEffectText(ability, 1);
                 if (item.name.indexOf('Palace Guide') >= 0)
-                    infoEffect.querySelector('.effect-1 .effect b').innerHTML = 'Teleports the party to a different section of the Palace of the Dead';
+                    infoEffect.querySelector('.effect-1 .effect b').innerHTML = 'Teletransporta al grupo a otra sección del Palacio de los Muertos';
                 else
                     infoEffect.querySelector('.effect-1 .effect b').innerHTML = effect1.effect;
                 infoEffect.querySelector('.effect-1 .restrict b').innerHTML = effect1.restrict;
@@ -351,7 +351,7 @@ document.addEventListener('DOMContentLoaded', function() {
                         spellName = '<span class="bold orange">' + el.name + '</span>';
                     if (el.npconly)
                         spellName = '<span class="bold red">' + el.name + '</span>';
-                    infoSpells.innerHTML += '<li>' + spellName + '<b><small>Def. Lv.&nbsp</small>' + spellLevel + '</b></li>';
+                    infoSpells.innerHTML += '<li>' + spellName + '<b><small>Def. Nv.&nbsp</small>' + spellLevel + '</b></li>';
                 });
                 infoSpells.closest('.spells').classList.remove('hidden');
             }
@@ -370,11 +370,11 @@ document.addEventListener('DOMContentLoaded', function() {
             infoClasses.forEach((el) => {
                 let skillLevel = item['ss' + el.sklset];
                 infoClass.innerHTML += '<li><span' + ((el.typ === 'U' || el.typ === 'S') ? ' class="bold orange"' : '') + '>' + el.name + ( el.id === 40 && item['ss' + el.sklset] === 0 ? '  (Berda/Obda)' : '') +
-                    '</span><b>' + ( skillLevel > 0 ? '<small>Lv.&nbsp</small>' + skillLevel : '<span class="blue">&#9711;</span>' ) + '</b></li>';
+                    '</span><b>' + ( skillLevel > 0 ? '<small>Nv.&nbsp</small>' + skillLevel : '<span class="blue">&#9711;</span>' ) + '</b></li>';
             });
             infoClass.closest('.class').classList.remove('hidden');
         } else {
-            infoClass.innerHTML = '<li>Special</li>';
+            infoClass.innerHTML = '<li>Especial</li>';
             infoClass.closest('.class').classList.remove('hidden');
         }
 
