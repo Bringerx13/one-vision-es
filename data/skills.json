@@ -1028,7 +1028,7 @@
     },
     {
         "id": 3,
-        "name": "Espadas de 1 mano",
+        "name": "Espadas (1M)",
         "typ": 1,
         "var": "w",
         "ability": 0,
@@ -1107,7 +1107,7 @@
     },
     {
         "id": 4,
-        "name": "Espadas de 2 manos",
+        "name": "Espadas (2M)",
         "typ": 1,
         "var": "w",
         "ability": 0,
@@ -1423,7 +1423,7 @@
     },
     {
         "id": 10,
-        "name": "Katanas de 1 mano",
+        "name": "Katana (1M)",
         "typ": 1,
         "var": "w",
         "ability": 0,
@@ -1502,7 +1502,7 @@
     },
     {
         "id": 11,
-        "name": "Katanas de 2 manos",
+        "name": "Katana (2M)",
         "typ": 1,
         "var": "w",
         "ability": 0,
@@ -8849,7 +8849,7 @@
     },
     {
         "id": 240,
-        "name": "Lamento de los Muertos",
+        "name": "Lamento de Muertos",
         "typ": 2,
         "var": 0,
         "ability": 520,
@@ -13905,7 +13905,7 @@
     },
     {
         "id": 299,
-        "name": "Ultimos Ritos",
+        "name": "Extremaunción",
         "typ": 2,
         "var": 0,
         "ability": 579,
