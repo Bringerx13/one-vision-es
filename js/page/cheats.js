@@ -90,6 +90,8 @@ document.addEventListener('DOMContentLoaded', function() {
         'Imp': 'Diablillo',
         'Ghost': 'Fantasma',
         'Gryphon': 'Grifo',
+        'Berda the Younger': 'Berda el Joven',
+        'Obda the Younger': 'Obda el Joven',
         'Hawkman': 'Hombre halcón',
         'Hydra': 'Hidra',
         'Lizardman': 'Reptiliano',
