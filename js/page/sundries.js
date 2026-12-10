@@ -5,7 +5,7 @@ document.addEventListener('DOMContentLoaded', function() {
         abilitiesJson = 'data/abilities.json',
         jobsJson = 'data/jobs.json?v=20261209-csv098',
         templatesJson = 'data/templates.json',
-        skillsJson = 'data/skills.json',
+        skillsJson = 'data/skills.json?v=20261209-csv098',
         magicJson = 'data/magic.json',
         weaponsJson = 'data/weapons.json',
         armorJson = 'data/armor.json',
