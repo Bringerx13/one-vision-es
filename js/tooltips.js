@@ -42,12 +42,12 @@ function activateTooltips () {
                     (formula.attacker.mnd !== 0 ? `<b>` + formula.attacker.mnd + `</b> × Mente<br>` : ``) +
                     (formula.attacker.res !== 0 ? `<b>` + formula.attacker.res + `</b> × Resistencia<br>` : ``) +
                     ((formula.attacker.wpatk !== 0 && (formula.attacker.wpatk === formula.attacker.aratk && formula.attacker.wpatk === formula.attacker.jwatk)) ?
-                        `<b>` + formula.attacker.wpatk + `</b> × ATK de equipo<br>` :
-                        (formula.attacker.wpatk !== 0 ? `<b>` + formula.attacker.wpatk + `</b> × ATK de arma<br>` : ``) +
-                        (formula.attacker.shatk !== 0 ? `<b>` + formula.attacker.shatk + `</b> × ATK de escudo<br>` : ``) +
-                        (formula.attacker.aratk !== 0 ? `<b>` + formula.attacker.aratk + `</b> × ATK de armadura<br>` : ``) +
-                        (formula.attacker.jwatk !== 0 ? `<b>` + formula.attacker.jwatk + `</b> × ATK de joyería<br>` : ``)) +
-                    (formula.attacker.clsatk !== 0 ? `<b>` + formula.attacker.clsatk + `</b> × ATK de clase<br>` : ``) +
+                        `<b>` + formula.attacker.wpatk + `</b> × ATQ de equipo<br>` :
+                        (formula.attacker.wpatk !== 0 ? `<b>` + formula.attacker.wpatk + `</b> × ATQ de arma<br>` : ``) +
+                        (formula.attacker.shatk !== 0 ? `<b>` + formula.attacker.shatk + `</b> × ATQ de escudo<br>` : ``) +
+                        (formula.attacker.aratk !== 0 ? `<b>` + formula.attacker.aratk + `</b> × ATQ de armadura<br>` : ``) +
+                        (formula.attacker.jwatk !== 0 ? `<b>` + formula.attacker.jwatk + `</b> × ATQ de joyería<br>` : ``)) +
+                    (formula.attacker.clsatk !== 0 ? `<b>` + formula.attacker.clsatk + `</b> × ATQ de clase<br>` : ``) +
                     ((formula.attacker.wpdef !== 0 && (formula.attacker.wpdef === formula.attacker.ardef && formula.attacker.wpdef === formula.attacker.jwdef)) ?
                         `<b>` + formula.attacker.wpdef + `</b> × DEF de equipo<br>` :
                         (formula.attacker.wpdef !== 0 ? `<b>` + formula.attacker.wpdef + `</b> × DEF de arma<br>` : ``) +
@@ -66,12 +66,12 @@ function activateTooltips () {
                     (formula.defender.mnd !== 0 ? `<b>` + formula.defender.mnd + `</b> × Mente<br>` : ``) +
                     (formula.defender.res !== 0 ? `<b>` + formula.defender.res + `</b> × Resistencia<br>` : ``) +
                     ((formula.defender.wpatk !== 0 && (formula.defender.wpatk === formula.defender.aratk && formula.defender.wpatk === formula.defender.jwatk)) ?
-                        `<b>` + formula.attacker.wpatk + `</b> × ATK de equipo<br>` :
-                        (formula.defender.wpatk !== 0 ? `<b>` + formula.defender.wpatk + `</b> × ATK de arma<br>` : ``) +
-                        (formula.defender.shatk !== 0 ? `<b>` + formula.defender.shatk + `</b> × ATK de escudo<br>` : ``) +
-                        (formula.defender.aratk !== 0 ? `<b>` + formula.defender.aratk + `</b> × ATK de armadura<br>` : ``) +
-                        (formula.defender.jwatk !== 0 ? `<b>` + formula.defender.jwatk + `</b> × ATK de joyería<br>` : ``)) +
-                    (formula.defender.clsatk !== 0 ? `<b>` + formula.defender.clsatk + `</b> × ATK de clase<br>` : ``) +
+                        `<b>` + formula.attacker.wpatk + `</b> × ATQ de equipo<br>` :
+                        (formula.defender.wpatk !== 0 ? `<b>` + formula.defender.wpatk + `</b> × ATQ de arma<br>` : ``) +
+                        (formula.defender.shatk !== 0 ? `<b>` + formula.defender.shatk + `</b> × ATQ de escudo<br>` : ``) +
+                        (formula.defender.aratk !== 0 ? `<b>` + formula.defender.aratk + `</b> × ATQ de armadura<br>` : ``) +
+                        (formula.defender.jwatk !== 0 ? `<b>` + formula.defender.jwatk + `</b> × ATQ de joyería<br>` : ``)) +
+                    (formula.defender.clsatk !== 0 ? `<b>` + formula.defender.clsatk + `</b> × ATQ de clase<br>` : ``) +
                     ((formula.defender.wpdef !== 0 && (formula.defender.wpdef === formula.defender.ardef && formula.defender.wpdef === formula.defender.jwdef)) ?
                         `<b>` + formula.defender.wpdef + `</b> × DEF de equipo<br>` :
                         (formula.defender.wpdef !== 0 ? `<b>` + formula.defender.wpdef + `</b> × DEF de arma<br>` : ``) +
