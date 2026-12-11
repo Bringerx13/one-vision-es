@@ -217,7 +217,7 @@ document.addEventListener('DOMContentLoaded', function() {
             if (item.onhitch !== 100)
                 infoOnhit.innerHTML += item.onhitch + '% to ';
             if (item.onhit === 1 && item.onhitform === 0) {
-                infoOnhit.innerHTML += 'Doublehit';
+                infoOnhit.innerHTML += 'Doble golpe';
             } else {
                 infoOnhit.innerHTML += item.onhitch === 100 ? capitalize(statusEffects[item.onhit]['name']) : statusEffects[item.onhit]['name'];
             }
