@@ -417,17 +417,10 @@ document.addEventListener('DOMContentLoaded', function() {
             }
             let inTemplates = templates.filter((rows) => (inJobsets.includes(rows['ccset'])));
             infoRace.innerHTML = '';
-            let typeColumnIndex = 0;
             inTemplates.forEach((el, i) => {
-                if (i === 0 || el.typ !== inTemplates[i - 1].typ)
-                    typeColumnIndex = 0;
-                let columnClass = typeColumnIndex % 2 === 1 ? ' class="column-right"' : '';
-                infoRace.innerHTML += '<li' + columnClass + '>' + ((el.typ === 'U' || el.typ === 'S' || el.typ === 'D') ? '<b class="orange">' + el.name + '</b>' : el.name) + '</li>';
-                typeColumnIndex++;
-                if ( inTemplates[i + 1] && inTemplates[i + 1].typ !== inTemplates[i].typ ) {
+                infoRace.innerHTML += '<li>' + ((el.typ === 'U' || el.typ === 'S' || el.typ === 'D') ? '<b class="orange">' + el.name + '</b>' : el.name) + '</li>';
+                if ( inTemplates[i + 1] && inTemplates[i + 1].typ !== inTemplates[i].typ )
                     infoRace.innerHTML += '<li class="spacer"></li>';
-                    typeColumnIndex = 0;
-                }
             });
         } else {
             infoClassmark.classList.add('hidden');
