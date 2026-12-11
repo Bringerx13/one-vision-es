@@ -1737,7 +1737,7 @@ const skillGroup = {
     },
     '25': {
         'name': 'PT máximo',
-        'symbol': 'TP'
+        'symbol': 'PT'
     },
     '27': {
         'name': 'Estratega',
