@@ -98,16 +98,16 @@ document.addEventListener('DOMContentLoaded', function() {
                     }
                     switch (res) {
                         case 1:
-                            costText = rescost + ' <b class="blue">HP</b>';
+                            costText = rescost + ' <b class="blue">PS</b>';
                             break;
                         case 2:
-                            costText = rescost + ' <b class="pink">MP</b>';
+                            costText = rescost + ' <b class="pink">PM</b>';
                             break;
                         case 3:
-                            costText = rescost + ' <b class="orange">TP</b>';
+                            costText = rescost + ' <b class="orange">PT</b>';
                             break;
                         case 4:
-                            costText = rescost + '+ <b class="orange">TP</b>';
+                            costText = rescost + '+ <b class="orange">PT</b>';
                     }
                 }
                 cost.innerHTML = costText;
@@ -213,16 +213,16 @@ document.addEventListener('DOMContentLoaded', function() {
             cost = rescost;
             switch (res) {
                 case 1:
-                    cost += '<b class="blue">HP</b>';
+                    cost += '<b class="blue">PS</b>';
                     break;
                 case 2:
-                    cost += '<b class="pink">MP</b>';
+                    cost += '<b class="pink">PM</b>';
                     break;
                 case 3:
-                    cost += '<b class="orange">TP</b>';
+                    cost += '<b class="orange">PT</b>';
                     break;
                 case 4:
-                    cost += '+<b class="orange">TP</b>';
+                    cost += '+<b class="orange">PT</b>';
             }
         }
         infoCost.innerHTML = cost;
@@ -478,7 +478,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 infoUsablesWeapon.forEach((wpn) => {
                     let gear = document.createElement('li');
                     gear.innerHTML = '<img src="' + (wpn.hnd === 1 ? itemTypes[wpn.typ].icon2 : itemTypes[wpn.typ].icon1) + '">';
-                    gear.innerHTML += '<span>' + wpn.name + '</span><b>' + wpn.abltyuse + ' <small>use' + (wpn.abltyuse > 1 ? 's' : '') + '</small></b>';
+                    gear.innerHTML += '<span>' + wpn.name + '</span><b>' + wpn.abltyuse + ' <small>' + (wpn.abltyuse > 1 ? 'usos' : 'uso') + '</small></b>';
                     infoGear.appendChild(gear);
                 });
                 infoGear.classList.remove('hidden');
@@ -489,7 +489,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 infoUsablesArmor.forEach((arm) => {
                     let gear = document.createElement('li');
                     gear.innerHTML = '<img src="' + (arm.cat ? itemTypes[arm.typ]['icon' + arm.cat] : itemTypes[arm.typ]['icon']) + '">';
-                    gear.innerHTML += '<span>' + arm.name + '</span><b>' + arm.abltyuse + ' <small>use' + (arm.abltyuse > 1 ? 's' : '') + '</small></b>';
+                    gear.innerHTML += '<span>' + arm.name + '</span><b>' + arm.abltyuse + ' <small>' + (arm.abltyuse > 1 ? 'usos' : 'uso') + '</small></b>';
                     infoGear.appendChild(gear);
                 });
                 infoGear.classList.remove('hidden');
