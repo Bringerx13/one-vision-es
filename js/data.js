@@ -1250,11 +1250,11 @@ const statusEffects = {
         },
         '39': {
             'name': 'Nudo gordiano',
-            'effect': 'El daño recibido se reduce en un 90 % hasta el siguiente turno y se añade a las reservas de PT del usuario.<br>Disables Counterhit',
+            'effect': 'Reduce el daño recibido en un 90 % y convierte todo el daño recibido en PT. La unidad no puede contraatacar durante este tiempo.',
             'sharedEffect': 'El daño recibido se reduce en un 90 % hasta el siguiente turno.'
         },
         '40': {
-            'name': "Nature's Touch",
+            'name': 'Toque de la Naturaleza',
             'effect': 'El próximo hechizo infligirá 1,5 veces más daño.'
         },
         '41': {
@@ -1821,7 +1821,7 @@ const skillPassives = {
         'insert1': 'Fusil'
     },
     'var-mr': {
-        'text': 'Adds <b>' + damageScaling[1].attacker.rac + ' de Ofensiva</b> por <b>rango</b> a los impactos contra las unidades de <b>[insert1]</b>'
+        'text': 'Añade <b>' + damageScaling[1].attacker.rac + ' de Ofensiva</b> por <b>rango</b> a los impactos contra las unidades de <b>[insert1]</b>'
     },
     '22': {
         'insert1': 'Humano'
@@ -1851,7 +1851,7 @@ const skillPassives = {
         'insert1': 'Gólem'
     },
     'var-ma': {
-        'text': 'Adds <b>' + damageScaling[1].attacker.aug + ' de Ofensiva/Potencia</b> por <b>rango</b> a los impactos del elemento <b>[insert1]</b> | Añade <b>' + damageScaling[1].defender.aug + ' de Dureza/Robustez</b> por <b>rango</b> contra los impactos recibidos del elemento <b>[insert2]</b>'
+        'text': 'Añade <b>' + damageScaling[1].attacker.aug + ' de Ofensiva/Potencia</b> por <b>rango</b> a los impactos del elemento <b>[insert1]</b> | Añade <b>' + damageScaling[1].defender.aug + ' de Dureza/Robustez</b> por <b>rango</b> contra los impactos recibidos del elemento <b>[insert2]</b>'
     },
     '31': {
         'insert1': 'Aire',
@@ -2083,7 +2083,7 @@ const skillPassives = {
         'text': 'Impide que las unidades <b>no muertas</b> entren en el área de [insert1].'
     },
     '188': {
-        'insert1': '<b>1</b> tile to the front, side and rear'
+        'insert1': '<b>1</b> casilla al frente, a los lados y por detrás'
     },
     '189': {
         'insert1': '<b>2</b> casillas al frente, a los lados o por detrás y <b>1</b> en diagonal'
