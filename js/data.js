@@ -320,7 +320,7 @@ const itemTypes = {
         'icon': 'img/icons/item-arcana.png'
     },
     '35': {
-        'name': 'Emblemas de clase',
+        'name': 'Marcas de clase',
         'icon': 'img/icons/item-classmark.png'
     },
     '36': {
@@ -806,7 +806,7 @@ const statusEffects = {
         },
         '22': {
             'name': 'Aterrorizar',
-            'effect': 'Reduce la Ofensiva, la Dureza, la Potencia, la Robustez, el ATK y la DEF en un 15 %.'
+            'effect': 'Reduce la Ofensiva, la Dureza, la Potencia, la Robustez, el ATQ y la DEF en un 15 %.'
         },
         '23': {
             'name': 'Acelerar',
@@ -1156,7 +1156,7 @@ const statusEffects = {
         },
         '17': {
             'name': 'Espíritu de la espada',
-            'effect': 'El próximo ataque con katana se ejecutará como si el ATK del arma fuera un 25 % mayor.'
+            'effect': 'El próximo ataque con katana se ejecutará como si el ATQ del arma fuera un 25 % mayor.'
         },
         '18': {
             'name': 'Ojo de la mente',
@@ -1168,15 +1168,15 @@ const statusEffects = {
         },
         '20': {
             'name': 'Matadragones',
-            'effect': 'El próximo ataque tendrá un 50 % más de Ofensiva y ATK contra dragones y acertará con un 100 % de precisión.<p><small><i>También garantiza el efecto del arma al acertar, si lo tiene.</i></small></p>',
+            'effect': 'El próximo ataque tendrá un 50 % más de Ofensiva y ATQ contra dragones y acertará con un 100 % de precisión.<p><small><i>También garantiza el efecto del arma al acertar, si lo tiene.</i></small></p>',
             'sharedName': 'Cazador de <Race>',
-            'sharedEffect': 'El próximo ataque tendrá un 50 % más de Ofensiva y ATK contra la raza objetivo.'
+            'sharedEffect': 'El próximo ataque tendrá un 50 % más de Ofensiva y ATQ contra la raza objetivo.'
         },
         '21': {
             'name': 'Azote de dragones',
-            'effect': 'El próximo ataque cuerpo a cuerpo tendrá un 25 % más de Ofensiva y ATK contra dragones.',
+            'effect': 'El próximo ataque cuerpo a cuerpo tendrá un 25 % más de Ofensiva y ATQ contra dragones.',
             'sharedName': 'Azote de <Race>',
-            'sharedEffect': 'El próximo ataque cuerpo a cuerpo tendrá un 25 % más de Ofensiva y ATK contra la raza objetivo.'
+            'sharedEffect': 'El próximo ataque cuerpo a cuerpo tendrá un 25 % más de Ofensiva y ATQ contra la raza objetivo.'
         },
         '22': {
             'name': 'Potenciar dragones',
@@ -1198,7 +1198,7 @@ const statusEffects = {
         },
         '26': {
             'name': 'Ataque furtivo',
-            'effect': 'El próximo ataque cuerpo a cuerpo tendrá un 30 % más de Ofensiva y ATK si se ejecuta por detrás.'
+            'effect': 'El próximo ataque cuerpo a cuerpo tendrá un 30 % más de Ofensiva y ATQ si se ejecuta por detrás.'
         },
         '27': {
             'name': 'Tiro preciso',
@@ -1210,11 +1210,11 @@ const statusEffects = {
         },
         '29': {
             'name': 'Matabestias',
-            'effect': 'El próximo ataque tendrá un 50 % más de Ofensiva y ATK contra bestias y acertará con un 100 % de precisión.<p><small><i>También garantiza el efecto del arma al acertar, si lo tiene.</i></small></p>'
+            'effect': 'El próximo ataque tendrá un 50 % más de Ofensiva y ATQ contra bestias y acertará con un 100 % de precisión.<p><small><i>También garantiza el efecto del arma al acertar, si lo tiene.</i></small></p>'
         },
         '30': {
             'name': 'Azote de bestias',
-            'effect': 'El próximo ataque cuerpo a cuerpo tendrá un 25 % más de Ofensiva y ATK contra bestias.'
+            'effect': 'El próximo ataque cuerpo a cuerpo tendrá un 25 % más de Ofensiva y ATQ contra bestias.'
         },
         '31': {
             'name': 'Potenciar bestias',
@@ -1226,7 +1226,7 @@ const statusEffects = {
         },
         '33': {
             'name': 'Azote de gólems',
-            'effect': 'El próximo ataque cuerpo a cuerpo tendrá un 25 % más de Ofensiva y ATK contra gólems.'
+            'effect': 'El próximo ataque cuerpo a cuerpo tendrá un 25 % más de Ofensiva y ATQ contra gólems.'
         },
         '34': {
             'name': 'Potenciar gólems',
@@ -1238,7 +1238,7 @@ const statusEffects = {
         },
         '36': {
             'name': 'Azote del mal',
-            'effect': 'El próximo ataque cuerpo a cuerpo tendrá un 25 % más de Ofensiva y ATK contra umbras.'
+            'effect': 'El próximo ataque cuerpo a cuerpo tendrá un 25 % más de Ofensiva y ATQ contra umbras.'
         },
         '37': {
             'name': 'Provocación',
@@ -1434,10 +1434,10 @@ const statusEffects = {
         'name': '—'
     },
     '67': {
-        'name': "Consume Jack o' Lantern"
+        'name': "Consumir Farol de Calabaza"
     },
     '68': {
-        'name': "Create Jack o' Lantern"
+        'name': "Crear Farol de Calabaza"
     },
     '69': {
         'name': 'Crear barricada'
