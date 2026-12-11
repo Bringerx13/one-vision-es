@@ -1303,7 +1303,8 @@ ol li:before {
   width: calc(50% - 3px);
   white-space: nowrap;
 }
-#sidePanel .panel .content .class .ov-accordion > li .accordion-content ul li.column-right {
+#sidePanel.weapons-panel .panel .content .class .ov-accordion > li .accordion-content ul li.column-right,
+#sidePanel.armor-panel .panel .content .class .ov-accordion > li .accordion-content ul li.column-right {
   width: calc(50% - 19px);
   margin-left: 16px;
 }
