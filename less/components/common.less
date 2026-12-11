@@ -1657,7 +1657,12 @@ ol {
 
                 li {
                   width: calc(50% - 3px);
-                  white-space: normal;
+                  white-space: nowrap;
+
+                  &.column-right {
+                    width: calc(50% - 19px);
+                    margin-left: 16px;
+                  }
                 }
               }
             }
