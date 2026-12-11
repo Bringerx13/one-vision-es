@@ -494,7 +494,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 let amount = entity.role === 'attacker' ? entity.class.atk + entity.class.atkgrw * (entity.level - 1) / 10 : entity.class.def + entity.class.defgrw * (entity.level - 1) / 10;
                 let multi = entity.role === 'attacker' ? formula[entity.role].clsatk : formula[entity.role].clsdef
                 let dataRow = {
-                    'label': 'Class',
+                    'label': 'Clase',
                     'amount': amount,
                     'multi': multi,
                     'total': amount * multi,
@@ -585,7 +585,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
                 if (entity.readied === 22 && [2,4,9].includes(attacker.template.race)) {
                     entity.tableData.push({
-                        'label': 'Empower ' + races[attacker.template.race * 2].name,
+                        'label': 'Potenciar ' + races[attacker.template.race * 2].name,
                         'multi': 2
                     });
                 }
