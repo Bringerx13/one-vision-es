@@ -11,7 +11,7 @@ function listObtains (itemId) {
         if (/^Se puede comprar/i.test(way)) category = 'buy';
         else if (/^Se fabrica/i.test(way)) category = 'craft';
         else if (/^Se obtiene al derrotar/i.test(way)) category = 'drop';
-        else if (/^Se roba/i.test(way)) category = 'steal';
+        else if (/^Se (?:puede )?robar/i.test(way)) category = 'steal';
         else if (/subastas/i.test(way)) category = 'auction';
 
         if (!lists[category]) {
