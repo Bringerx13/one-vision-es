@@ -258,7 +258,7 @@ document.addEventListener('DOMContentLoaded', function() {
         voiceTypes.forEach( (item) => {
             let option = document.createElement('option');
             option.value = item.id;
-            option.textContent = item.name;
+            option.textContent = translateTemplateOptionName(item.name);
             tempTweakerVoice.append(option);
         });
         characterSprites.forEach( (item) => {
