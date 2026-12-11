@@ -398,13 +398,13 @@ document.addEventListener('DOMContentLoaded', function() {
                 }
                 if (entity.readied === 20 && [2,4].includes(defender.template.race)) {
                     entity.tableData.push({
-                        'label': races[defender.template.race * 2].name + ' Slayer',
+                        'label': defender.template.race === 2 ? 'Matabestias' : 'Matadragones',
                         'multi': 1.5
                     });
                 }
                 if (entity.readied === 21 && [2,4,6,8,9].includes(defender.template.race)) {
                     entity.tableData.push({
-                        'label': defender.template.race === 2 ? 'Beastbane' : defender.template.race === 4 ? 'Dragonsbane' : [6,8].includes(defender.template.race) ? 'Evilsbane' : defender.template.race === 9 ? 'Golemsbane' : '',
+                        'label': defender.template.race === 2 ? 'Azotabestias' : defender.template.race === 4 ? 'Azotadragones' : [6,8].includes(defender.template.race) ? 'Azote del Mal' : defender.template.race === 9 ? 'Azotagolems' : '',
                         'multi': 1.25
                     });
                 }
@@ -540,13 +540,13 @@ document.addEventListener('DOMContentLoaded', function() {
                 }
                 if (entity.readied === 20 && [2,4].includes(defender.template.race)) {
                     entity.tableData.push({
-                        'label': races[defender.template.race * 2].name + ' Slayer',
+                        'label': defender.template.race === 2 ? 'Matabestias' : 'Matadragones',
                         'multi': 1.5
                     });
                 }
                 if (entity.readied === 21 && [2,4,6,8,9].includes(defender.template.race)) {
                     entity.tableData.push({
-                        'label': defender.template.race === 2 ? 'Beastbane' : defender.template.race === 4 ? 'Dragonsbane' : [6,8].includes(defender.template.race) ? 'Evilsbane' : defender.template.race === 9 ? 'Golemsbane' : '',
+                        'label': defender.template.race === 2 ? 'Azotabestias' : defender.template.race === 4 ? 'Azotadragones' : [6,8].includes(defender.template.race) ? 'Azote del Mal' : defender.template.race === 9 ? 'Azotagolems' : '',
                         'multi': 1.25
                     });
                 }
