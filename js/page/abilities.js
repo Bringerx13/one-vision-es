@@ -381,7 +381,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 let skill = document.createElement('li');
                 skill.innerHTML = '<b class="blue">' + skl.name + '</b>';
                 if ( item.typ >= 22 && item.typ <= 43 && item.skillrnk <= 8 )
-                    skill.innerHTML += '<b> &#8226 <small>rank </small>' + item.skillrnk + '</b>';
+                    skill.innerHTML += '<b> &#8226 <small>rango </small>' + item.skillrnk + '</b>';
                 infoSkills.querySelector('ul').appendChild(skill);
             });
             if ( item.npconly ) {
@@ -484,7 +484,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 infoGear.classList.remove('hidden');
             }
             if ( infoUsablesArmor.length > 0 ) {
-                if (infoGear.innerText.indexOf('Equipment') < 0)
+                if (infoGear.innerText.indexOf('Equipamiento') < 0)
                     infoGear.innerHTML = '<b>Equipment</b>';
                 infoUsablesArmor.forEach((arm) => {
                     let gear = document.createElement('li');
