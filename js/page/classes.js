@@ -7,7 +7,7 @@ document.addEventListener('DOMContentLoaded', function() {
         templatesJson = 'data/templates.json?v=20261208-translation-2',
         weaponsJson = 'data/weapons.json',
         armorJson = 'data/armor.json?v=20261210-nomadas-bracers',
-        sundriesJson = 'data/sundries.json?v=20261209-csv098',
+        sundriesJson = 'data/sundries.json?v=20261210-templanza',
         auctionJson = 'data/auction.json',
         obtainsJson = 'data/obtains.json?v=20261210-nomadas-bracers';
     let items = [],
