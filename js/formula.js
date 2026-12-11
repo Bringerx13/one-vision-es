@@ -7,8 +7,8 @@ const damageScaling = {
         'defender': {}
     },
     '1': {
-        'name': 'Weapon Damage Str/<small>Dex</small>',
-        'desc': 'Str/<small>Dex</small>',
+        'name': 'Daño de arma FUE/<small>DES</small>',
+        'desc': 'FUE/<small>DES</small>',
         'attacker': {
             "wpatk": 1,
             "shatk": 0,
@@ -77,8 +77,8 @@ const damageScaling = {
         }
     },
     '3': {
-        'name': 'Attack Damage Str/<small>Dex</small>',
-        'desc': 'Str/<small>Dex</small>',
+        'name': 'Daño de ataque FUE/<small>DES</small>',
+        'desc': 'FUE/<small>DES</small>',
         'attacker': {
             "wpatk": 1,
             "shatk": 0,
@@ -147,8 +147,8 @@ const damageScaling = {
         }
     },
     '5': {
-        'name': 'Attack Damage Str/<small>Dex</small> +TP',
-        'desc': 'Str/<small>Dex</small> +TP',
+        'name': 'Daño de ataque FUE/<small>DES</small> +PT',
+        'desc': 'FUE/<small>DES</small> +PT',
         'attacker': {
             "wpatk": 1,
             "shatk": 0,
@@ -217,8 +217,8 @@ const damageScaling = {
         }
     },
     '7': {
-        'name': 'Weapon Damage Dex/<small>Str</small>',
-        'desc': 'Dex/<small>Str</small>',
+        'name': 'Daño de arma DES/<small>FUE</small>',
+        'desc': 'DES/<small>FUE</small>',
         'attacker': {
             "wpatk": 1,
             "shatk": 0,
@@ -287,8 +287,8 @@ const damageScaling = {
         }
     },
     '9': {
-        'name': 'Attack Damage Dex/<small>Str</small>',
-        'desc': 'Dex/<small>Str</small>',
+        'name': 'Daño de ataque DES/<small>FUE</small>',
+        'desc': 'DES/<small>FUE</small>',
         'attacker': {
             "wpatk": 1,
             "shatk": 0,
@@ -357,8 +357,8 @@ const damageScaling = {
         }
     },
     '11': {
-        'name': 'Attack Damage Dex/<small>Str</small> +TP',
-        'desc': 'Dex/<small>Str</small> +TP',
+        'name': 'Daño de ataque DES/<small>FUE</small> +PT',
+        'desc': 'DES/<small>FUE</small> +PT',
         'attacker': {
             "wpatk": 1,
             "shatk": 0,
@@ -427,8 +427,8 @@ const damageScaling = {
         }
     },
     '13': {
-        'name': 'Weapon Damage <small>Dex/Mnd/Int</small>',
-        'desc': 'Dex/Mnd/Int',
+        'name': 'Daño de arma <small>DES/MEN/INT</small>',
+        'desc': 'DES/MEN/INT',
         'attacker': {
             "wpatk": 1,
             "shatk": 0,
@@ -497,8 +497,8 @@ const damageScaling = {
         }
     },
     '15': {
-        'name': 'Attack Damage <small>Dex/Mnd/Int</small>',
-        'desc': 'Dex/Mnd/Int',
+        'name': 'Daño de ataque <small>DES/MEN/INT</small>',
+        'desc': 'DES/MEN/INT',
         'attacker': {
             "wpatk": 1,
             "shatk": 0,
@@ -567,8 +567,8 @@ const damageScaling = {
         }
     },
     '17': {
-        'name': 'Attack Damage <small>Dex/Mnd/Int</small> +TP',
-        'desc': 'Dex/Mnd/Int',
+        'name': 'Daño de ataque <small>DES/MEN/INT</small> +PT',
+        'desc': 'DES/MEN/INT',
         'attacker': {
             "wpatk": 1,
             "shatk": 0,
@@ -637,8 +637,8 @@ const damageScaling = {
         }
     },
     '19': {
-        'name': 'Attack Damage Vit/<small>Str</small>',
-        'desc': 'Vit/<small>Str</small>',
+        'name': 'Daño de ataque VIT/<small>FUE</small>',
+        'desc': 'VIT/<small>FUE</small>',
         'attacker': {
             "wpatk": 1,
             "shatk": 0,
@@ -707,8 +707,8 @@ const damageScaling = {
         }
     },
     '35': {
-        'name': 'Nominal Damage',
-        'desc': '1 Dmg',
+        'name': 'Daño nominal',
+        'desc': '1 p. de daño',
         'attacker': {
             "wpatk": 0,
             "shatk": 0,
@@ -777,8 +777,8 @@ const damageScaling = {
         }
     },
     '37': {
-        'name': 'Spell Damage',
-        'desc': 'Int/<small>Mnd</small>',
+        'name': 'Daño mágico',
+        'desc': 'INT/<small>MEN</small>',
         'attacker': {
             "wpatk": 0,
             "shatk": 0,
@@ -847,8 +847,8 @@ const damageScaling = {
         }
     },
     '39': {
-        'name': 'Raw Damage',
-        'desc': 'All stats',
+        'name': 'Daño bruto',
+        'desc': 'Todos los atributos',
         'attacker': {
             "wpatk": 0,
             "shatk": 0,
@@ -926,8 +926,8 @@ const healingScaling = {
         'defender': {}
     },
     '1': {
-        'name': 'Spell Healing',
-        'desc': 'Mnd',
+        'name': 'Curación mágica',
+        'desc': 'MEN',
         'attacker': {
             "vit": 0,
             "mnd": 0.8,
@@ -961,7 +961,7 @@ const accuracyScaling = {
         'defender': {}
     },
     '1': {
-        'name': 'Melee Attack',
+        'name': 'Ataque cuerpo a cuerpo',
         'desc': 'Melee',
         'attacker': {
             "dex": 0.6,
@@ -1009,8 +1009,8 @@ const accuracyScaling = {
         }
     },
     '3': {
-        'name': 'Melee Attack +TP',
-        'desc': 'Melee +TP',
+        'name': 'Ataque cuerpo a cuerpo +PT',
+        'desc': 'Melee +PT',
         'attacker': {
             "dex": 0.6,
             "agi": 1.2,
@@ -1057,8 +1057,8 @@ const accuracyScaling = {
         }
     },
     '5': {
-        'name': 'Melee Unarmed',
-        'desc': 'Unarmed M',
+        'name': 'Ataque cuerpo a cuerpo sin armas',
+        'desc': 'Sin armas (cuerpo a cuerpo)',
         'attacker': {
             "dex": 1,
             "agi": 1.2,
@@ -1105,7 +1105,7 @@ const accuracyScaling = {
         }
     },
     '7': {
-        'name': 'Ranged Attack',
+        'name': 'Ataque a distancia',
         'desc': 'Ranged',
         'attacker': {
             "dex": 0.6,
@@ -1153,8 +1153,8 @@ const accuracyScaling = {
         }
     },
     '9': {
-        'name': 'Ranged Attack +TP',
-        'desc': 'Ranged +TP',
+        'name': 'Ataque a distancia +PT',
+        'desc': 'Ranged +PT',
         'attacker': {
             "dex": 0.6,
             "agi": 1.2,
@@ -1201,8 +1201,8 @@ const accuracyScaling = {
         }
     },
     '11': {
-        'name': 'Ranged Unarmed',
-        'desc': 'Unarmed R',
+        'name': 'Ataque a distancia sin armas',
+        'desc': 'Sin armas (a distancia)',
         'attacker': {
             "dex": 1,
             "agi": 1.2,
@@ -1297,7 +1297,7 @@ const accuracyScaling = {
         }
     },
     '15': {
-        'name': 'Flank',
+        'name': 'Flanco',
         'desc': '-',
         'attacker': {
             "dex": 1,
@@ -1345,7 +1345,7 @@ const accuracyScaling = {
         }
     },
     '21': {
-        'name': 'Projectile Spell',
+        'name': 'Hechizo de proyectil',
         'desc': '—',
         'attacker': {
             "dex": 0,
@@ -1393,7 +1393,7 @@ const accuracyScaling = {
         }
     },
     '23': {
-        'name': 'Status Spell',
+        'name': 'Hechizo de estado',
         'desc': '—',
         'attacker': {
             "dex": 0,
@@ -1441,7 +1441,7 @@ const accuracyScaling = {
         }
     },
     '25': {
-        'name': 'Illusion Spell',
+        'name': 'Hechizo de ilusión',
         'desc': '—',
         'attacker': {
             "dex": 0,
@@ -1489,7 +1489,7 @@ const accuracyScaling = {
         }
     },
     '27': {
-        'name': 'Sign Spell',
+        'name': 'Hechizo de signo',
         'desc': '—',
         'attacker': {
             "dex": 0.6,
@@ -1537,7 +1537,7 @@ const accuracyScaling = {
         }
     },
     '29': {
-        'name': 'Gaze Spell',
+        'name': 'Hechizo de mirada',
         'desc': '—',
         'attacker': {
             "dex": 0,
