@@ -150,6 +150,7 @@ document.addEventListener('DOMContentLoaded', function() {
         'Human': 'Humano',
         'Special Human': 'Humano especial',
         'Gremlin': 'Gremlin',
+        'Faerie': 'Hada',
         'Dragon': 'Dragón'
     };
 
