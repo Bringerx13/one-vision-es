@@ -9,7 +9,7 @@ document.addEventListener('DOMContentLoaded', function() {
         magicJson = 'data/magic.json',
         weaponsJson = 'data/weapons.json',
         armorJson = 'data/armor.json?v=20261210-nomadas-bracers',
-        obtainsJson = 'data/obtains.json?v=20261210-obtains-polished-v2';
+        obtainsJson = 'data/obtains.json?v=20261211-obtains-translation-v1';
     let items = [],
         abilities = [],
         jobs = [],
