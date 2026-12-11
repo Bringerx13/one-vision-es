@@ -962,7 +962,7 @@ const accuracyScaling = {
     },
     '1': {
         'name': 'Ataque cuerpo a cuerpo',
-        'desc': 'Melee',
+        'desc': 'Cuerpo a cuerpo',
         'attacker': {
             "dex": 0.6,
             "agi": 1.2,
@@ -1010,7 +1010,7 @@ const accuracyScaling = {
     },
     '3': {
         'name': 'Ataque cuerpo a cuerpo +PT',
-        'desc': 'Melee +PT',
+        'desc': 'Cuerpo a cuerpo +PT',
         'attacker': {
             "dex": 0.6,
             "agi": 1.2,
@@ -1106,7 +1106,7 @@ const accuracyScaling = {
     },
     '7': {
         'name': 'Ataque a distancia',
-        'desc': 'Ranged',
+        'desc': 'A distancia',
         'attacker': {
             "dex": 0.6,
             "agi": 1.2,
@@ -1154,7 +1154,7 @@ const accuracyScaling = {
     },
     '9': {
         'name': 'Ataque a distancia +PT',
-        'desc': 'Ranged +PT',
+        'desc': 'A distancia +PT',
         'attacker': {
             "dex": 0.6,
             "agi": 1.2,
