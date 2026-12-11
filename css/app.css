@@ -1301,7 +1301,7 @@ ol li:before {
 }
 #sidePanel .panel .content .class .ov-accordion > li .accordion-content ul li {
   width: calc(50% - 3px);
-  white-space: nowrap;
+  white-space: normal;
 }
 #sidePanel .panel .content .magic .ov-accordion > li .accordion-content ul li {
   width: 100%;
