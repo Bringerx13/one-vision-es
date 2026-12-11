@@ -260,13 +260,13 @@ document.addEventListener('DOMContentLoaded', function() {
             if (equipMelee.find((row) => row['id'] === 221))
                 infoEquipMelee.innerHTML += '<li><b>Katanas de 2 manos</b></li>';
             if (equipMelee.find((row) => row['id'] === 248))
-                infoEquipMelee.innerHTML += '<li><b>Garrotes</b></li>';
+                infoEquipMelee.innerHTML += '<li><b>Bastones</b></li>';
             else if (equipMelee.find((row) => row['id'] === 251))
-                infoEquipMelee.innerHTML += '<li><b>Garrotes </b><small>(solo bastones)</small></li>';
+                infoEquipMelee.innerHTML += '<li><b>Bastones </b><small>(solo bastones)</small></li>';
             if (equipMelee.find((row) => row['id'] === 273))
                 infoEquipMelee.innerHTML += '<li><b>Látigos</b></li>';
             if (equipMelee.find((row) => row['id'] === 283))
-                infoEquipMelee.innerHTML += '<li><b>Libros de hechizos</b></li>';
+                infoEquipMelee.innerHTML += '<li><b>Grimorios</b></li>';
             if (equipMelee.find((row) => row['id'] === 293))
                 infoEquipMelee.innerHTML += '<li><b>Instrumentos</b></li>';
         } else infoEquipMelee.innerHTML = '<li>—</li>';
