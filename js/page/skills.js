@@ -399,7 +399,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 infoGear.classList.remove('hidden');
             }
             if (infoUsablesArmor.length > 0) {
-                if (infoGear.innerText.indexOf('Equipment') < 0)
+                if (infoGear.innerText.indexOf('Equipamiento') < 0)
                     infoGear.innerHTML = '<b>Equipment</b>';
                 infoUsablesArmor.forEach((arm) => {
                     let gear = document.createElement('li');
@@ -438,7 +438,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 infoRanksGear.classList.remove('hidden');
             }
             if (infoRankBonusArmor.length > 0) {
-                if (infoRanksGear.innerText.indexOf('Equipment') < 0)
+                if (infoRanksGear.innerText.indexOf('Equipamiento') < 0)
                     infoRanksGear.innerHTML = '<b>Equipment</b>';
                 infoRankBonusArmor.forEach((arm) => {
                     let gear = document.createElement('li');
