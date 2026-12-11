@@ -1,7 +1,7 @@
 
 document.addEventListener('DOMContentLoaded', function() {
 
-    const tarotJson = 'data/tarot.json';
+    const tarotJson = 'data/tarot.json?v=20261210-templanza';
 
     const itemList = document.getElementById('itemList'),
         tarotSelectors = document.querySelectorAll('#tarotSimulator select[id^=tarotList]'),
