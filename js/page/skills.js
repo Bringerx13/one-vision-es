@@ -5,7 +5,7 @@ document.addEventListener('DOMContentLoaded', function() {
         jobsJson = 'data/jobs.json?v=20261209-csv098',
         abilitiesJson = 'data/abilities.json?v=20261208-translation-3',
         magicJson = 'data/magic.json',
-        obtainsJson = 'data/obtains.json?v=20261210-templanza',
+        obtainsJson = 'data/obtains.json?v=20261210-obtains-polished',
         weaponsJson = 'data/weapons.json',
         armorJson = 'data/armor.json?v=20261210-nomadas-bracers',
         sundriesJson = 'data/sundries.json?v=20261210-templanza';
