@@ -67,7 +67,7 @@ const elements = {
         'res': ''
     },
     '12': {
-        'name': 'Arte de Guerra',
+        'name': 'Arte Militar',
         'icon': 'img/icons/element-dark.png',
         'icon-crop': 'img/icons/element-dark-crop.png',
         'res': ''
@@ -756,7 +756,7 @@ const statusEffects = {
         },
         '10': {
             'name': 'Silencio',
-            'effect': 'Las unidades silenciadas no pueden lanzar hechizos.<p><small><i>Las habilidades de los conjuntos de comandos Magia, Nigromancia y Arte de Guerra cuentan como hechizos.</i></small></p><p><small><i>Los hechizos de los objetos siguen pudiendo utilizarse.</i></small></p>'
+            'effect': 'Las unidades silenciadas no pueden lanzar hechizos.<p><small><i>Las habilidades de los conjuntos de comandos Magia, Nigromancia y Arte Militar cuentan como hechizos.</i></small></p><p><small><i>Los hechizos de los objetos siguen pudiendo utilizarse.</i></small></p>'
         },
         '11': {
             'name': 'Petrificación',
@@ -858,11 +858,11 @@ const statusEffects = {
         },
         '35': {
             'name': 'Anular',
-            'effect': 'La unidad ignora un efecto que no sea un hechizo, tanto si es beneficioso como perjudicial.<p><small><i>Las habilidades de los conjuntos de comandos Magia, Nigromancia y Arte de Guerra cuentan como hechizos.</i></small></p>'
+            'effect': 'La unidad ignora un efecto que no sea un hechizo, tanto si es beneficioso como perjudicial.<p><small><i>Las habilidades de los conjuntos de comandos Magia, Nigromancia y Arte Militar cuentan como hechizos.</i></small></p>'
         },
         '36': {
             'name': 'Repeler',
-            'effect': 'La unidad ignora un efecto de hechizo, tanto si es beneficioso como perjudicial.<p><small><i>Las habilidades de los conjuntos de comandos Magia, Nigromancia y Arte de Guerra cuentan como hechizos.</i></small></p>'
+            'effect': 'La unidad ignora un efecto de hechizo, tanto si es beneficioso como perjudicial.<p><small><i>Las habilidades de los conjuntos de comandos Magia, Nigromancia y Arte Militar cuentan como hechizos.</i></small></p>'
         },
         '37': {
             'name': 'Santificar',
@@ -1288,11 +1288,11 @@ const statusEffects = {
         },
         '48': {
             'name': 'Apóstata',
-            'effect': 'La unidad ignora todos los efectos de hechizo hasta el siguiente turno, tanto si son beneficiosos como perjudiciales.<p><small><i>Las habilidades de los conjuntos de comandos Magia, Nigromancia y Arte de Guerra cuentan como hechizos.</i></small></p>'
+            'effect': 'La unidad ignora todos los efectos de hechizo hasta el siguiente turno, tanto si son beneficiosos como perjudiciales.<p><small><i>Las habilidades de los conjuntos de comandos Magia, Nigromancia y Arte Militar cuentan como hechizos.</i></small></p>'
         },
         '49': {
             'name': 'Torre de marfil',
-            'effect': 'La unidad ignora todos los efectos que no sean hechizos hasta el siguiente turno, tanto si son beneficiosos como perjudiciales.<p><small><i>Las habilidades de los conjuntos de comandos Magia, Nigromancia y Arte de Guerra cuentan como hechizos.</i></small></p>'
+            'effect': 'La unidad ignora todos los efectos que no sean hechizos hasta el siguiente turno, tanto si son beneficiosos como perjudiciales.<p><small><i>Las habilidades de los conjuntos de comandos Magia, Nigromancia y Arte Militar cuentan como hechizos.</i></small></p>'
         }
     },
     '21': {
@@ -1512,27 +1512,27 @@ const abilityType = {
         'name': '—'
     },
     '12': {
-        'name': 'Arte de Guerra',
+        'name': 'Arte Militar',
         'icon': 'img/icons/ability-artofwar.png'
     },
     '12n': {
-        'name': 'Arte de Guerra - Ninjutsu',
+        'name': 'Arte Militar - Ninjutsu',
         'icon': 'img/icons/ability-ninjutsu.png'
     },
     '12d': {
-        'name': 'Arte de Guerra - Danzas',
+        'name': 'Arte Militar - Danzas',
         'icon': 'img/icons/ability-wardance.png'
     },
     '12s': {
-        'name': 'Arte de Guerra - Canciones',
+        'name': 'Arte Militar - Canciones',
         'icon': 'img/icons/ability-song.png'
     },
     '12b': {
-        'name': 'Arte de Guerra - Granadas',
+        'name': 'Arte Militar - Granadas',
         'icon': 'img/icons/ability-bomb.png'
     },
     '12g': {
-        'name': 'Arte de Guerra - Geomancia',
+        'name': 'Arte Militar - Geomancia',
         'icon': 'img/icons/ability-geomancy.png'
     },
     '13': {
