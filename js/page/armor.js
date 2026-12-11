@@ -344,10 +344,17 @@ document.addEventListener('DOMContentLoaded', function() {
             infoClass.innerHTML = '<li>Ninguna</li>';
         else if ( infoClassList.length < jobs.length ) {
             infoClass.innerHTML = '';
+            let typeColumnIndex = 0;
             infoClassList.forEach( (el, i) => {
-                infoClass.innerHTML += '<li>' + ((el.typ === 'U' || el.typ === 'S') ? '<b class="orange">' + el.name + '</b>' : el.name) + '</li>';
-                if ( infoClassList[i + 1] && infoClassList[i + 1].typ !== infoClassList[i].typ )
+                if (i === 0 || el.typ !== infoClassList[i - 1].typ)
+                    typeColumnIndex = 0;
+                let columnClass = typeColumnIndex % 2 === 1 ? ' class="column-right"' : '';
+                infoClass.innerHTML += '<li' + columnClass + '>' + ((el.typ === 'U' || el.typ === 'S') ? '<b class="orange">' + el.name + '</b>' : el.name) + '</li>';
+                typeColumnIndex++;
+                if ( infoClassList[i + 1] && infoClassList[i + 1].typ !== infoClassList[i].typ ) {
                     infoClass.innerHTML += '<li class="spacer"></li>';
+                    typeColumnIndex = 0;
+                }
             });
         } else infoClass.innerHTML = '<li>Todas las clases</li>';
 
