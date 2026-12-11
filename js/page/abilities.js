@@ -474,7 +474,7 @@ document.addEventListener('DOMContentLoaded', function() {
             infoSet.classList.add('hidden');
             sidePanel.querySelectorAll('.usable .ov-accordion ul').forEach(e => e.innerHTML = '');
             if ( infoUsablesWeapon.length > 0 ) {
-                infoGear.innerHTML = '<b>Equipment</b>';
+                infoGear.innerHTML = '<b>Equipamiento</b>';
                 infoUsablesWeapon.forEach((wpn) => {
                     let gear = document.createElement('li');
                     gear.innerHTML = '<img src="' + (wpn.hnd === 1 ? itemTypes[wpn.typ].icon2 : itemTypes[wpn.typ].icon1) + '">';
@@ -485,7 +485,7 @@ document.addEventListener('DOMContentLoaded', function() {
             }
             if ( infoUsablesArmor.length > 0 ) {
                 if (infoGear.innerText.indexOf('Equipamiento') < 0)
-                    infoGear.innerHTML = '<b>Equipment</b>';
+                    infoGear.innerHTML = '<b>Equipamiento</b>';
                 infoUsablesArmor.forEach((arm) => {
                     let gear = document.createElement('li');
                     gear.innerHTML = '<img src="' + (arm.cat ? itemTypes[arm.typ]['icon' + arm.cat] : itemTypes[arm.typ]['icon']) + '">';
@@ -495,7 +495,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 infoGear.classList.remove('hidden');
             }
             if ( infoUsablesItem.length > 0 ) {
-                infoItem.innerHTML = '<b>Consumables</b>';
+                infoItem.innerHTML = '<b>Consumibles</b>';
                 infoUsablesItem.forEach((sund) => {
                     let sundry = document.createElement('li');
                     sundry.innerHTML = '<span>' + sund.name + '</span><b>' + sund.price + ' <small>G</small></b>';
@@ -513,7 +513,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 infoSkill.classList.remove('hidden');
             }
             if ( infoUsablesSet.length ) {
-                infoSet.innerHTML = '<b>Equipment Sets</b>';
+                infoSet.innerHTML = '<b>Conjuntos de equipo</b>';
                 infoUsablesSet.forEach((set) => {
                     let setEl = document.createElement('li');
                     setEl.innerHTML = '<span class="green"><b>' + set.name + '</b></span>';
