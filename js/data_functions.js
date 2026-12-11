@@ -254,7 +254,7 @@ function getEffectText (ability, effectSet) {
     } else if (ability[hit1] === 4) {
         accuracyText = '100%';
     } else if ([7,8].includes(ability[hit1])) {
-        accuracyText = ability[hit2] + '% + 10%/Skill Rank';
+        accuracyText = ability[hit2] + '% + 10%/rango de habilidad';
     } else if (ability[accuracy] > 0) {
         accuracyText = `<span data-tooltip="scalingacc-` +
             (ability.typ < 22 || ability.typ > 43 ? 'nwa-' : '') +
