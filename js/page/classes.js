@@ -274,11 +274,11 @@ document.addEventListener('DOMContentLoaded', function() {
         if (equipRanged.length > 0) {
             infoEquipRanged.innerHTML = '';
             if (equipRanged.find((row) => row['id'] === 303) && equipRanged.find((row) => row['id'] === 591))
-                infoEquipRanged.innerHTML += '<li><b>Armas secundarias</b></li>';
+                infoEquipRanged.innerHTML += '<li><b>Armas Cortas</b></li>';
             else if (equipRanged.find((row) => row['id'] === 303))
-                infoEquipRanged.innerHTML += '<li><b>Armas secundarias </b><small>(solo cerbatanas)</small></li>';
+                infoEquipRanged.innerHTML += '<li><b>Armas Cortas </b><small>(solo cerbatanas)</small></li>';
             else if (equipRanged.find((row) => row['id'] === 591))
-                infoEquipRanged.innerHTML += '<li><b>Armas secundarias </b><small>(solo arrojadizas)</small></li>';
+                infoEquipRanged.innerHTML += '<li><b>Armas Cortas </b><small>(solo arrojadizas)</small></li>';
             if (equipRanged.find((row) => row['id'] === 391 || equipRanged.find((row) => row['id'] === 392))) {
                 infoEquipRanged.innerHTML += '<li><b>' + equipRanged[0].name + '</b></li>';}
             if (equipRanged.find((row) => row['id'] === 314) && equipRanged.find((row) => row['id'] === 313))
