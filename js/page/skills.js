@@ -389,7 +389,7 @@ document.addEventListener('DOMContentLoaded', function() {
             infoSet.classList.add('hidden');
             sidePanel.querySelectorAll('.usable .ov-accordion ul').forEach(e => e.innerHTML = '');
             if (infoUsablesWeapon.length > 0) {
-                infoGear.innerHTML = '<b>Equipment</b>';
+                infoGear.innerHTML = '<b>Equipamiento</b>';
                 infoUsablesWeapon.forEach((wpn) => {
                     let gear = document.createElement('li');
                     gear.innerHTML = '<img src="' + (wpn.hnd === 1 ? itemTypes[wpn.typ].icon2 : itemTypes[wpn.typ].icon1) + '">';
@@ -400,7 +400,7 @@ document.addEventListener('DOMContentLoaded', function() {
             }
             if (infoUsablesArmor.length > 0) {
                 if (infoGear.innerText.indexOf('Equipamiento') < 0)
-                    infoGear.innerHTML = '<b>Equipment</b>';
+                    infoGear.innerHTML = '<b>Equipamiento</b>';
                 infoUsablesArmor.forEach((arm) => {
                     let gear = document.createElement('li');
                     gear.innerHTML = '<img src="' + (arm.cat ? itemTypes[arm.typ]['icon' + arm.cat] : itemTypes[arm.typ]['icon']) + '">';
@@ -410,7 +410,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 infoGear.classList.remove('hidden');
             }
             if (infoUsablesSet.length) {
-                infoSet.innerHTML = '<b>Equipment Sets</b>';
+                infoSet.innerHTML = '<b>Conjuntos de equipo</b>';
                 infoUsablesSet.forEach((set) => {
                     let setEl = document.createElement('li');
                     setEl.innerHTML = '<span class="green"><b>' + set.name + '</b></span>';
@@ -427,7 +427,7 @@ document.addEventListener('DOMContentLoaded', function() {
             infoRanksGear.classList.add('hidden');
             sidePanel.querySelectorAll('.ranks .ov-accordion ul').forEach(e => e.innerHTML = '');
             if (infoRankBonusWeapon.length > 0) {
-                infoRanksGear.innerHTML = '<b>Equipment</b>';
+                infoRanksGear.innerHTML = '<b>Equipamiento</b>';
                 infoRankBonusWeapon.forEach((wpn) => {
                     let gear = document.createElement('li');
                     gear.innerHTML = '<img src="' + (wpn.hnd === 1 ? itemTypes[wpn.typ].icon2 : itemTypes[wpn.typ].icon1) + '">';
@@ -439,7 +439,7 @@ document.addEventListener('DOMContentLoaded', function() {
             }
             if (infoRankBonusArmor.length > 0) {
                 if (infoRanksGear.innerText.indexOf('Equipamiento') < 0)
-                    infoRanksGear.innerHTML = '<b>Equipment</b>';
+                    infoRanksGear.innerHTML = '<b>Equipamiento</b>';
                 infoRankBonusArmor.forEach((arm) => {
                     let gear = document.createElement('li');
                     gear.innerHTML = '<img src="' + (arm.cat ? itemTypes[arm.typ]['icon' + arm.cat] : itemTypes[arm.typ]['icon']) + '">';
