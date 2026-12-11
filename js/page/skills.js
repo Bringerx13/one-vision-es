@@ -8,7 +8,7 @@ document.addEventListener('DOMContentLoaded', function() {
         obtainsJson = 'data/obtains.json?v=20261210-nomadas-bracers',
         weaponsJson = 'data/weapons.json',
         armorJson = 'data/armor.json?v=20261210-nomadas-bracers',
-        sundriesJson = 'data/sundries.json?v=20261209-csv098';
+        sundriesJson = 'data/sundries.json?v=20261210-templanza';
     let items = [],
         jobs = [],
         abilities = [],
