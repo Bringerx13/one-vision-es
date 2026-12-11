@@ -2,7 +2,7 @@
 document.addEventListener('DOMContentLoaded', function() {
 
     const tableItemsJson = 'data/weapons.json',
-        skillsJson = 'data/skills.json?v=20261209-csv098',
+        skillsJson = 'data/skills.json?v=20261210-arte-de-guerra',
         abilitiesJson = 'data/abilities.json',
         jobsJson = 'data/jobs.json?v=20261209-csv098',
         obtainsJson = 'data/obtains.json?v=20261210-templanza',
