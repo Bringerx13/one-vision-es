@@ -1,7 +1,7 @@
 
 document.addEventListener('DOMContentLoaded', function() {
 
-    const obtainsJson = 'data/obtains.json',
+    const obtainsJson = 'data/obtains.json?v=20261210-templanza',
         dropLabelsJson = 'data/drop_labels.json',
         weaponsJson = 'data/weapons.json',
         armorJson = 'data/armor.json',
