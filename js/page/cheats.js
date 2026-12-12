@@ -33,12 +33,12 @@ document.addEventListener('DOMContentLoaded', function() {
     let magic = [],
         templates = [];
 
-    // Tabla de plantillas de la ISO española nueva.
-    // Los registros 1, 2 y 3 coinciden con RAM_ENG desplazados +0xD80.
-    // La plantilla 35 comienza en 0x4B2962 y cada registro ocupa 0x40 bytes.
-    // Por tanto, la base correcta del registro 1 es 0x4B20E2.
-    // Verificado con RAM_ENG_Tweaker.dump y RAM_ESP_Tweaker.dump.
-    const templateTableBaseAddress = 0x4B20E2;
+    // Tabla de plantillas verificada con Changelog/ppsspp.zip.
+    // ENG_RAM.dump -> ESP_RAM.dump: desplazamiento confirmado de +0xD90.
+    // El registro 1 comienza en 0x4B20F2 y cada registro ocupa 0x40 bytes.
+    // Los 60 registros coincidentes confirman esta base; el ID 34 (Azelstan)
+    // presenta diferencias de contenido entre los dos volcados.
+    const templateTableBaseAddress = 0x4B20F2;
     const templateRecordStride = 0x40;
     const templateFieldOffsets = {
         genderRace: 0x00,
