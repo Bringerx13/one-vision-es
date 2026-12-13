@@ -200,7 +200,7 @@
   {
     "id": 18,
     "name": "Azhi Dahaka",
-    "obtained": "Se fabrica con Enquiridión del Puño",
+    "obtained": "Se fabrica con Guía de Puños",
     "craftbk": 1552,
     "ing1": 1485,
     "ing2": 1535,
@@ -211,7 +211,7 @@
   {
     "id": 19,
     "name": "Hatyaara",
-    "obtained": "Se fabrica con Enquiridión del Puño",
+    "obtained": "Se fabrica con Guía de Puños",
     "craftbk": 1552,
     "ing1": 1485,
     "ing2": 1535,
@@ -222,7 +222,7 @@
   {
     "id": 20,
     "name": "Katara de Vishnu",
-    "obtained": "Se fabrica con Enquiridión del Puño",
+    "obtained": "Se fabrica con Guía de Puños",
     "craftbk": 1552,
     "ing1": 1485,
     "ing2": 1535,
@@ -233,7 +233,7 @@
   {
     "id": 21,
     "name": "Cerdas de Nue",
-    "obtained": "Se fabrica con Enquiridión del Puño",
+    "obtained": "Se fabrica con Guía de Puños",
     "craftbk": 1552,
     "ing1": 1485,
     "ing2": 1535,
@@ -244,7 +244,7 @@
   {
     "id": 22,
     "name": "Colmillos de Kerberos",
-    "obtained": "Se fabrica con Enquiridión del Puño",
+    "obtained": "Se fabrica con Guía de Puños",
     "craftbk": 1552,
     "ing1": 1485,
     "ing2": 1535,
@@ -497,7 +497,7 @@
   {
     "id": 45,
     "name": "Carnwennan",
-    "obtained": "Se fabrica con Enquiridión de la Daga",
+    "obtained": "Se fabrica con Guía de Dagas",
     "craftbk": 1554,
     "ing1": 1485,
     "ing2": 1540,
@@ -508,7 +508,7 @@
   {
     "id": 46,
     "name": "Punto de Rocío",
-    "obtained": "Se fabrica con Enquiridión de la Daga",
+    "obtained": "Se fabrica con Guía de Dagas",
     "craftbk": 1554,
     "ing1": 1485,
     "ing2": 1540,
@@ -519,7 +519,7 @@
   {
     "id": 47,
     "name": "Tinkledeath",
-    "obtained": "Se fabrica con Enquiridión de la Daga",
+    "obtained": "Se fabrica con Guía de Dagas",
     "craftbk": 1554,
     "ing1": 1485,
     "ing2": 1540,
@@ -552,7 +552,7 @@
   {
     "id": 50,
     "name": "Setan Kober",
-    "obtained": "Se fabrica con Enquiridión de la Daga",
+    "obtained": "Se fabrica con Guía de Dagas",
     "craftbk": 1554,
     "ing1": 1485,
     "ing2": 1540,
@@ -772,7 +772,7 @@
   {
     "id": 70,
     "name": "Sum Manus",
-    "obtained": "Se fabrica con Enquiridión de la Espada",
+    "obtained": "Se fabrica con Guía de Espadas",
     "craftbk": 1555,
     "ing1": 1485,
     "ing2": 1537,
@@ -783,7 +783,7 @@
   {
     "id": 71,
     "name": "Cortana",
-    "obtained": "Se fabrica con Enquiridión de la Espada",
+    "obtained": "Se fabrica con Guía de Espadas",
     "craftbk": 1555,
     "ing1": 1485,
     "ing2": 1537,
@@ -794,7 +794,7 @@
   {
     "id": 72,
     "name": "Isberg",
-    "obtained": "Se fabrica con Enquiridión de la Espada",
+    "obtained": "Se fabrica con Guía de Espadas",
     "craftbk": 1555,
     "ing1": 1485,
     "ing2": 1537,
@@ -805,7 +805,7 @@
   {
     "id": 73,
     "name": "Kali",
-    "obtained": "Se fabrica con Enquiridión de la Espada",
+    "obtained": "Se fabrica con Guía de Espadas",
     "craftbk": 1555,
     "ing1": 1485,
     "ing2": 1537,
@@ -816,7 +816,7 @@
   {
     "id": 74,
     "name": "Fandango",
-    "obtained": "Se fabrica con Enquiridión de la Espada",
+    "obtained": "Se fabrica con Guía de Espadas",
     "craftbk": 1555,
     "ing1": 1485,
     "ing2": 1537,
@@ -1135,7 +1135,7 @@
   {
     "id": 103,
     "name": "Gilgamesh",
-    "obtained": "Se fabrica con Enquiridión de la Espada de 2 manos",
+    "obtained": "Se fabrica con Guía de Espadas 2M",
     "craftbk": 1556,
     "ing1": 1485,
     "ing2": 1536,
@@ -1146,7 +1146,7 @@
   {
     "id": 104,
     "name": "Hoja de Estasis",
-    "obtained": "Se fabrica con Enquiridión de la Espada de 2 manos",
+    "obtained": "Se fabrica con Guía de Espadas 2M",
     "craftbk": 1556,
     "ing1": 1485,
     "ing2": 1539,
@@ -1157,7 +1157,7 @@
   {
     "id": 105,
     "name": "Terminus Est",
-    "obtained": "Se fabrica con Enquiridión de la Espada de 2 manos",
+    "obtained": "Se fabrica con Guía de Espadas 2M",
     "craftbk": 1556,
     "ing1": 1485,
     "ing2": 1485,
@@ -1168,7 +1168,7 @@
   {
     "id": 106,
     "name": "Hoja Rúnica",
-    "obtained": "Se fabrica con Enquiridión de la Espada de 2 manos",
+    "obtained": "Se fabrica con Guía de Espadas 2M",
     "craftbk": 1556,
     "ing1": 1485,
     "ing2": 1485,
@@ -1388,7 +1388,7 @@
   {
     "id": 126,
     "name": "Balbriggan",
-    "obtained": "Se fabrica con Hacha, Lanza y Martillo",
+    "obtained": "Se fabrica con Hachas, Lanzas y Martillos",
     "craftbk": 1557,
     "ing1": 1485,
     "ing2": 1485,
@@ -1399,7 +1399,7 @@
   {
     "id": 127,
     "name": "Tornak",
-    "obtained": "Se fabrica con Hacha, Lanza y Martillo",
+    "obtained": "Se fabrica con Hachas, Lanzas y Martillos",
     "craftbk": 1557,
     "ing1": 1485,
     "ing2": 1532,
@@ -1410,7 +1410,7 @@
   {
     "id": 128,
     "name": "Cazatormentas",
-    "obtained": "Se fabrica con Hacha, Lanza y Martillo",
+    "obtained": "Se fabrica con Hachas, Lanzas y Martillos",
     "craftbk": 1557,
     "ing1": 1485,
     "ing2": 1485,
@@ -1421,7 +1421,7 @@
   {
     "id": 129,
     "name": "Pangaea",
-    "obtained": "Se fabrica con Hacha, Lanza y Martillo",
+    "obtained": "Se fabrica con Hachas, Lanzas y Martillos",
     "craftbk": 1557,
     "ing1": 1485,
     "ing2": 1543,
@@ -1432,7 +1432,7 @@
   {
     "id": 130,
     "name": "Sekhret",
-    "obtained": "Se fabrica con Enquiridión del Hacha",
+    "obtained": "Se fabrica con Guía de Hachas",
     "craftbk": 1558,
     "ing1": 1485,
     "ing2": 1485,
@@ -1443,7 +1443,7 @@
   {
     "id": 131,
     "name": "Urdarbrunn",
-    "obtained": "Se fabrica con Enquiridión del Hacha",
+    "obtained": "Se fabrica con Guía de Hachas",
     "craftbk": 1558,
     "ing1": 1485,
     "ing2": 1485,
@@ -1454,7 +1454,7 @@
   {
     "id": 132,
     "name": "Varangian",
-    "obtained": "Se fabrica con Enquiridión del Hacha",
+    "obtained": "Se fabrica con Guía de Hachas",
     "craftbk": 1558,
     "ing1": 1485,
     "ing2": 1485,
@@ -1685,7 +1685,7 @@
   {
     "id": 153,
     "name": "Contera",
-    "obtained": "Se fabrica con Hacha, Lanza y Martillo",
+    "obtained": "Se fabrica con Hachas, Lanzas y Martillos",
     "craftbk": 1557,
     "ing1": 1485,
     "ing2": 1504,
@@ -1696,7 +1696,7 @@
   {
     "id": 154,
     "name": "Culnrikolnne",
-    "obtained": "Se fabrica con Hacha, Lanza y Martillo",
+    "obtained": "Se fabrica con Hachas, Lanzas y Martillos",
     "craftbk": 1557,
     "ing1": 1485,
     "ing2": 1541,
@@ -1707,7 +1707,7 @@
   {
     "id": 155,
     "name": "Lanza de Osric",
-    "obtained": "Se fabrica con Hacha, Lanza y Martillo",
+    "obtained": "Se fabrica con Hachas, Lanzas y Martillos",
     "craftbk": 1557,
     "ing1": 1485,
     "ing2": 1485,
@@ -1718,7 +1718,7 @@
   {
     "id": 156,
     "name": "Brionac",
-    "obtained": "Se fabrica con Hacha, Lanza y Martillo",
+    "obtained": "Se fabrica con Hachas, Lanzas y Martillos",
     "craftbk": 1557,
     "ing1": 1485,
     "ing2": 1543,
@@ -1729,7 +1729,7 @@
   {
     "id": 157,
     "name": "Orochi",
-    "obtained": "Se fabrica con Enquiridión de la Lanza",
+    "obtained": "Se fabrica con Guía de Lanzas",
     "craftbk": 1559,
     "ing1": 1485,
     "ing2": 1504,
@@ -1740,7 +1740,7 @@
   {
     "id": 158,
     "name": "Keldaran",
-    "obtained": "Se fabrica con Enquiridión de la Lanza",
+    "obtained": "Se fabrica con Guía de Lanzas",
     "craftbk": 1559,
     "ing1": 1485,
     "ing2": 1485,
@@ -1751,7 +1751,7 @@
   {
     "id": 159,
     "name": "Bentisca",
-    "obtained": "Se fabrica con Enquiridión de la Lanza",
+    "obtained": "Se fabrica con Guía de Lanzas",
     "craftbk": 1559,
     "ing1": 1485,
     "ing2": 1504,
@@ -1993,7 +1993,7 @@
   {
     "id": 181,
     "name": "Briareos",
-    "obtained": "Se fabrica con Hacha, Lanza y Martillo",
+    "obtained": "Se fabrica con Hachas, Lanzas y Martillos",
     "craftbk": 1557,
     "ing1": 1485,
     "ing2": 1531,
@@ -2004,7 +2004,7 @@
   {
     "id": 182,
     "name": "Volendrung",
-    "obtained": "Se fabrica con Hacha, Lanza y Martillo",
+    "obtained": "Se fabrica con Hachas, Lanzas y Martillos",
     "craftbk": 1557,
     "ing1": 1485,
     "ing2": 1485,
@@ -2015,7 +2015,7 @@
   {
     "id": 183,
     "name": "Redentor",
-    "obtained": "Se fabrica con Hacha, Lanza y Martillo",
+    "obtained": "Se fabrica con Hachas, Lanzas y Martillos",
     "craftbk": 1557,
     "ing1": 1485,
     "ing2": 1541,
@@ -2026,7 +2026,7 @@
   {
     "id": 184,
     "name": "Pico Estigio",
-    "obtained": "Se fabrica con Enquiridión del Martillo",
+    "obtained": "Se fabrica con Guía de Martillos",
     "craftbk": 1560,
     "ing1": 1485,
     "ing2": 1483,
@@ -2037,7 +2037,7 @@
   {
     "id": 185,
     "name": "Nudo de Yggdrasil",
-    "obtained": "Se fabrica con Enquiridión del Martillo",
+    "obtained": "Se fabrica con Guía de Martillos",
     "craftbk": 1560,
     "ing1": 1485,
     "ing2": 1543,
@@ -2048,7 +2048,7 @@
   {
     "id": 186,
     "name": "Gehenna",
-    "obtained": "Se fabrica con Enquiridión del Martillo",
+    "obtained": "Se fabrica con Guía de Martillos",
     "craftbk": 1560,
     "ing1": 1485,
     "ing2": 1485,
@@ -2323,7 +2323,7 @@
   {
     "id": 211,
     "name": "La Diosa Despreciada",
-    "obtained": "Se fabrica con Enquiridión de la Katana",
+    "obtained": "Se fabrica con Guía de Katanas",
     "craftbk": 1562,
     "ing1": 207,
     "ing2": 1545,
@@ -2334,7 +2334,7 @@
   {
     "id": 212,
     "name": "Urvi",
-    "obtained": "Se fabrica con Enquiridión de la Katana",
+    "obtained": "Se fabrica con Guía de Katanas",
     "craftbk": 1562,
     "ing1": 1485,
     "ing2": 1538,
@@ -2345,7 +2345,7 @@
   {
     "id": 213,
     "name": "Amaterasu",
-    "obtained": "Se fabrica con Enquiridión de la Katana",
+    "obtained": "Se fabrica con Guía de Katanas",
     "craftbk": 1562,
     "ing1": 1485,
     "ing2": 1538,
@@ -2356,7 +2356,7 @@
   {
     "id": 214,
     "name": "Ravana",
-    "obtained": "Se fabrica con Enquiridión de la Katana",
+    "obtained": "Se fabrica con Guía de Katanas",
     "craftbk": 1562,
     "ing1": 1485,
     "ing2": 1538,
@@ -2620,7 +2620,7 @@
   {
     "id": 238,
     "name": "Hotaru",
-    "obtained": "Se fabrica con Enquiridión de la Katana de 2 manos",
+    "obtained": "Se fabrica con Guía de Katanas 2M",
     "craftbk": 1563,
     "ing1": 1485,
     "ing2": 1484,
@@ -2631,7 +2631,7 @@
   {
     "id": 239,
     "name": "Devorador de Loto",
-    "obtained": "Se fabrica con Enquiridión de la Katana de 2 manos",
+    "obtained": "Se fabrica con Guía de Katanas 2M",
     "craftbk": 1563,
     "ing1": 1485,
     "ing2": 1540,
@@ -2642,7 +2642,7 @@
   {
     "id": 240,
     "name": "Banryu",
-    "obtained": "Se fabrica con Enquiridión de la Katana de 2 manos",
+    "obtained": "Se fabrica con Guía de Katanas 2M",
     "craftbk": 1563,
     "ing1": 1485,
     "ing2": 1484,
@@ -2653,7 +2653,7 @@
   {
     "id": 241,
     "name": "Fulgora",
-    "obtained": "Se fabrica con Enquiridión de la Katana de 2 manos",
+    "obtained": "Se fabrica con Guía de Katanas 2M",
     "craftbk": 1563,
     "ing1": 1485,
     "ing2": 1484,
@@ -2664,7 +2664,7 @@
   {
     "id": 242,
     "name": "Hoja Sónica",
-    "obtained": "Se fabrica con Enquiridión de la Katana de 2 manos",
+    "obtained": "Se fabrica con Guía de Katanas 2M",
     "craftbk": 1563,
     "ing1": 1485,
     "ing2": 1484,
@@ -2840,7 +2840,7 @@
   {
     "id": 258,
     "name": "Amphisbaena",
-    "obtained": "Se fabrica con los Exóticos",
+    "obtained": "Se fabrica con Las Exóticas",
     "craftbk": 1564,
     "ing1": 1485,
     "ing2": 1531,
@@ -2851,7 +2851,7 @@
   {
     "id": 259,
     "name": "Caduceo",
-    "obtained": "Se fabrica con los Exóticos",
+    "obtained": "Se fabrica con Las Exóticas",
     "craftbk": 1564,
     "ing1": 1485,
     "ing2": 1541,
@@ -2862,7 +2862,7 @@
   {
     "id": 260,
     "name": "Ceniza Sepulcral",
-    "obtained": "Se fabrica con los Exóticos",
+    "obtained": "Se fabrica con Las Exóticas",
     "craftbk": 1564,
     "ing1": 1485,
     "ing2": 1536,
@@ -3060,7 +3060,7 @@
   {
     "id": 278,
     "name": "Avernalis",
-    "obtained": "Se fabrica con los Exóticos",
+    "obtained": "Se fabrica con Las Exóticas",
     "craftbk": 1564,
     "ing1": 1485,
     "ing2": 1507,
@@ -3071,7 +3071,7 @@
   {
     "id": 279,
     "name": "Cometa Sagrado",
-    "obtained": "Se fabrica con Enquiridión del Látigo",
+    "obtained": "Se fabrica con Guía de Látigos",
     "craftbk": 1566,
     "ing1": 1485,
     "ing2": 1507,
@@ -3082,7 +3082,7 @@
   {
     "id": 280,
     "name": "Grimalkin",
-    "obtained": "Se fabrica con Enquiridión del Látigo",
+    "obtained": "Se fabrica con Guía de Látigos",
     "craftbk": 1566,
     "ing1": 1485,
     "ing2": 1507,
@@ -3203,7 +3203,7 @@
   {
     "id": 291,
     "name": "Biblion Anatomie",
-    "obtained": "Se fabrica con los Exóticos",
+    "obtained": "Se fabrica con Las Exóticas",
     "craftbk": 1564,
     "ing1": 1508,
     "ing2": 1509,
@@ -3269,7 +3269,7 @@
   {
     "id": 297,
     "name": "Cavaquinho",
-    "obtained": "Se fabrica con los Exóticos",
+    "obtained": "Se fabrica con Las Exóticas",
     "craftbk": 1564,
     "ing1": 1485,
     "ing2": 1504,
@@ -3280,7 +3280,7 @@
   {
     "id": 298,
     "name": "Cuerno de Tritón",
-    "obtained": "Se fabrica con Enquiridión del Instrumento",
+    "obtained": "Se fabrica con Guía de Instrumentos",
     "craftbk": 1569,
     "ing1": 1485,
     "ing2": 1504,
@@ -3368,7 +3368,7 @@
   {
     "id": 306,
     "name": "Cerbatana Mora",
-    "obtained": "Se fabrica con Senderos de lo Salvaje",
+    "obtained": "Se fabrica con Caminos de lo Salvaje",
     "craftbk": 1572,
     "ing1": 303,
     "ing2": 1503,
@@ -3379,7 +3379,7 @@
   {
     "id": 307,
     "name": "Cerbatana Ninfa",
-    "obtained": "Se fabrica con Senderos de lo Salvaje",
+    "obtained": "Se fabrica con Caminos de lo Salvaje",
     "craftbk": 1572,
     "ing1": 303,
     "ing2": 1504,
@@ -3390,7 +3390,7 @@
   {
     "id": 308,
     "name": "Cerbatana Kirin",
-    "obtained": "Se fabrica con Senderos de lo Salvaje",
+    "obtained": "Se fabrica con Caminos de lo Salvaje",
     "craftbk": 1572,
     "ing1": 303,
     "ing2": 1504,
@@ -3401,7 +3401,7 @@
   {
     "id": 309,
     "name": "Cerbatana Djinn",
-    "obtained": "Se fabrica con Senderos de lo Salvaje",
+    "obtained": "Se fabrica con Caminos de lo Salvaje",
     "craftbk": 1572,
     "ing1": 303,
     "ing2": 1502,
@@ -3555,7 +3555,7 @@
   {
     "id": 323,
     "name": "Arco del Crisol",
-    "obtained": "Se fabrica con Enquiridión del Arco",
+    "obtained": "Se fabrica con Guía de Arcos",
     "craftbk": 1574,
     "ing1": 322,
     "ing2": 1485,
@@ -3610,7 +3610,7 @@
   {
     "id": 328,
     "name": "Arco de Cupido",
-    "obtained": "Se fabrica con Enquiridión del Arco",
+    "obtained": "Se fabrica con Guía de Arcos",
     "craftbk": 1574,
     "ing1": 1485,
     "ing2": 1537,
@@ -3621,7 +3621,7 @@
   {
     "id": 329,
     "name": "Gandiva",
-    "obtained": "Se fabrica con Enquiridión del Arco",
+    "obtained": "Se fabrica con Guía de Arcos",
     "craftbk": 1574,
     "ing1": 1485,
     "ing2": 1543,
@@ -3632,7 +3632,7 @@
   {
     "id": 330,
     "name": "Tormenta de Tundra",
-    "obtained": "Se fabrica con Enquiridión del Arco",
+    "obtained": "Se fabrica con Guía de Arcos",
     "craftbk": 1574,
     "ing1": 1485,
     "ing2": 1476,
@@ -3643,7 +3643,7 @@
   {
     "id": 331,
     "name": "Nagavanshi",
-    "obtained": "Se fabrica con Enquiridión del Arco",
+    "obtained": "Se fabrica con Guía de Arcos",
     "craftbk": 1574,
     "ing1": 1485,
     "ing2": 1544,
@@ -3654,7 +3654,7 @@
   {
     "id": 332,
     "name": "Arco de Garuda",
-    "obtained": "Se fabrica con Enquiridión del Arco",
+    "obtained": "Se fabrica con Guía de Arcos",
     "craftbk": 1574,
     "ing1": 1485,
     "ing2": 1542,
@@ -3874,7 +3874,7 @@
   {
     "id": 352,
     "name": "Lynskein",
-    "obtained": "Se fabrica con Enquiridión de la Ballesta",
+    "obtained": "Se fabrica con Guía de Ballestas",
     "craftbk": 1576,
     "ing1": 351,
     "ing2": 1485,
@@ -3929,7 +3929,7 @@
   {
     "id": 357,
     "name": "Arakaali",
-    "obtained": "Se fabrica con Enquiridión de la Ballesta",
+    "obtained": "Se fabrica con Guía de Ballestas",
     "craftbk": 1576,
     "ing1": 1485,
     "ing2": 1543,
@@ -3940,7 +3940,7 @@
   {
     "id": 358,
     "name": "Kalina Ann",
-    "obtained": "Se fabrica con Enquiridión de la Ballesta",
+    "obtained": "Se fabrica con Guía de Ballestas",
     "craftbk": 1576,
     "ing1": 1485,
     "ing2": 1543,
@@ -3962,7 +3962,7 @@
   {
     "id": 360,
     "name": "Zerda",
-    "obtained": "Se fabrica con Enquiridión de la Ballesta",
+    "obtained": "Se fabrica con Guía de Ballestas",
     "craftbk": 1576,
     "ing1": 1485,
     "ing2": 1543,
@@ -4083,7 +4083,7 @@
   {
     "id": 371,
     "name": "Belter",
-    "obtained": "Se fabrica con Enquiridión del Fusil",
+    "obtained": "Se fabrica con Guía de Fusiles",
     "craftbk": 1578,
     "ing1": 1485,
     "ing2": 1541,
@@ -4094,7 +4094,7 @@
   {
     "id": 372,
     "name": "Caliver",
-    "obtained": "Se fabrica con Enquiridión del Fusil",
+    "obtained": "Se fabrica con Guía de Fusiles",
     "craftbk": 1578,
     "ing1": 1485,
     "ing2": 1476,
@@ -4358,7 +4358,7 @@
   {
     "id": 396,
     "name": "Hyperion",
-    "obtained": "Se fabrica con Enquiridión del Fusil",
+    "obtained": "Se fabrica con Guía de Fusiles",
     "craftbk": 1578,
     "ing1": 1476,
     "ing2": 1476,
@@ -4512,7 +4512,7 @@
   {
     "id": 410,
     "name": "Aspis Espejo",
-    "obtained": "Se fabrica con Fabricación de Escudos",
+    "obtained": "Se fabrica con Escudería",
     "craftbk": 1584,
     "ing1": 1485,
     "ing2": 1492,
@@ -4523,7 +4523,7 @@
   {
     "id": 411,
     "name": "Puño de Poder",
-    "obtained": "Se fabrica con Fabricación de Escudos",
+    "obtained": "Se fabrica con Escudería",
     "craftbk": 1584,
     "ing1": 1485,
     "ing2": 1545,
@@ -4534,7 +4534,7 @@
   {
     "id": 412,
     "name": "Daga de Parada",
-    "obtained": "Se fabrica con Fabricación de Escudos",
+    "obtained": "Se fabrica con Escudería",
     "craftbk": 1584,
     "ing1": 1485,
     "ing2": 1534,
@@ -4567,7 +4567,7 @@
   {
     "id": 415,
     "name": "Llama y Vacío",
-    "obtained": "Se fabrica con Fabricación de Escudos",
+    "obtained": "Se fabrica con Escudería",
     "craftbk": 1584,
     "ing1": 1093,
     "ing2": 1088,
@@ -4578,7 +4578,7 @@
   {
     "id": 416,
     "name": "Tótem de maná",
-    "obtained": "Se fabrica con Senderos de lo Salvaje",
+    "obtained": "Se fabrica con Caminos de lo Salvaje",
     "craftbk": 1572,
     "ing1": 1502,
     "ing2": 1477,
@@ -4589,7 +4589,7 @@
   {
     "id": 417,
     "name": "Escudo Adamantino",
-    "obtained": "Se fabrica con Enquiridión del Escudo",
+    "obtained": "Se fabrica con Guía de Escudos",
     "craftbk": 1585,
     "ing1": 1545,
     "ing2": 1485,
@@ -4600,7 +4600,7 @@
   {
     "id": 418,
     "name": "Protección Suprema",
-    "obtained": "Se fabrica con Enquiridión del Escudo",
+    "obtained": "Se fabrica con Guía de Escudos",
     "craftbk": 1585,
     "ing1": 417,
     "ing2": 1482,
@@ -4611,7 +4611,7 @@
   {
     "id": 419,
     "name": "Torre Adamantina",
-    "obtained": "Se fabrica con Enquiridión del Escudo",
+    "obtained": "Se fabrica con Guía de Escudos",
     "craftbk": 1585,
     "ing1": 1545,
     "ing2": 1485,
@@ -4622,7 +4622,7 @@
   {
     "id": 420,
     "name": "Ariete Merkava",
-    "obtained": "Se fabrica con Enquiridión del Escudo",
+    "obtained": "Se fabrica con Guía de Escudos",
     "craftbk": 1585,
     "ing1": 419,
     "ing2": 1485,
@@ -4644,7 +4644,7 @@
   {
     "id": 422,
     "name": "Celada de Adamantina",
-    "obtained": "Se fabrica con Enquiridión del Casco",
+    "obtained": "Se fabrica con Guía de Cascos",
     "craftbk": 1586,
     "ing1": 1545,
     "ing2": 1485,
@@ -4787,7 +4787,7 @@
   {
     "id": 435,
     "name": "Banda de Explorador",
-    "obtained": "Se fabrica con Fabricación de Armaduras",
+    "obtained": "Se fabrica con Armería",
     "craftbk": 1583,
     "ing1": 1485,
     "ing2": 1525,
@@ -4798,7 +4798,7 @@
   {
     "id": 436,
     "name": "Guardián Ciego",
-    "obtained": "Se fabrica con Enquiridión del Casco",
+    "obtained": "Se fabrica con Guía de Cascos",
     "craftbk": 1586,
     "ing1": 1482,
     "ing2": 1526,
@@ -4809,7 +4809,7 @@
   {
     "id": 437,
     "name": "Corona Sagrada",
-    "obtained": "Se fabrica con Enquiridión del Casco",
+    "obtained": "Se fabrica con Guía de Cascos",
     "craftbk": 1586,
     "ing1": 1487,
     "ing2": 1543,
@@ -5007,7 +5007,7 @@
   {
     "id": 455,
     "name": "Chaleco Explorador",
-    "obtained": "Se fabrica con Fabricación de Armaduras",
+    "obtained": "Se fabrica con Armería",
     "craftbk": 1583,
     "ing1": 1485,
     "ing2": 1507,
@@ -5018,7 +5018,7 @@
   {
     "id": 456,
     "name": "Placa Dínamo",
-    "obtained": "Se fabrica con Fabricación de Armaduras",
+    "obtained": "Se fabrica con Armería",
     "craftbk": 1583,
     "ing1": 454,
     "ing2": 1485,
@@ -5029,7 +5029,7 @@
   {
     "id": 457,
     "name": "Chaleco Saqueador",
-    "obtained": "Se fabrica con Fabricación de Armaduras",
+    "obtained": "Se fabrica con Armería",
     "craftbk": 1583,
     "ing1": 453,
     "ing2": 1485,
@@ -5040,7 +5040,7 @@
   {
     "id": 458,
     "name": "Capa Fantasmal",
-    "obtained": "Se fabrica con Fabricación de Armaduras",
+    "obtained": "Se fabrica con Armería",
     "craftbk": 1583,
     "ing1": 452,
     "ing2": 1527,
@@ -5073,7 +5073,7 @@
   {
     "id": 461,
     "name": "Túnicas de Viento",
-    "obtained": "Se fabrica con Enquiridión de la Armadura de torso",
+    "obtained": "Se fabrica con Guía de Torsos",
     "craftbk": 1587,
     "ing1": 1529,
     "ing2": 1524,
@@ -5084,7 +5084,7 @@
   {
     "id": 462,
     "name": "Túnicas de Arena",
-    "obtained": "Se fabrica con Enquiridión de la Armadura de torso",
+    "obtained": "Se fabrica con Guía de Torsos",
     "craftbk": 1587,
     "ing1": 1529,
     "ing2": 1524,
@@ -5095,7 +5095,7 @@
   {
     "id": 463,
     "name": "Túnicas de Tormentas",
-    "obtained": "Se fabrica con Enquiridión de la Armadura de torso",
+    "obtained": "Se fabrica con Guía de Torsos",
     "craftbk": 1587,
     "ing1": 1529,
     "ing2": 1524,
@@ -5106,7 +5106,7 @@
   {
     "id": 464,
     "name": "Túnicas del Estuario",
-    "obtained": "Se fabrica con Enquiridión de la Armadura de torso",
+    "obtained": "Se fabrica con Guía de Torsos",
     "craftbk": 1587,
     "ing1": 1529,
     "ing2": 1524,
@@ -5117,7 +5117,7 @@
   {
     "id": 465,
     "name": "Túnicas Infernales",
-    "obtained": "Se fabrica con Enquiridión de la Armadura de torso",
+    "obtained": "Se fabrica con Guía de Torsos",
     "craftbk": 1587,
     "ing1": 1529,
     "ing2": 1524,
@@ -5128,7 +5128,7 @@
   {
     "id": 466,
     "name": "Túnicas de Ventisca",
-    "obtained": "Se fabrica con Enquiridión de la Armadura de torso",
+    "obtained": "Se fabrica con Guía de Torsos",
     "craftbk": 1587,
     "ing1": 1529,
     "ing2": 1524,
@@ -5139,7 +5139,7 @@
   {
     "id": 467,
     "name": "Túnicas Radiantes",
-    "obtained": "Se fabrica con Enquiridión de la Armadura de torso",
+    "obtained": "Se fabrica con Guía de Torsos",
     "craftbk": 1587,
     "ing1": 1529,
     "ing2": 1524,
@@ -5150,7 +5150,7 @@
   {
     "id": 468,
     "name": "Túnicas Fuliginosas",
-    "obtained": "Se fabrica con Enquiridión de la Armadura de torso",
+    "obtained": "Se fabrica con Guía de Torsos",
     "craftbk": 1587,
     "ing1": 1529,
     "ing2": 1524,
@@ -5161,7 +5161,7 @@
   {
     "id": 469,
     "name": "Chaleco Adamantino",
-    "obtained": "Se fabrica con Enquiridión de la Armadura de torso",
+    "obtained": "Se fabrica con Guía de Torsos",
     "craftbk": 1587,
     "ing1": 1545,
     "ing2": 1485,
@@ -5172,7 +5172,7 @@
   {
     "id": 470,
     "name": "Loriga del Tirano",
-    "obtained": "Se fabrica con Enquiridión de la Armadura de torso",
+    "obtained": "Se fabrica con Guía de Torsos",
     "craftbk": 1587,
     "ing1": 469,
     "ing2": 1485,
@@ -5183,7 +5183,7 @@
   {
     "id": 471,
     "name": "Armadura Adamantino",
-    "obtained": "Se fabrica con Enquiridión de la Armadura de torso",
+    "obtained": "Se fabrica con Guía de Torsos",
     "craftbk": 1587,
     "ing1": 1545,
     "ing2": 1485,
@@ -5194,7 +5194,7 @@
   {
     "id": 472,
     "name": "Arnés de Maquinaria",
-    "obtained": "Se fabrica con Enquiridión de la Armadura de torso",
+    "obtained": "Se fabrica con Guía de Torsos",
     "craftbk": 1587,
     "ing1": 471,
     "ing2": 1485,
@@ -5205,7 +5205,7 @@
   {
     "id": 473,
     "name": "Botas Adamantinas",
-    "obtained": "Se fabrica con Enquiridión de las Grebas",
+    "obtained": "Se fabrica con Guía de Grebas",
     "craftbk": 1589,
     "ing1": 1545,
     "ing2": 1485,
@@ -5216,7 +5216,7 @@
   {
     "id": 474,
     "name": "Yelmo Adamantino",
-    "obtained": "Se fabrica con Enquiridión del Casco",
+    "obtained": "Se fabrica con Guía de Cascos",
     "craftbk": 1586,
     "ing1": 1545,
     "ing2": 1485,
@@ -5227,7 +5227,7 @@
   {
     "id": 475,
     "name": "Grebas Adamantinas",
-    "obtained": "Se fabrica con Enquiridión de las Grebas",
+    "obtained": "Se fabrica con Guía de Grebas",
     "craftbk": 1589,
     "ing1": 1545,
     "ing2": 1485,
@@ -5271,7 +5271,7 @@
   {
     "id": 479,
     "name": "Corona del Cuervo",
-    "obtained": "Se fabrica con Enquiridión del Casco",
+    "obtained": "Se fabrica con Guía de Cascos",
     "craftbk": 1586,
     "ing1": 1484,
     "ing2": 1544,
@@ -5293,7 +5293,7 @@
   {
     "id": 481,
     "name": "Capa Espejismo",
-    "obtained": "Se fabrica con Enquiridión de la Armadura de torso",
+    "obtained": "Se fabrica con Guía de Torsos",
     "craftbk": 1587,
     "ing1": 468,
     "ing2": 1529,
@@ -5491,7 +5491,7 @@
   {
     "id": 499,
     "name": "Guantes de Explorador",
-    "obtained": "Se fabrica con Fabricación de Armaduras",
+    "obtained": "Se fabrica con Armería",
     "craftbk": 1583,
     "ing1": 1485,
     "ing2": 1525,
@@ -5502,7 +5502,7 @@
   {
     "id": 500,
     "name": "Gancho de Antebrazo",
-    "obtained": "Se fabrica con Enquiridión de los Brazales",
+    "obtained": "Se fabrica con Guía de Brazales",
     "craftbk": 1588,
     "ing1": 1485,
     "ing2": 1527,
@@ -5513,7 +5513,7 @@
   {
     "id": 501,
     "name": "Encantaserpientes",
-    "obtained": "Se fabrica con Enquiridión de los Brazales",
+    "obtained": "Se fabrica con Guía de Brazales",
     "craftbk": 1588,
     "ing1": 1485,
     "ing2": 1507,
@@ -5524,7 +5524,7 @@
   {
     "id": 502,
     "name": "Mitones de Arkhiatros",
-    "obtained": "Se fabrica con Fabricación de Armaduras",
+    "obtained": "Se fabrica con Armería",
     "craftbk": 1583,
     "ing1": 1528,
     "ing2": 1491,
@@ -5535,7 +5535,7 @@
   {
     "id": 503,
     "name": "Mitones del Sabio",
-    "obtained": "Se fabrica con Fabricación de Armaduras",
+    "obtained": "Se fabrica con Armería",
     "craftbk": 1583,
     "ing1": 1528,
     "ing2": 1492,
@@ -5711,7 +5711,7 @@
   {
     "id": 519,
     "name": "Calzas de Explorador",
-    "obtained": "Se fabrica con Fabricación de Armaduras",
+    "obtained": "Se fabrica con Armería",
     "craftbk": 1583,
     "ing1": 1485,
     "ing2": 1525,
@@ -5722,7 +5722,7 @@
   {
     "id": 520,
     "name": "Hakama Blindado",
-    "obtained": "Se fabrica con Fabricación de Armaduras",
+    "obtained": "Se fabrica con Armería",
     "craftbk": 1583,
     "ing1": 1485,
     "ing2": 1526,
@@ -5744,7 +5744,7 @@
   {
     "id": 522,
     "name": "Pantalones Arkhiatros",
-    "obtained": "Se fabrica con Fabricación de Armaduras",
+    "obtained": "Se fabrica con Armería",
     "craftbk": 1583,
     "ing1": 1507,
     "ing2": 1528,
@@ -5755,7 +5755,7 @@
   {
     "id": 523,
     "name": "Pantalones de Mago",
-    "obtained": "Se fabrica con Fabricación de Armaduras",
+    "obtained": "Se fabrica con Armería",
     "craftbk": 1583,
     "ing1": 1507,
     "ing2": 1528,
@@ -5766,7 +5766,7 @@
   {
     "id": 524,
     "name": "Zapatos de nube",
-    "obtained": "Se fabrica con Enquiridión de las Grebas",
+    "obtained": "Se fabrica con Guía de Grebas",
     "craftbk": 1589,
     "ing1": 1487,
     "ing2": 1507,
@@ -5799,7 +5799,7 @@
   {
     "id": 527,
     "name": "Botas Eléctricas",
-    "obtained": "Se fabrica con Enquiridión de las Grebas | Se obtiene al derrotar a hoplita reptiliano en el capítulo 3 batalla de la ruta legal n.º 12 - Monte Weobry, Juggernaut orco en el capítulo 3 batalla de la ruta neutral n.º 5 - Monte Hedon, Juggernaut orco en el capítulo 3 batalla de la ruta caótica n.º 12 - Monte Weobry",
+    "obtained": "Se fabrica con Guía de Grebas | Se obtiene al derrotar a hoplita reptiliano en el capítulo 3 batalla de la ruta legal n.º 12 - Monte Weobry, Juggernaut orco en el capítulo 3 batalla de la ruta neutral n.º 5 - Monte Hedon, Juggernaut orco en el capítulo 3 batalla de la ruta caótica n.º 12 - Monte Weobry",
     "craftbk": 1589,
     "ing1": 1486,
     "ing2": 1507,
@@ -5810,7 +5810,7 @@
   {
     "id": 528,
     "name": "Botas Engrasadas",
-    "obtained": "Se fabrica con Enquiridión de las Grebas | Se obtiene al derrotar a masculino caballero tétrico en el capítulo 2 batalla de la ruta caótica n.º 2 - Acueducto de Rhea Boum, masculino caballero tétrico en el capítulo 2 batalla de la ruta legal n.º 2 - Páramos de Xeod",
+    "obtained": "Se fabrica con Guía de Grebas | Se obtiene al derrotar a masculino caballero tétrico en el capítulo 2 batalla de la ruta caótica n.º 2 - Acueducto de Rhea Boum, masculino caballero tétrico en el capítulo 2 batalla de la ruta legal n.º 2 - Páramos de Xeod",
     "craftbk": 1589,
     "ing1": 1481,
     "ing2": 1507,
@@ -5920,7 +5920,7 @@
   {
     "id": 538,
     "name": "Pendiente de Mantis",
-    "obtained": "Se fabrica con Senderos de lo Salvaje",
+    "obtained": "Se fabrica con Caminos de lo Salvaje",
     "craftbk": 1572,
     "ing1": 537,
     "ing2": 539,
@@ -6052,7 +6052,7 @@
   {
     "id": 550,
     "name": "Aurora Boreal",
-    "obtained": "Se fabrica con Enquiridión del Instrumento",
+    "obtained": "Se fabrica con Guía de Instrumentos",
     "craftbk": 1569,
     "ing1": 1485,
     "ing2": 1544,
@@ -6151,7 +6151,7 @@
   {
     "id": 559,
     "name": "Pendiente de Lobo",
-    "obtained": "Se fabrica con Enquiridión de Joyería",
+    "obtained": "Se fabrica con Guía de Joyería",
     "craftbk": 1592,
     "ing1": 537,
     "ing2": 539,
@@ -6162,7 +6162,7 @@
   {
     "id": 560,
     "name": "Pendiente de Gato",
-    "obtained": "Se fabrica con Enquiridión de Joyería",
+    "obtained": "Se fabrica con Guía de Joyería",
     "craftbk": 1592,
     "ing1": 537,
     "ing2": 539,
@@ -6173,7 +6173,7 @@
   {
     "id": 561,
     "name": "Pendiente de Búho",
-    "obtained": "Se fabrica con Enquiridión de Joyería",
+    "obtained": "Se fabrica con Guía de Joyería",
     "craftbk": 1592,
     "ing1": 537,
     "ing2": 539,
@@ -6338,7 +6338,7 @@
   {
     "id": 576,
     "name": "Gargantilla Vendaval",
-    "obtained": "Se fabrica con Enquiridión de Joyería",
+    "obtained": "Se fabrica con Guía de Joyería",
     "craftbk": 1592,
     "ing1": 1486,
     "ing2": 1487,
@@ -6349,7 +6349,7 @@
   {
     "id": 577,
     "name": "Gargantilla Polvo",
-    "obtained": "Se fabrica con Enquiridión de Joyería",
+    "obtained": "Se fabrica con Guía de Joyería",
     "craftbk": 1592,
     "ing1": 1486,
     "ing2": 1487,
@@ -6360,7 +6360,7 @@
   {
     "id": 578,
     "name": "Gargantilla Tormenta",
-    "obtained": "Se fabrica con Enquiridión de Joyería",
+    "obtained": "Se fabrica con Guía de Joyería",
     "craftbk": 1592,
     "ing1": 1486,
     "ing2": 1487,
@@ -6371,7 +6371,7 @@
   {
     "id": 579,
     "name": "Gargantilla Catarata",
-    "obtained": "Se fabrica con Enquiridión de Joyería",
+    "obtained": "Se fabrica con Guía de Joyería",
     "craftbk": 1592,
     "ing1": 1486,
     "ing2": 1487,
@@ -6382,7 +6382,7 @@
   {
     "id": 580,
     "name": "Gargantilla Fuego",
-    "obtained": "Se fabrica con Enquiridión de Joyería",
+    "obtained": "Se fabrica con Guía de Joyería",
     "craftbk": 1592,
     "ing1": 1486,
     "ing2": 1487,
@@ -6393,7 +6393,7 @@
   {
     "id": 581,
     "name": "Gargantilla Glacial",
-    "obtained": "Se fabrica con Enquiridión de Joyería",
+    "obtained": "Se fabrica con Guía de Joyería",
     "craftbk": 1592,
     "ing1": 1486,
     "ing2": 1487,
@@ -6404,7 +6404,7 @@
   {
     "id": 582,
     "name": "Gargantilla Sacra",
-    "obtained": "Se fabrica con Enquiridión de Joyería",
+    "obtained": "Se fabrica con Guía de Joyería",
     "craftbk": 1592,
     "ing1": 1486,
     "ing2": 1487,
@@ -6415,7 +6415,7 @@
   {
     "id": 583,
     "name": "Gargantilla Maldita",
-    "obtained": "Se fabrica con Enquiridión de Joyería",
+    "obtained": "Se fabrica con Guía de Joyería",
     "craftbk": 1592,
     "ing1": 1486,
     "ing2": 1487,
@@ -6701,7 +6701,7 @@
   {
     "id": 609,
     "name": "Anillo del Vacío",
-    "obtained": "Se fabrica con Enquiridión de Joyería",
+    "obtained": "Se fabrica con Guía de Joyería",
     "craftbk": 1592,
     "ing1": 537,
     "ing2": 539,
@@ -7317,7 +7317,7 @@
   {
     "id": 1004,
     "name": "Semilla Curativa",
-    "obtained": "Se puede comprar en cualquier tienda tras visitar Phidoch en el capítulo 1 | Se fabrica con Herboristería",
+    "obtained": "Se puede comprar en cualquier tienda tras visitar Phidoch en el capítulo 1 | Se fabrica con Herbolaria",
     "craftbk": 1596,
     "ing1": 1511,
     "ing2": 1000,
@@ -7361,7 +7361,7 @@
   {
     "id": 1008,
     "name": "Ungüento Curativo",
-    "obtained": "Se puede comprar en cualquier tienda desde el inicio del capítulo 4 | Se fabrica con Herboristería",
+    "obtained": "Se puede comprar en cualquier tienda desde el inicio del capítulo 4 | Se fabrica con Herbolaria",
     "craftbk": 1596,
     "ing1": 1518,
     "ing2": 1004,
@@ -7416,7 +7416,7 @@
   {
     "id": 1013,
     "name": "Ginseng",
-    "obtained": "Se puede comprar en cualquier tienda tras derrotar a Rhime en el capítulo 2 | Se fabrica con Herboristería",
+    "obtained": "Se puede comprar en cualquier tienda tras derrotar a Rhime en el capítulo 2 | Se fabrica con Herbolaria",
     "craftbk": 1596,
     "ing1": 1518,
     "ing2": 1004,
@@ -7449,7 +7449,7 @@
   {
     "id": 1016,
     "name": "Panacea",
-    "obtained": "Se puede comprar en cualquier tienda desde el inicio del capítulo 4 | Se fabrica con Herboristería",
+    "obtained": "Se puede comprar en cualquier tienda desde el inicio del capítulo 4 | Se fabrica con Herbolaria",
     "craftbk": 1596,
     "ing1": 1518,
     "ing2": 1511,
@@ -7460,7 +7460,7 @@
   {
     "id": 1017,
     "name": "Agua Bendita",
-    "obtained": "Se puede comprar en cualquier tienda tras visitar Phidoch en el capítulo 1 | Se fabrica con Herboristería",
+    "obtained": "Se puede comprar en cualquier tienda tras visitar Phidoch en el capítulo 1 | Se fabrica con Herbolaria",
     "craftbk": 1596,
     "ing1": 1518,
     "ing2": 1511,
@@ -7526,7 +7526,7 @@
   {
     "id": 1023,
     "name": "Marcha de la Muerte",
-    "obtained": "Se fabrica con Senderos de lo Salvaje",
+    "obtained": "Se fabrica con Caminos de lo Salvaje",
     "craftbk": 1572,
     "ing1": 1041,
     "ing2": 1516,
@@ -7581,7 +7581,7 @@
   {
     "id": 1028,
     "name": "Infusión Estelar",
-    "obtained": "Se puede comprar en cualquier tienda desde el inicio del capítulo 1 | Se fabrica con Herboristería",
+    "obtained": "Se puede comprar en cualquier tienda desde el inicio del capítulo 1 | Se fabrica con Herbolaria",
     "craftbk": 1596,
     "ing1": 1511,
     "ing2": 1513,
@@ -7592,7 +7592,7 @@
   {
     "id": 1029,
     "name": "Sales de Amoníaco",
-    "obtained": "Se puede comprar en cualquier tienda desde el inicio del capítulo 1 | Se fabrica con Herboristería",
+    "obtained": "Se puede comprar en cualquier tienda desde el inicio del capítulo 1 | Se fabrica con Herbolaria",
     "craftbk": 1596,
     "ing1": 1511,
     "ing2": 1517,
@@ -7603,7 +7603,7 @@
   {
     "id": 1030,
     "name": "Brebaje de Zolia",
-    "obtained": "Se puede comprar en cualquier tienda desde el inicio del capítulo 1 | Se fabrica con Herboristería",
+    "obtained": "Se puede comprar en cualquier tienda desde el inicio del capítulo 1 | Se fabrica con Herbolaria",
     "craftbk": 1596,
     "ing1": 1511,
     "ing2": 1513,
@@ -7614,7 +7614,7 @@
   {
     "id": 1031,
     "name": "Esencia de Zolia",
-    "obtained": "Se puede comprar en cualquier tienda tras visitar Phidoch en el capítulo 1 | Se fabrica con Herboristería",
+    "obtained": "Se puede comprar en cualquier tienda tras visitar Phidoch en el capítulo 1 | Se fabrica con Herbolaria",
     "craftbk": 1596,
     "ing1": 1518,
     "ing2": 1513,
@@ -7625,7 +7625,7 @@
   {
     "id": 1032,
     "name": "Vino de Zena",
-    "obtained": "Se puede comprar en cualquier tienda desde el inicio del capítulo 1 | Se fabrica con Herboristería",
+    "obtained": "Se puede comprar en cualquier tienda desde el inicio del capítulo 1 | Se fabrica con Herbolaria",
     "craftbk": 1596,
     "ing1": 1511,
     "ing2": 1517,
@@ -7636,7 +7636,7 @@
   {
     "id": 1033,
     "name": "Néctar de Illumina",
-    "obtained": "Se puede comprar en cualquier tienda desde el inicio del capítulo 1 | Se fabrica con Herboristería",
+    "obtained": "Se puede comprar en cualquier tienda desde el inicio del capítulo 1 | Se fabrica con Herbolaria",
     "craftbk": 1596,
     "ing1": 1511,
     "ing2": 1517,
@@ -7647,7 +7647,7 @@
   {
     "id": 1034,
     "name": "Polvo de Gerun",
-    "obtained": "Se puede comprar en cualquier tienda desde el inicio del capítulo 1 | Se fabrica con Herboristería",
+    "obtained": "Se puede comprar en cualquier tienda desde el inicio del capítulo 1 | Se fabrica con Herbolaria",
     "craftbk": 1596,
     "ing1": 1511,
     "ing2": 1513,
@@ -7658,7 +7658,7 @@
   {
     "id": 1035,
     "name": "Píldora de Feyrn",
-    "obtained": "Se puede comprar en cualquier tienda desde el inicio del capítulo 1 | Se fabrica con Herboristería",
+    "obtained": "Se puede comprar en cualquier tienda desde el inicio del capítulo 1 | Se fabrica con Herbolaria",
     "craftbk": 1596,
     "ing1": 1511,
     "ing2": 1513,
@@ -7669,7 +7669,7 @@
   {
     "id": 1036,
     "name": "Antídoto de Maca",
-    "obtained": "Se puede comprar en cualquier tienda desde el inicio del capítulo 1 | Se fabrica con Herboristería",
+    "obtained": "Se puede comprar en cualquier tienda desde el inicio del capítulo 1 | Se fabrica con Herbolaria",
     "craftbk": 1596,
     "ing1": 1511,
     "ing2": 1515,
@@ -7691,7 +7691,7 @@
   {
     "id": 1038,
     "name": "Cataplasma de Jaarn",
-    "obtained": "Se puede comprar en cualquier tienda desde el inicio del capítulo 1 | Se fabrica con Herboristería",
+    "obtained": "Se puede comprar en cualquier tienda desde el inicio del capítulo 1 | Se fabrica con Herbolaria",
     "craftbk": 1596,
     "ing1": 1511,
     "ing2": 1513,
@@ -7702,7 +7702,7 @@
   {
     "id": 1039,
     "name": "Ambrosía de Ishtar",
-    "obtained": "Se puede comprar en cualquier tienda tras visitar Phidoch en el capítulo 1 | Se fabrica con Herboristería",
+    "obtained": "Se puede comprar en cualquier tienda tras visitar Phidoch en el capítulo 1 | Se fabrica con Herbolaria",
     "craftbk": 1596,
     "ing1": 1518,
     "ing2": 1513,
@@ -7713,7 +7713,7 @@
   {
     "id": 1040,
     "name": "Grog de Ashmedai",
-    "obtained": "Se puede comprar en cualquier tienda tras visitar Phidoch en el capítulo 1 | Se fabrica con Herboristería",
+    "obtained": "Se puede comprar en cualquier tienda tras visitar Phidoch en el capítulo 1 | Se fabrica con Herbolaria",
     "craftbk": 1596,
     "ing1": 1518,
     "ing2": 1517,
@@ -7735,7 +7735,7 @@
   {
     "id": 1042,
     "name": "Gema de Salvación",
-    "obtained": "Se fabrica con Herboristería",
+    "obtained": "Se fabrica con Herbolaria",
     "craftbk": 1596,
     "ing1": 1041,
     "ing2": 1041,
@@ -8637,7 +8637,7 @@
   {
     "id": 1124,
     "name": "Marca del Mercenario",
-    "obtained": "Se fabrica con Enquiridión del Fusil",
+    "obtained": "Se fabrica con Guía de Fusiles",
     "craftbk": 1578,
     "ing1": 1508,
     "ing2": 1510,
@@ -12025,7 +12025,7 @@
   {
     "id": 1432,
     "name": "Marca de Hoplita",
-    "obtained": "Se fabrica con Senderos de lo Salvaje",
+    "obtained": "Se fabrica con Caminos de lo Salvaje",
     "craftbk": 1572,
     "ing1": 1508,
     "ing2": 1523,
@@ -12036,7 +12036,7 @@
   {
     "id": 1433,
     "name": "Marca del Destructor",
-    "obtained": "Se fabrica con Senderos de lo Salvaje",
+    "obtained": "Se fabrica con Caminos de lo Salvaje",
     "craftbk": 1572,
     "ing1": 1508,
     "ing2": 1523,
@@ -12047,7 +12047,7 @@
   {
     "id": 1434,
     "name": "Marca del Jefe",
-    "obtained": "Se fabrica con Senderos de lo Salvaje",
+    "obtained": "Se fabrica con Caminos de lo Salvaje",
     "craftbk": 1572,
     "ing1": 1508,
     "ing2": 1523,
@@ -12058,7 +12058,7 @@
   {
     "id": 1435,
     "name": "Marca de Familiar",
-    "obtained": "Se fabrica con Senderos de lo Salvaje",
+    "obtained": "Se fabrica con Caminos de lo Salvaje",
     "craftbk": 1572,
     "ing1": 1508,
     "ing2": 1523,
@@ -12179,7 +12179,7 @@
   {
     "id": 1446,
     "name": "Marca de Diablillo",
-    "obtained": "Se fabrica con Senderos de lo Salvaje",
+    "obtained": "Se fabrica con Caminos de lo Salvaje",
     "craftbk": 1572,
     "ing1": 1508,
     "ing2": 1523,
@@ -12190,7 +12190,7 @@
   {
     "id": 1447,
     "name": "Marca de Homúnculo",
-    "obtained": "Se fabrica con Senderos de lo Salvaje",
+    "obtained": "Se fabrica con Caminos de lo Salvaje",
     "craftbk": 1572,
     "ing1": 1508,
     "ing2": 1523,
@@ -12839,7 +12839,7 @@
   {
     "id": 1506,
     "name": "Tanino",
-    "obtained": "Se fabrica con Herboristería",
+    "obtained": "Se fabrica con Herbolaria",
     "craftbk": 1596,
     "ing1": 1511,
     "ing2": 1513,
@@ -12927,7 +12927,7 @@
   {
     "id": 1514,
     "name": "Extracto de hierbas",
-    "obtained": "Se fabrica con Herboristería",
+    "obtained": "Se fabrica con Herbolaria",
     "craftbk": 1596,
     "ing1": 1518,
     "ing2": 1513,
@@ -12949,7 +12949,7 @@
   {
     "id": 1516,
     "name": "Extracto de belladona",
-    "obtained": "Se fabrica con Herboristería",
+    "obtained": "Se fabrica con Herbolaria",
     "craftbk": 1596,
     "ing1": 1518,
     "ing2": 1515,
