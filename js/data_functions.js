@@ -108,7 +108,7 @@ function getEffectText (ability, effectSet) {
                 `" data-position="bottom" data-size="large">` +
                 damageScaling[ability[scaling]].name +
                 `</span>`;
-            if ( ability.typ >= 22 && ability.typ <= 43 && ability[scaling] <= 17 ) effectText += ' +W.Skill';
+            if ( ability.typ >= 22 && ability.typ <= 43 && ability[scaling] <= 17 ) effectText += ' + habilidad de arma';
         } else {
             effectText += 'Daño ';
         }
@@ -154,7 +154,7 @@ function getEffectText (ability, effectSet) {
                 `" data-position="bottom" data-size="large">` +
                 damageScaling[ability[scaling]].name +
                 `</span>`;
-            if ( ability.typ >= 22 && ability.typ <= 43 && ability.scaling <= 17 ) effectText += ' +W.Skill';
+            if ( ability.typ >= 22 && ability.typ <= 43 && ability.scaling <= 17 ) effectText += ' + habilidad de arma';
         } else {
             effectText += 'Daño';
         }
@@ -185,7 +185,7 @@ function getEffectText (ability, effectSet) {
                 `" data-position="bottom" data-size="large">` +
                 damageScaling[ability[scaling]].name +
                 `</span>`;
-            if ( ability.typ >= 22 && ability.typ <= 43 && ability.scaling <= 17 ) effectText += ' +W.Skill';
+            if ( ability.typ >= 22 && ability.typ <= 43 && ability.scaling <= 17 ) effectText += ' + habilidad de arma';
         } else {
             effectText += 'Daño';
         }
