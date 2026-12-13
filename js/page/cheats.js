@@ -70,7 +70,6 @@ document.addEventListener('DOMContentLoaded', function() {
     const templateOptionExactTranslations = {
         'Class-Dependent': 'Según la clase',
         'Faction-Dependent': 'Según la facción',
-        'Faction-Dependent': 'Según la facción',
         'Woman': 'Mujer',
         'Old Woman': 'Anciana',
         "Vyce's Father": 'Padre de Vyce',
