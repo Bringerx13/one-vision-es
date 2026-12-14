@@ -116,7 +116,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     obt = obt.replace('Dropped by ','');
                     obt = obt.replace('Stolen from ','');
 
-                    let locations = obt.split(', ');
+                    let locations = obt.split(/, | \| /);
                     locations.forEach( (loc) => {
                         let location = {};
                         let separator = loc.indexOf(' in ');
