@@ -110,7 +110,10 @@ document.addEventListener('DOMContentLoaded', function() {
                     }
                 }
                 let movement = document.createElement('td');
-                    movement.textContent = movementType[item.mvtype];
+                    const movementLabel = movementType[item.mvtype] || '—';
+                    movement.textContent = Number(item.mvtype) === 4 ? 'Tele.' : movementLabel;
+                    movement.title = movementLabel;
+                    movement.setAttribute('aria-label', movementLabel);
                 let rt = document.createElement('td');
                     rt.textContent = item.rt;
 
