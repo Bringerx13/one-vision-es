@@ -4778,7 +4778,7 @@ document.addEventListener('DOMContentLoaded', function() {
         },
         {
             'id': 10,
-            'name': 'Dragón'
+            'name': 'Dragoon'
         },
         {
             'id': 11,
@@ -4818,7 +4818,7 @@ document.addEventListener('DOMContentLoaded', function() {
         },
         {
             'id': 20,
-            'name': 'Juggernaut/Titania'
+            'name': 'Coloso/Titania'
         },
         {
             'id': 21,
@@ -4946,7 +4946,7 @@ document.addEventListener('DOMContentLoaded', function() {
         },
         {
             'id': 70,
-            'name': 'Comandante Caballero (Ozma)'
+            'name': 'Cab. Comandante (Ozma)'
         },
         {
             'id': 39,
@@ -4974,7 +4974,7 @@ document.addEventListener('DOMContentLoaded', function() {
         },
         {
             'id': 69,
-            'name': 'Cazador de Cabezas'
+            'name': 'Cazacabezas'
         },
         {
             'id': 75,
