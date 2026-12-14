@@ -467,7 +467,7 @@ document.addEventListener('DOMContentLoaded', function() {
         });
 
         if ( infoUsablesWeapon.length || infoUsablesArmor.length || infoUsablesItem.length || infoUsablesSet.length
-                || (![17,18,19].includes(item.typ) && (item.typ < 22 && item.typ > 43) && infoUsablesSkill.length ) ) {
+                || (![17,18,19].includes(item.typ) && (item.typ < 22 || item.typ > 43) && infoUsablesSkill.length ) ) {
             infoGear.classList.add('hidden');
             infoItem.classList.add('hidden');
             infoSkill.classList.add('hidden');
@@ -503,8 +503,8 @@ document.addEventListener('DOMContentLoaded', function() {
                 });
                 infoItem.classList.remove('hidden');
             }
-            if ( ![17,18,19].includes(item.typ) && (item.typ < 22 && item.typ > 43) && infoUsablesSkill.length ) {
-                infoSkill.innerHTML = '<b>Skills</b>';
+            if ( ![17,18,19].includes(item.typ) && (item.typ < 22 || item.typ > 43) && infoUsablesSkill.length ) {
+                infoSkill.innerHTML = '<b>Habilidades</b>';
                 infoUsablesSkill.forEach((skl) => {
                     let skill = document.createElement('li');
                     skill.innerText = skl.name;
