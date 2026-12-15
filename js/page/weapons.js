@@ -215,7 +215,7 @@ document.addEventListener('DOMContentLoaded', function() {
         if ( item.onhit ) {
             infoOnhit.innerHTML = '';
             if (item.onhitch !== 100)
-                infoOnhit.innerHTML += item.onhitch + '% to ';
+                infoOnhit.innerHTML += item.onhitch + '% de probabilidad de ';
             if (item.onhit === 1 && item.onhitform === 0) {
                 infoOnhit.innerHTML += 'Doble golpe';
             } else {
