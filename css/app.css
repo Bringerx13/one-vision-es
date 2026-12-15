@@ -2277,23 +2277,23 @@ ol li:before {
 }
 .page-classes .ov-item-list table th:nth-child(3),
 .page-classes .ov-item-list table td:nth-child(3) {
-  width: 35px;
+  width: 38px;
 }
 .page-classes .ov-item-list table th:nth-child(4),
 .page-classes .ov-item-list table td:nth-child(4) {
-  width: 35px;
+  width: 38px;
 }
 .page-classes .ov-item-list table th:nth-child(5),
 .page-classes .ov-item-list table td:nth-child(5) {
-  width: 20px;
+  width: 28px;
 }
 .page-classes .ov-item-list table th:nth-child(6),
 .page-classes .ov-item-list table td:nth-child(6) {
-  width: 40px;
+  width: 48px;
 }
 .page-classes .ov-item-list table th:nth-child(7),
 .page-classes .ov-item-list table td:nth-child(7) {
-  width: 45px;
+  width: 48px;
 }
 .page-classes .ov-item-list table td:nth-child(7) {
   font-size: 0.7rem;
