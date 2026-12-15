@@ -959,6 +959,16 @@ ol {
       max-width: 280px;
     }
 
+    &.align-left {
+      left: 0;
+      transform: translate(0, 0);
+    }
+
+    &.align-right {
+      left: 100%;
+      transform: translate(-100%, 0);
+    }
+
     &.bottom {
       top: calc(100% + 5px);
       bottom: auto;
@@ -968,7 +978,7 @@ ol {
       content: '';
       position: absolute;
       background-color: @color-orange;
-      left: calc(50% - 1.5px);
+      left: var(--tooltip-arrow-left, calc(50% - 1.5px));
       top: calc(100% + 1px);
       width: 3px;
       height: 8px;
