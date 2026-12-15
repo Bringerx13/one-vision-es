@@ -3,6 +3,40 @@ const tooltips = {
 
 };
 
+function positionTooltip(element, tooltip) {
+    const sidePanel = element.closest('#sidePanel');
+    const bounds = sidePanel
+        ? sidePanel.getBoundingClientRect()
+        : { left: 0, right: window.innerWidth, width: window.innerWidth };
+    const anchor = element.getBoundingClientRect();
+    const edgePadding = 8;
+    const maxTooltipWidth = tooltip.classList.contains('large') ? 280 : 220;
+    const availableWidth = Math.max(0, bounds.width - edgePadding * 2);
+
+    tooltip.style.maxWidth = availableWidth < maxTooltipWidth ? availableWidth + 'px' : '';
+    tooltip.style.display = 'block';
+    tooltip.style.visibility = 'hidden';
+    tooltip.classList.remove('align-left', 'align-right');
+
+    const centered = tooltip.getBoundingClientRect();
+    const centeredLeft = anchor.left + anchor.width / 2 - centered.width / 2;
+    const centeredRight = centeredLeft + centered.width;
+
+    if (centeredRight > bounds.right - edgePadding) {
+        tooltip.classList.add('align-right');
+    } else if (centeredLeft < bounds.left + edgePadding) {
+        tooltip.classList.add('align-left');
+    }
+
+    const positioned = tooltip.getBoundingClientRect();
+    const anchorCenter = anchor.left + anchor.width / 2;
+    const arrowLeft = Math.max(12, Math.min(positioned.width - 12, anchorCenter - positioned.left));
+    tooltip.style.setProperty('--tooltip-arrow-left', (arrowLeft - 1.5) + 'px');
+
+    tooltip.style.display = '';
+    tooltip.style.visibility = '';
+}
+
 function activateTooltips () {
     let tooltipButtons = document.querySelectorAll('[data-tooltip]');
     tooltipButtons.forEach( (element) => {
@@ -153,7 +187,10 @@ function activateTooltips () {
                     event.stopPropagation();
                     let tooltip = element.querySelector('.tooltip');
                     if (!element.classList.contains('disabled') && !document.querySelector('[data-tooltip].open .tooltip')) {
+                        positionTooltip(element, tooltip);
+
                         element.classList.add('open');
+
                         fadeIn(tooltip);
                     }
                 });
