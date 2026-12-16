@@ -295,7 +295,7 @@ const damageTypes = {
         'res': ''
     },
     '5': {
-        'name': 'Bruto',
+        'name': 'Puro',
         'icon': 'img/icons/damage-raw.png',
         'res': ''
     },
