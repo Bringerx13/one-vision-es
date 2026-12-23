@@ -4040,3 +4040,17 @@ ol li:before {
   font-size: inherit;
   line-height: inherit;
 }
+
+/* Evitar que los comandos largos se salgan del ancho de la guía de instalación. */
+.page-installation pre {
+    box-sizing: border-box;
+    max-width: 100%;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+}
+.page-installation pre code {
+    white-space: inherit;
+    overflow-wrap: inherit;
+    word-break: inherit;
+}
